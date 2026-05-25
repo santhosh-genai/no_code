@@ -1,0 +1,19 @@
+{"version":8,"type":"context-options","origin":"library","browserName":"chromium","playwrightVersion":"1.58.0-alpha-1766189059000","options":{"channel":"chrome","ignoreAllDefaultArgs":false,"ignoreDefaultArgs":["--disable-extensions"],"assistantMode":true,"handleSIGINT":false,"handleSIGTERM":false,"timeout":180000,"headless":false,"tracesDir":"C:\\Users\\personal\\Desktop\\projects\\no code\\no-code\\artifacts\\9032f7ed-e424-49d1-9b5e-77625ebdd40f\\traces","chromiumSandbox":true,"cdpPort":64991,"noDefaultViewport":false,"viewport":{"width":1280,"height":720},"recordVideo":{"dir":"C:\\Users\\personal\\AppData\\Local\\Temp\\playwright-mcp-output","size":{"width":1280,"height":720}},"selectorEngines":[],"userDataDir":"C:\\Users\\personal\\AppData\\Local\\ms-playwright\\mcp-chrome","acceptDownloads":"accept"},"platform":"win32","wallTime":1766321004044,"monotonicTime":7317.199,"sdkLanguage":"javascript","testIdAttributeName":"data-testid","contextId":"browser-context@4fd05c1b19334e9eb1b7b2dee8a4c920","channel":"chrome"}
+{"type":"before","callId":"call@62","startTime":7323.853,"class":"Page","method":"requests","params":{},"pageId":"page@7418e266e7ad7300d2e8e0e538bd7355","beforeSnapshot":"before@call@62"}
+{"type":"after","callId":"call@62","endTime":7324.324,"result":{"requests":[]},"afterSnapshot":"after@call@62"}
+{"type":"screencast-frame","pageId":"page@7418e266e7ad7300d2e8e0e538bd7355","sha1":"page@7418e266e7ad7300d2e8e0e538bd7355-1766321004109.jpeg","width":1280,"height":720,"timestamp":7382.217,"frameSwapWallTime":1766321004087.764}
+{"type":"before","callId":"call@65","startTime":7430.566,"class":"Frame","method":"title","params":{},"pageId":"page@7418e266e7ad7300d2e8e0e538bd7355","beforeSnapshot":"before@call@65"}
+{"type":"after","callId":"call@65","endTime":7480.021,"result":{"value":""},"afterSnapshot":"after@call@65"}
+{"type":"before","callId":"call@69","startTime":7600.299,"class":"Frame","method":"title","params":{},"pageId":"page@7418e266e7ad7300d2e8e0e538bd7355","beforeSnapshot":"before@call@69"}
+{"type":"after","callId":"call@69","endTime":7601.929,"result":{"value":""},"afterSnapshot":"after@call@69"}
+{"type":"before","callId":"call@73","startTime":9130.486,"class":"Frame","method":"title","params":{},"pageId":"page@7418e266e7ad7300d2e8e0e538bd7355","beforeSnapshot":"before@call@73"}
+{"type":"after","callId":"call@73","endTime":9132.578,"result":{"value":""},"afterSnapshot":"after@call@73"}
+{"type":"before","callId":"call@78","startTime":9165.752,"class":"Frame","method":"title","params":{},"pageId":"page@7418e266e7ad7300d2e8e0e538bd7355","beforeSnapshot":"before@call@78"}
+{"type":"after","callId":"call@78","endTime":9167.526,"result":{"value":""},"afterSnapshot":"after@call@78"}
+{"type":"before","callId":"call@81","startTime":9191.83,"class":"Page","method":"screenshot","params":{"timeout":5000,"type":"png","scale":"css"},"pageId":"page@7418e266e7ad7300d2e8e0e538bd7355","beforeSnapshot":"before@call@81"}
+{"type":"frame-snapshot","snapshot":{"callId":"call@81","snapshotName":"before@call@81","pageId":"page@7418e266e7ad7300d2e8e0e538bd7355","frameId":"frame@20beee0751acfc431f72037266d36e07","frameUrl":"about:blank","html":["HTML",{},["HEAD",{},["BASE",{"href":"about:blank"}]],["BODY"]],"viewport":{"width":1280,"height":720},"timestamp":9197.127,"wallTime":1766321005923,"collectionTime":1.1999999284744263,"resourceOverrides":[],"isMainFrame":true}}
+{"type":"log","callId":"call@81","time":9198.432,"message":"taking page screenshot"}
+{"type":"log","callId":"call@81","time":9201.448,"message":"waiting for fonts to load..."}
+{"type":"log","callId":"call@81","time":9205.431,"message":"fonts loaded"}
+{"type":"after","callId":"call@81","endTime":9281.118,"result":{"binary":"<Buffer>"},"afterSnapshot":"after@call@81"}
+{"type":"event","time":9366.44,"class":"BrowserContext","method":"pageClosed","params":{"pageId":"page@7418e266e7ad7300d2e8e0e538bd7355"}}

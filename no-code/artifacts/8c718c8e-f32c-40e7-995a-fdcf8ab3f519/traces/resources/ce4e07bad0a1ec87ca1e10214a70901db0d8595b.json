@@ -1,0 +1,565 @@
+{
+  "seatsDisplay": [
+    {
+      "id": "available",
+      "type": "available",
+      "isDynamicInLegend": false,
+      "displayPriceInLegend": false,
+      "icon": "",
+      "cabin": "",
+      "include": [],
+      "exclude": [],
+      "operationType": "",
+      "orderInLegend": 0,
+      "priority": 0,
+      "characteristics": []
+    },
+    {
+      "id": "EK-eco-lhg-plus",
+      "type": "EK",
+      "isDynamicInLegend": true,
+      "displayPriceInLegend": false,
+      "icon": "legroom",
+      "cabin": "eco",
+      "include": [
+        "LH",
+        "LX",
+        "OS",
+        "SN",
+        "AZ",
+        "WK",
+        "4Y"
+      ],
+      "exclude": [],
+      "operationType": "",
+      "orderInLegend": 0,
+      "priority": 5,
+      "characteristics": [
+        "EK"
+      ]
+    },
+    {
+      "id": "FC-business-fice-plus",
+      "type": "FC",
+      "isDynamicInLegend": true,
+      "displayPriceInLegend": false,
+      "icon": "business-suite",
+      "cabin": "business",
+      "include": [
+        "FICE",
+        "WK"
+      ],
+      "exclude": [],
+      "operationType": "",
+      "orderInLegend": 0,
+      "priority": 3,
+      "characteristics": [
+        "FC"
+      ]
+    },
+    {
+      "id": "FC-eco-az",
+      "type": "FC",
+      "isDynamicInLegend": true,
+      "displayPriceInLegend": false,
+      "icon": "preferred",
+      "cabin": "eco",
+      "include": [
+        "AZ"
+      ],
+      "exclude": [],
+      "operationType": "",
+      "orderInLegend": 0,
+      "priority": 7,
+      "characteristics": [
+        "FC"
+      ]
+    },
+    {
+      "id": "K-eco-lhg-plus",
+      "type": "K",
+      "isDynamicInLegend": true,
+      "displayPriceInLegend": false,
+      "icon": "first-row",
+      "cabin": "eco",
+      "include": [
+        "LH",
+        "LX",
+        "OS",
+        "SN",
+        "WK"
+      ],
+      "exclude": [],
+      "operationType": "",
+      "orderInLegend": 0,
+      "priority": 3,
+      "characteristics": [
+        "K"
+      ]
+    },
+    {
+      "id": "KA-business-lhg",
+      "type": "KA",
+      "isDynamicInLegend": true,
+      "displayPriceInLegend": false,
+      "icon": "first-class",
+      "cabin": "business",
+      "include": [
+        "LH",
+        "LX",
+        "OS",
+        "SN"
+      ],
+      "exclude": [],
+      "operationType": "",
+      "orderInLegend": 0,
+      "priority": 1,
+      "characteristics": [
+        "KA"
+      ]
+    },
+    {
+      "id": "L-business-all-minus",
+      "type": "L",
+      "isDynamicInLegend": true,
+      "displayPriceInLegend": false,
+      "icon": "extra-legroom",
+      "cabin": "business",
+      "include": [],
+      "exclude": [
+        "LH",
+        "LX",
+        "OS",
+        "SN",
+        "AZ"
+      ],
+      "operationType": "",
+      "orderInLegend": 0,
+      "priority": 15,
+      "characteristics": [
+        "L"
+      ]
+    },
+    {
+      "id": "L-business-az-cont",
+      "type": "L",
+      "isDynamicInLegend": true,
+      "displayPriceInLegend": false,
+      "icon": "first-row",
+      "cabin": "business",
+      "include": [
+        "AZ"
+      ],
+      "exclude": [],
+      "operationType": "Cont",
+      "orderInLegend": 0,
+      "priority": 13,
+      "characteristics": [
+        "L"
+      ]
+    },
+    {
+      "id": "L-business-fice",
+      "type": "L",
+      "isDynamicInLegend": true,
+      "displayPriceInLegend": false,
+      "icon": "extra-long-bed",
+      "cabin": "business",
+      "include": [
+        "FICE"
+      ],
+      "exclude": [],
+      "operationType": "",
+      "orderInLegend": 0,
+      "priority": 11,
+      "characteristics": [
+        "L"
+      ]
+    },
+    {
+      "id": "L-eco-all",
+      "type": "L",
+      "isDynamicInLegend": true,
+      "displayPriceInLegend": false,
+      "icon": "extra-legroom",
+      "cabin": "eco",
+      "include": [],
+      "exclude": [],
+      "operationType": "",
+      "orderInLegend": 0,
+      "priority": 1,
+      "characteristics": [
+        "L"
+      ]
+    },
+    {
+      "id": "L-ecoPremium-all-minus",
+      "type": "L",
+      "isDynamicInLegend": true,
+      "displayPriceInLegend": false,
+      "icon": "extra-legroom",
+      "cabin": "ecoPremium",
+      "include": [],
+      "exclude": [
+        "LH",
+        "LX",
+        "OS",
+        "SN",
+        "AZ"
+      ],
+      "operationType": "",
+      "orderInLegend": 0,
+      "priority": 3,
+      "characteristics": [
+        "L"
+      ]
+    },
+    {
+      "id": "L-first-all-minus",
+      "type": "L",
+      "isDynamicInLegend": true,
+      "displayPriceInLegend": false,
+      "icon": "extra-legroom",
+      "cabin": "first",
+      "include": [],
+      "exclude": [
+        "LH",
+        "LX",
+        "OS",
+        "SN",
+        "AZ"
+      ],
+      "operationType": "",
+      "orderInLegend": 0,
+      "priority": 5,
+      "characteristics": [
+        "L"
+      ]
+    },
+    {
+      "id": "O-business-all-minus",
+      "type": "O",
+      "isDynamicInLegend": true,
+      "displayPriceInLegend": false,
+      "icon": "preferred",
+      "cabin": "business",
+      "include": [],
+      "exclude": [
+        "LH",
+        "LX",
+        "OS",
+        "SN"
+      ],
+      "operationType": "",
+      "orderInLegend": 0,
+      "priority": 9,
+      "characteristics": [
+        "O"
+      ]
+    },
+    {
+      "id": "O-business-fice",
+      "type": "O",
+      "isDynamicInLegend": true,
+      "displayPriceInLegend": false,
+      "icon": "privacy",
+      "cabin": "business",
+      "include": [
+        "FICE"
+      ],
+      "exclude": [],
+      "operationType": "",
+      "orderInLegend": 0,
+      "priority": 7,
+      "characteristics": [
+        "O"
+      ]
+    },
+    {
+      "id": "O-eco-all-minus",
+      "type": "O",
+      "isDynamicInLegend": true,
+      "displayPriceInLegend": false,
+      "icon": "preferred",
+      "cabin": "eco",
+      "include": [],
+      "exclude": [
+        "AZ"
+      ],
+      "operationType": "",
+      "orderInLegend": 0,
+      "priority": 9,
+      "characteristics": [
+        "O"
+      ]
+    },
+    {
+      "id": "O-eco-az",
+      "type": "O",
+      "isDynamicInLegend": true,
+      "displayPriceInLegend": false,
+      "icon": "back-seat",
+      "cabin": "eco",
+      "include": [
+        "AZ"
+      ],
+      "exclude": [],
+      "operationType": "",
+      "orderInLegend": 0,
+      "priority": 17,
+      "characteristics": [
+        "O"
+      ]
+    },
+    {
+      "id": "O-eco-wk",
+      "type": "O",
+      "isDynamicInLegend": true,
+      "displayPriceInLegend": false,
+      "icon": "eco-max",
+      "cabin": "eco",
+      "include": [
+        "WK"
+      ],
+      "exclude": [],
+      "operationType": "",
+      "orderInLegend": 0,
+      "priority": 13,
+      "characteristics": [
+        "O"
+      ]
+    },
+    {
+      "id": "O-ecoPremium-all-minus",
+      "type": "O",
+      "isDynamicInLegend": true,
+      "displayPriceInLegend": false,
+      "icon": "preferred",
+      "cabin": "ecoPremium",
+      "include": [],
+      "exclude": [
+        "LH",
+        "LX",
+        "OS",
+        "SN",
+        "AZ"
+      ],
+      "operationType": "",
+      "orderInLegend": 0,
+      "priority": 5,
+      "characteristics": [
+        "O"
+      ]
+    },
+    {
+      "id": "O-first-all-minus",
+      "type": "O",
+      "isDynamicInLegend": true,
+      "displayPriceInLegend": false,
+      "icon": "preferred",
+      "cabin": "first",
+      "include": [],
+      "exclude": [
+        "LH",
+        "LX",
+        "OS",
+        "SN",
+        "AZ"
+      ],
+      "operationType": "",
+      "orderInLegend": 0,
+      "priority": 3,
+      "characteristics": [
+        "O"
+      ]
+    },
+    {
+      "id": "O-first-fice",
+      "type": "O",
+      "isDynamicInLegend": true,
+      "displayPriceInLegend": false,
+      "icon": "suite-plus",
+      "cabin": "first",
+      "include": [
+        "FICE"
+      ],
+      "exclude": [],
+      "operationType": "",
+      "orderInLegend": 0,
+      "priority": 1,
+      "characteristics": [
+        "O"
+      ]
+    },
+    {
+      "id": "Q-business-az",
+      "type": "Q",
+      "isDynamicInLegend": true,
+      "displayPriceInLegend": false,
+      "icon": "duo-seat",
+      "cabin": "business",
+      "include": [
+        "AZ"
+      ],
+      "exclude": [],
+      "operationType": "",
+      "orderInLegend": 0,
+      "priority": 17,
+      "characteristics": [
+        "Q"
+      ]
+    },
+    {
+      "id": "Q-business-lhg",
+      "type": "Q",
+      "isDynamicInLegend": true,
+      "displayPriceInLegend": false,
+      "icon": "extra-space",
+      "cabin": "business",
+      "include": [
+        "LH",
+        "LX",
+        "OS",
+        "SN"
+      ],
+      "exclude": [],
+      "operationType": "",
+      "orderInLegend": 0,
+      "priority": 5,
+      "characteristics": [
+        "Q"
+      ]
+    },
+    {
+      "id": "Q-eco-az",
+      "type": "Q",
+      "isDynamicInLegend": true,
+      "displayPriceInLegend": false,
+      "icon": "duo-seat",
+      "cabin": "eco",
+      "include": [
+        "AZ"
+      ],
+      "exclude": [],
+      "operationType": "",
+      "orderInLegend": 0,
+      "priority": 11,
+      "characteristics": [
+        "Q"
+      ]
+    },
+    {
+      "id": "restriction",
+      "type": "restriction",
+      "isDynamicInLegend": true,
+      "displayPriceInLegend": false,
+      "icon": "restriction",
+      "cabin": "",
+      "include": [],
+      "exclude": [],
+      "operationType": "",
+      "orderInLegend": 0,
+      "priority": 0,
+      "characteristics": []
+    },
+    {
+      "id": "selected",
+      "type": "selected",
+      "isDynamicInLegend": false,
+      "displayPriceInLegend": false,
+      "icon": "",
+      "cabin": "",
+      "include": [],
+      "exclude": [],
+      "operationType": "",
+      "orderInLegend": 0,
+      "priority": 0,
+      "characteristics": []
+    },
+    {
+      "id": "unavailable",
+      "type": "unavailable",
+      "isDynamicInLegend": false,
+      "displayPriceInLegend": false,
+      "icon": "cross",
+      "cabin": "",
+      "include": [],
+      "exclude": [],
+      "operationType": "",
+      "orderInLegend": 0,
+      "priority": 0,
+      "characteristics": []
+    },
+    {
+      "id": "UP-business-fice",
+      "type": "UP",
+      "isDynamicInLegend": true,
+      "displayPriceInLegend": false,
+      "icon": "upper-deck",
+      "cabin": "business",
+      "include": [
+        "FICE"
+      ],
+      "exclude": [],
+      "operationType": "",
+      "orderInLegend": 0,
+      "priority": 19,
+      "characteristics": [
+        "UP"
+      ]
+    },
+    {
+      "id": "Q-ecoPremium-AZ",
+      "type": "Q",
+      "isDynamicInLegend": true,
+      "displayPriceInLegend": false,
+      "icon": "duo-seat",
+      "cabin": "ecoPremium",
+      "include": [
+        "AZ"
+      ],
+      "exclude": [],
+      "operationType": "",
+      "orderInLegend": 0,
+      "priority": 2,
+      "characteristics": [
+        "Q"
+      ]
+    },
+    {
+      "id": "L-ecoPremium-AZ",
+      "type": "L",
+      "isDynamicInLegend": true,
+      "displayPriceInLegend": false,
+      "icon": "extra-legroom",
+      "cabin": "ecoPremium",
+      "include": [
+        "AZ"
+      ],
+      "exclude": [],
+      "operationType": "",
+      "orderInLegend": 0,
+      "priority": 1,
+      "characteristics": [
+        "L"
+      ]
+    }
+  ],
+  "facilitiesIcons": {
+    "ST": "stairs",
+    "KN": "bulkhead",
+    "GN": "galley",
+    "CL": "closet",
+    "MV": "movie-screen",
+    "TA": "table",
+    "AR": "airphone",
+    "BS": "bassinet",
+    "EX": "arrow-left",
+    "LA": "toilet",
+    "LG": "luggage-torage",
+    "SO": "storage-space",
+    "BA": "bar",
+    "GF": "general-facility"
+  },
+  "passengerTypeIcons": {}
+}

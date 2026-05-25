@@ -1,0 +1,402 @@
+:host,
+.maui-theme-lh {
+  color-scheme: light;
+
+  /* Theme */
+  --maui-theme: maui-lh;
+
+  /*****************************************************************************
+  * Typography
+   *****************************************************************************/
+
+  /* Base definition */
+
+  --maui-font-family-headline: 'LufthansaHead', Arial, Helvetica, sans-serif;
+  --maui-font-family-copy: 'LufthansaText', Arial, Helvetica, sans-serif;
+
+  --maui-font-size-1: 12px;
+  --maui-font-size-2: 14px;
+  --maui-font-size-3: 16px;
+  --maui-font-size-4: 18px;
+  --maui-font-size-5: 20px;
+  --maui-font-size-6: 22px;
+  --maui-font-size-7: 24px;
+  --maui-font-size-8: 28px;
+  --maui-font-size-9: 36px;
+  --maui-font-size-10: 48px;
+  --maui-font-size-11: 56px;
+  --maui-font-size-12: 64px;
+  --maui-font-size-13: 88px;
+
+  --maui-line-height-1: 14px;
+  --maui-line-height-2: 18px;
+  --maui-line-height-3: 24px;
+  --maui-line-height-4: 28px;
+  --maui-line-height-5: 32px;
+  --maui-line-height-6: 36px;
+  --maui-line-height-7: 48px;
+
+  --maui-font-weight-light: 300;
+  --maui-font-weight-regular: 400;
+  --maui-font-weight-bold: 700;
+
+  /* Functional definitions */
+  --maui-font-size-notification-headline: 16px;
+
+  /*****************************************************************************/
+  /*****************************************************************************/
+  /*****************************************************************************/
+
+  /* Radii */
+  --maui-radii-default-radius: 4px;
+
+  --maui-radii-radius-1: 4px;
+  --maui-radii-radius-2: 6px;
+  --maui-radii-radius-3: 8px;
+  --maui-radii-radius-4: 99999px;
+
+  --maui-radii-pill-radius: var(
+    --maui-radii-radius-4
+  ); /* Deprecated, use --maui-radii-radius-4 instead */
+
+  /* Z-Index */
+  /* These are the same as in parts-catalog and should be the same for all tenants */
+  --maui-z-index-modal: 1050;
+  --maui-z-index-tooltip: 1070;
+
+  /* Spacing */
+
+  --maui-spacing-base: 10px;
+
+  --maui-spacing-1: 2px;
+  --maui-spacing-2: 5px;
+  --maui-spacing-3: 10px;
+  --maui-spacing-4: 20px;
+  --maui-spacing-5: 30px;
+  --maui-spacing-6: 40px;
+  --maui-spacing-7: 50px;
+  --maui-spacing-8: 60px;
+  --maui-spacing-9: 80px;
+  --maui-spacing-10: 100px;
+
+  --maui-form-column-width: 335px;
+
+  /* Layout, Grid, and Section  */
+
+  --maui-grid-gutter-mobile: 16px;
+  --maui-grid-gutter-phablet: 24px;
+  --maui-grid-gutter-mini-tablet: 24px;
+  --maui-grid-gutter-desktop: 24px;
+  --maui-grid-gutter-desktop-large: 24px;
+
+  --maui-grid-row-gap-mobile: 24px;
+  --maui-grid-row-gap-phablet: 24px;
+  --maui-grid-row-gap-mini-tablet: 24px;
+  --maui-grid-row-gap-desktop: 24px;
+  --maui-grid-row-gap-desktop-large: 24px;
+
+  --maui-layout-margin-mobile: 16px;
+  --maui-layout-margin-phablet: 24px;
+  --maui-layout-margin-mini-tablet: 48px;
+  --maui-layout-margin-desktop: 72px;
+  --maui-layout-margin-desktop-large: 84px;
+
+  --maui-section-gap-mobile: 48px;
+  --maui-section-gap-phablet: 48px;
+  --maui-section-gap-mini-tablet: 48px;
+  --maui-section-gap-desktop: 48px;
+  --maui-section-gap-desktop-large: 84px;
+
+  --maui-section-padding-mobile: 24px;
+  --maui-section-padding-phablet: 24px;
+  --maui-section-padding-mini-tablet: 36px;
+  --maui-section-padding-desktop: 36px;
+  --maui-section-padding-desktop-large: 48px;
+
+  /*
+   * Palette Colors
+   *
+   * Color values are only allowed to appear once!
+   */
+
+  --maui-color-brand-white: #ffffff;
+  /* White. */
+  --maui-color-brand-white-transparent-1: #ffffff1a;
+  /* 10% opacity */
+  --maui-color-brand-white-transparent-2: #ffffff33;
+  /* 20% opacity */
+  --maui-color-brand-white-transparent-3: #ffffff4d;
+  /* 30% opacity */
+  --maui-color-brand-white-transparent-5: #ffffff80;
+  /* 50% opacity */
+  --maui-color-brand-white-transparent-8: #ffffffcc;
+  /* 80% opacity */
+
+  --maui-color-brand-lhgrey1: #f5f5f5;
+  /* gray-800 */
+  --maui-color-brand-lhgrey2: #ebebeb;
+  /* gray-700 */
+  --maui-color-brand-lhgrey3: #dcdcdc;
+  /* gray-600 */
+  --maui-color-brand-lhgrey3-transparent: #dcdcdc4d;
+  /* gray-600 at 30% opacity */
+  --maui-color-brand-lhgrey4: #cccccc;
+  /* gray-500 */
+  --maui-color-brand-lhgrey4-transparent: #cccccc4d;
+  /* gray-500 at 30% opacity */
+  --maui-color-brand-lhgrey4-transparent-2: #cccccc80;
+  /* gray-500 at 50% opacity */
+  --maui-color-brand-lhgrey5: #b4b4b4;
+  /* gray-400 */
+  --maui-color-brand-lhgrey6: #999999;
+  /* gray-300 */
+  --maui-color-brand-lhgrey7: #666666;
+  /* gray-200 */
+  --maui-color-brand-lhgrey7-transparent: #66666680;
+  /* gray-200 at 50% opacity */
+  --maui-color-brand-lhgrey8: #333333;
+  /* gray-100 */
+  --maui-color-brand-midnight: #031029;
+  --maui-color-brand-black: #000000;
+  --maui-color-brand-black-transparent: #0000004d;
+  /* 30% opacity */
+
+  --maui-color-brand-lhdeepblue: #05164d;
+  --maui-color-brand-lhdeepblue-transparent: #05164d1a;
+  /* Main brand color */
+
+  --maui-color-brand-whale-blue: #52627c;
+  --maui-color-brand-electric-blue: #0968f6;
+  --maui-color-brand-marble-blue: #414e63;
+  --maui-color-brand-lhyellow: #ffad00;
+  /* Secondary brand color */
+  --maui-color-brand-sunglow-yellow: #ffbd32;
+  /* Secondary brand color hover sunglow y.*/
+  /* Message specific colors */
+  --maui-color-brand-green: #417505;
+  --maui-color-brand-green-light: #f2f5ee;
+  --maui-color-brand-red: #cc0000;
+  --maui-color-brand-red-light: #fbeded;
+  --maui-color-brand-pale-yellow: #fffedc;
+  /* Status specific colors */
+  --maui-color-brand-blue: #05164d;
+  --maui-color-brand-light-blue: #505c82;
+  --maui-color-brand-light-silver: #9e9e9e;
+  --maui-color-brand-silver: #757575;
+  --maui-color-brand-light-gold: #b09c6f;
+  --maui-color-brand-gold: #8f7231;
+  --maui-color-brand-light-black-2: #686868;
+  --maui-color-brand-black-2: #191919;
+  /* cabinclass specific colors */
+  --maui-color-brand-copper-red: #a54a4a;
+  --maui-color-brand-slate-blue: #47616c;
+  --maui-color-brand-pine-green: #2c5744;
+  --maui-color-brand-cactus-green: #4c6e48;
+
+  /*
+   * Functional colors
+   *
+   * These should match between the tenants, only reassigning of existing variables.
+   */
+
+  /* Brand */
+  --maui-color-brand-primary: var(--maui-color-brand-lhdeepblue);
+  --maui-color-brand-secondary: var(--maui-color-brand-lhyellow);
+  --maui-color-brand-light: var(--maui-color-brand-white);
+  --maui-color-brand-dark: var(--maui-color-brand-midnight);
+
+  /* Grey */
+  --maui-color-grey-01: var(--maui-color-brand-lhgrey1);
+  --maui-color-grey-02: var(--maui-color-brand-lhgrey2);
+  --maui-color-grey-03: var(--maui-color-brand-lhgrey3);
+  --maui-color-grey-04: var(--maui-color-brand-lhgrey4);
+  --maui-color-grey-05: var(--maui-color-brand-lhgrey5);
+  --maui-color-grey-06: var(--maui-color-brand-lhgrey6);
+  --maui-color-grey-07: var(--maui-color-brand-lhgrey7);
+  --maui-color-grey-08: var(--maui-color-brand-lhgrey8);
+
+  /* Status */
+  --maui-color-status-member: var(--maui-color-brand-blue);
+  --maui-color-status-member-light: var(--maui-color-brand-light-blue);
+  --maui-color-status-frequenttraveller: var(--maui-color-brand-silver);
+  --maui-color-status-frequenttraveller-light: var(
+    --maui-color-brand-light-silver
+  );
+  --maui-color-status-senator: var(--maui-color-brand-gold);
+  --maui-color-status-senator-light: var(--maui-color-brand-light-gold);
+  --maui-color-status-hon: var(--maui-color-brand-black-2);
+  --maui-color-status-hon-light: var(--maui-color-brand-light-black-2);
+
+  /* Class */
+  --maui-color-cabinclass-first: var(--maui-color-brand-copper-red);
+  --maui-color-cabinclass-business: var(--maui-color-brand-slate-blue);
+  --maui-color-cabinclass-premiumeconomy: var(--maui-color-brand-pine-green);
+  --maui-color-cabinclass-economy: var(--maui-color-brand-cactus-green);
+
+  /* Disabled */
+  --maui-color-disabled-background: var(--maui-color-grey-02);
+  --maui-color-disabled-foreground: var(--maui-color-grey-04);
+  --maui-color-disabled-background-inverted: var(
+    --maui-color-brand-lhgrey4-transparent
+  );
+  --maui-color-disabled-foreground-inverted: var(
+    --maui-color-brand-lhgrey3-transparent
+  );
+
+  /* Text */
+  --maui-color-text-headline-emphasized: var(--maui-color-brand-lhdeepblue);
+  --maui-color-text-headline: var(--maui-color-brand-lhdeepblue);
+  --maui-color-text-copy: var(--maui-color-brand-lhdeepblue);
+  --maui-color-text-label: var(--maui-color-brand-lhgrey7);
+  --maui-color-text-caption: var(--maui-color-brand-lhgrey7);
+  --maui-color-text-headline-inverted: var(--maui-color-brand-white);
+  --maui-color-text-copy-inverted: var(--maui-color-brand-white);
+  --maui-color-text-label-inverted: var(--maui-color-brand-white);
+  --maui-color-text-caption-inverted: var(--maui-color-brand-white);
+
+  /* Interaction */
+  --maui-color-interaction-interaction: var(--maui-color-brand-whale-blue);
+  --maui-color-interaction-interactionhover: var(
+    --maui-color-brand-marble-blue
+  );
+  --maui-color-interaction-buttonprimary: var(--maui-color-brand-lhyellow);
+  --maui-color-interaction-buttonprimaryhover: var(
+    --maui-color-brand-sunglow-yellow
+  );
+  --maui-color-interaction-buttonsecondary: var(--maui-color-brand-lhdeepblue);
+  --maui-color-interaction-buttonsecondaryhover: var(
+    --maui-color-brand-marble-blue
+  );
+  --maui-color-interaction-selection: var(--maui-color-brand-lhdeepblue);
+  --maui-color-interaction-focus: var(--maui-color-brand-electric-blue);
+  --maui-color-interaction-interaction-inverted: var(
+    --maui-color-brand-lhgrey2
+  );
+  --maui-color-interaction-interaction-invertedhover: var(
+    --maui-color-brand-white
+  );
+  --maui-color-interaction-selection-inverted: var(--maui-color-brand-light);
+  --maui-color-interaction-focus-inverted: var(--maui-color-brand-white);
+  --maui-color-interaction-focus-error: var(--maui-color-brand-red);
+
+  /* Notification */
+  --maui-color-message-info: var(--maui-color-brand-lhdeepblue);
+  --maui-color-message-bg-info: var(--maui-color-brand-lhgrey1);
+  --maui-color-message-success: var(--maui-color-brand-green);
+  --maui-color-message-bg-success: var(--maui-color-brand-green-light);
+  --maui-color-message-warning: var(--maui-color-brand-lhdeepblue);
+  --maui-color-message-bg-warning: var(--maui-color-brand-pale-yellow);
+  --maui-color-message-error: var(--maui-color-brand-red);
+  --maui-color-message-bg-error: var(--maui-color-brand-red-light);
+
+  /* Display */
+  --maui-color-display-ontime: var(--maui-color-brand-green);
+  --maui-color-display-delayed: var(--maui-color-brand-red);
+
+  /* Modal */
+  --maui-color-modal-dim: var(--maui-color-brand-lhgrey7-transparent);
+
+  /* Border */
+  --maui-color-border-10: var(--maui-color-grey-02);
+  --maui-color-border-30: var(--maui-color-grey-03);
+  --maui-color-border-50: var(--maui-color-grey-08);
+  --maui-color-border-error: var(--maui-color-brand-red);
+  --maui-color-border-10-inverted: var(--maui-color-brand-white-transparent-3);
+  --maui-color-border-30-inverted: var(--maui-color-brand-white-transparent-5);
+  --maui-color-border-50-inverted: var(--maui-color-brand-white-transparent-8);
+
+  --maui-border-weight-01: 1px;
+  --maui-border-weight-02: 2px;
+
+  --maui-border-default-width: var(--maui-border-weight-01);
+  --maui-border-default-color: var(--maui-color-border-50);
+  --maui-border-default-style: solid;
+
+  --maui-border-default: var(--maui-border-default-width)
+    var(--maui-border-default-style) var(--maui-border-default-color);
+
+  --maui-border-10: var(--maui-border-default-width)
+    var(--maui-border-default-style) var(--maui-color-border-10);
+  --maui-border-30: var(--maui-border-default-width)
+    var(--maui-border-default-style) var(--maui-color-border-30);
+  --maui-border-50: var(--maui-border-default-width)
+    var(--maui-border-default-style) var(--maui-color-border-50);
+
+  --maui-border-error: var(--maui-border-default-width)
+    var(--maui-border-default-style) var(--maui-color-border-error);
+
+  --maui-border-10-inverted: var(--maui-border-default-width)
+    var(--maui-border-default-style) var(--maui-color-border-10-inverted);
+  --maui-border-30-inverted: var(--maui-border-default-width)
+    var(--maui-border-default-style) var(--maui-color-border-30-inverted);
+  --maui-border-50-inverted: var(--maui-border-default-width)
+    var(--maui-border-default-style) var(--maui-color-border-50-inverted);
+
+  /* Elevation Box Shadow */
+  --maui-effect-elevation-1: 0px 2px 4px
+    var(--maui-color-brand-lhdeepblue-transparent);
+  --maui-effect-elevation-2: 0px 6px 12px
+    var(--maui-color-brand-lhdeepblue-transparent);
+  --maui-effect-elevation-3: 0px 12px 16px
+    var(--maui-color-brand-lhdeepblue-transparent);
+}
+
+/*****************************************************************************
+ * Utilities
+ *****************************************************************************/
+
+.maui-scroll-lock {
+  padding-right: var(--maui-scroll-lock-size) !important;
+  overflow: hidden !important;
+}
+
+/*****************************************************************************
+ * Font face definitions
+ *****************************************************************************/
+
+@font-face {
+  font-family: 'IconFontLH';
+  src: url('../fonts/lufthansa/Icons-v2.woff') format('woff');
+  font-style: normal;
+  font-weight: 500;
+}
+
+@font-face {
+  font-family: 'LufthansaHead';
+  font-style: normal;
+  font-weight: normal;
+  src: url('../fonts/lufthansa/LufthansaHeadWeb-Light.woff')
+    format('woff');
+}
+
+@font-face {
+  font-family: 'LufthansaHead';
+  font-style: normal;
+  font-weight: bold;
+  src: url('../fonts/lufthansa/LufthansaHeadWeb-Bold.woff')
+    format('woff');
+}
+
+@font-face {
+  font-family: 'LufthansaText';
+  src: url('../fonts/lufthansa/LufthansaTextWeb-Light.woff')
+    format('woff');
+  font-style: normal;
+  font-weight: 300;
+}
+
+@font-face {
+  font-family: 'LufthansaText';
+  src: url('../fonts/lufthansa/LufthansaTextWeb-Regular.woff')
+    format('woff');
+  font-style: normal;
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: 'LufthansaText';
+  src: url('../fonts/lufthansa/LufthansaTextWeb-Bold.woff')
+    format('woff');
+  font-style: normal;
+  font-weight: 700;
+}

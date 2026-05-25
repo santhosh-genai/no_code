@@ -1,0 +1,3631 @@
+[
+  {
+    "name": "CustomFeatureFlags",
+    "library": "@lhg/lh",
+    "config": {
+      "ACF4813": true,
+      "ACF5266": false,
+      "ACF6221": true,
+      "ACF9557": true,
+      "ACF8130": true,
+      "ACF8131": true,
+      "ACF15174": true,
+      "ACF13484": true,
+      "ACF25782": false,
+      "ACF10216": true,
+      "ACF100": false,
+      "ACF101": false,
+      "ACF4464": false,
+      "ACF1689": false,
+      "ACF20003": true,
+      "ACF21729": true,
+      "ACF8952": true,
+      "ACF21095": false,
+      "ACF21214": true,
+      "ACF23278": true,
+      "DPK9379": false,
+      "DPK9425": true,
+      "DPK15087": false,
+      "ACF24697": false,
+      "ACF25056": true,
+      "ACF28628": true,
+      "DPK15544": false,
+      "ACF33702": false,
+      "ACF16420": false,
+      "ACF28943": true,
+      "ACF23075": true,
+      "ACF39155": true,
+      "ACF38086": true,
+      "ACF30305": true,
+      "ACF17992": true,
+      "ACF39592": false,
+      "SXO39": true,
+      "FSD41": true,
+      "SXO5": true,
+      "SXO981": true,
+      "SXO40": false,
+      "FSD105": true,
+      "FSD667": true,
+      "ACF45666": false,
+      "SXO756": false,
+      "SXO2178": false,
+      "DPK22182": false,
+      "DPK22264": false,
+      "ACF20019": false,
+      "SXO483": true,
+      "SXO1563": true,
+      "SXO2130": true,
+      "SXO2578": true,
+      "CUSTSERV4883": true,
+      "SXO48711": false,
+      "FSD1542": true,
+      "FSD2564": false,
+      "ACF48687": false,
+      "CUSTSERV5142": true,
+      "FSD3020": true,
+      "DHANC776": true,
+      "SXO3076": true,
+      "SXO8024": false,
+      "SXO5278": true,
+      "DHANC1482": true,
+      "FSD4093": true,
+      "DHANC4838": true,
+      "SXO5720": true,
+      "SXO7610": true,
+      "DHANC2669": true,
+      "SXO4920": true,
+      "ACF51557": false,
+      "DHANC4592": true,
+      "SXO662": false,
+      "SXO7526": true,
+      "SXO7502": true,
+      "DHANC5519": true,
+      "SXO11": true,
+      "SXO7761": true,
+      "SXO5114": true,
+      "SXO6263": true,
+      "FSD5710": true,
+      "BDCC2290": true,
+      "SXO8461": true,
+      "FSD6741": true,
+      "SXO237": false,
+      "SXO11008": true,
+      "FSD7217": false,
+      "ACF52511": false,
+      "SXO10566": true,
+      "FSD6100": false,
+      "SXO1065": true,
+      "FSD8242": false,
+      "SXO11627": true,
+      "SXO13319": true,
+      "SXO1040": true,
+      "SXO14049": false,
+      "SXO12358": true,
+      "SXO12702": true,
+      "SXO15114": true,
+      "SXO15199": true,
+      "DHANC8316": true,
+      "BDCC6198": true,
+      "SXO11623": true,
+      "DHANC7335": true,
+      "SXO15932": true,
+      "FSD6258": true,
+      "SXO16617": true,
+      "SXO16933": true,
+      "SXO11626": true,
+      "SXO15774": true,
+      "SXO13309": true,
+      "FSD9685": true,
+      "SXO18863": true,
+      "SXO15585": false,
+      "DHANC11684": false,
+      "ACF54175": false,
+      "SXO14047": true,
+      "SXO23764": true,
+      "ACF54632": false,
+      "SXO22645": true,
+      "ACF54612": false,
+      "CUSTSERV25328": true,
+      "BDCC9700": true,
+      "SXO26622": true,
+      "SXO18962": true,
+      "SXO9892": true,
+      "SXO26951": true,
+      "BDCC9945": true,
+      "SXO19294": true,
+      "FSD11294": false,
+      "ACF54884": false,
+      "SXO23573": false,
+      "SXO29453": true,
+      "SXO30721": false,
+      "ACF55144": false,
+      "SXO27235": false,
+      "SXO25885": false,
+      "SXO1175": true,
+      "SXO6791": false,
+      "ACF55375": false,
+      "CUSTSERV28449": false
+    }
+  },
+  {
+    "name": "ShoppingCartConfig",
+    "library": "@lhg/lh",
+    "config": {
+      "showReviewConditions": true,
+      "showDangerousGoodsPolicies": false,
+      "showCreditCardFee": false,
+      "showReceipts": false,
+      "showBaggagePolicies": true,
+      "showBackButton": false,
+      "insurancePanelPlacement": "top",
+      "hideContinueAsGuestButton": false,
+      "showMilesAndCashSliderOnCart": false,
+      "useDynamicFareBenefits": true,
+      "fareBenefitsStaticFallback": true,
+      "displayUpsellTeaser": false,
+      "displayUpsellTeaserIfAlreadyAccepted": false,
+      "serviceRecapOrders": [
+        "rail-and-fly",
+        "co2-neutralisation",
+        "insurance-teaser",
+        "partner-plus-benefit",
+        "car-rental"
+      ],
+      "lhgTimeToThinkOperatingAirlineEligibility": [
+        "LH",
+        "CL",
+        "LX",
+        "2L",
+        "BT",
+        "OS",
+        "SN"
+      ],
+      "errorMessagesToIgnore": [
+        "04926"
+      ],
+      "displayMessageWhenChangeNotPossible": true,
+      "isPassengerRecapPanelCollapsed": true,
+      "lhgServicesNamesForPhub": [
+        "TIME"
+      ],
+      "isPassengerRecapPanelClickable": true,
+      "useNewPayhubUrl": true,
+      "multiCurrencySelectorContCustomComponentKey": "",
+      "displayStickyFooter": false,
+      "lhgTimeToThinkMiniShoppingCartMarketEligibility": [
+        "SAOLH08BC",
+        "BOGLH08BC",
+        "ALGLH08BC",
+        "SSGLH08BC",
+        "BGWLH08BC",
+        "THRLH08BC",
+        "NBOLH08BC",
+        "CMNLH08BC",
+        "TUNLH08BC",
+        "LOSLH08BC"
+      ],
+      "lhgTimeToThinkMiniShoppingCartTimeOffset": 72.0,
+      "showWarningForChangeFlightWithPromoCode": true
+    }
+  },
+  {
+    "name": "RebookingRecapConfig",
+    "library": "@lhg/lh",
+    "config": {
+      "areContactsModifiable": false,
+      "arePassengersModifiable": false,
+      "showContactInfo": false,
+      "showReviewConditions": true,
+      "showBaggagePolicies": true,
+      "showDangerousGoodsPolicies": false,
+      "showCreditCardFee": false,
+      "showReceipts": false,
+      "displayCloseBtn": "both",
+      "allowSeatChange": true,
+      "allowServiceChange": false,
+      "showLhgTransferredServices": true,
+      "fareBenefitsStaticFallback": true,
+      "useDynamicFareBenefits": true
+    }
+  },
+  {
+    "name": "UpsellConfig",
+    "library": "@lhg/lh",
+    "config": {
+      "displayCalendar": true,
+      "displayPricePerTraveler": true,
+      "passengerTypesListForPricePerTraveler": [
+        "ADT"
+      ],
+      "displayContinueButtonOnPageBottom": false,
+      "displayContinueButtonOnPageBottomIfNoFlight": false,
+      "displayStickyFareFamilyGroupSelector": true,
+      "enableFareFamilyGrouping": true,
+      "faresGroupedBy": "cabin",
+      "showFareFamilyGroupSelectorPrice": false,
+      "useDynamicFareBenefits": true,
+      "fareBenefitsStaticFallback": true,
+      "alternativeOfferNoOutbound": true,
+      "calendarContCustomComponentKey": "",
+      "upsellPremiumContCustomComponentKey": "",
+      "fareGroupsSortedBy": "hierarchy",
+      "countriesWithoutRecommendation": [
+        "IT"
+      ],
+      "errorMessagesToIgnore": [
+        "04926"
+      ],
+      "multiCurrencySelectorContCustomComponentKey": "",
+      "showChildRestrictionWarningMessage": true,
+      "availableCO2EmissionLocationCodes": [
+        "ZRH",
+        "GVA",
+        "BSL"
+      ]
+    }
+  },
+  {
+    "name": "RebookingUpsellConfig",
+    "library": "@lhg/lh",
+    "config": {
+      "displayPricePerTraveler": true,
+      "displayCalendar": true,
+      "passengerTypesListForPricePerTraveler": [
+        "ADT"
+      ],
+      "enableFareFamilyGrouping": true,
+      "faresGroupedBy": "cabin",
+      "showFareFamilyGroupSelectorPrice": false,
+      "displayStickyFareFamilyGroupSelector": true,
+      "useDynamicFareBenefits": true,
+      "fareBenefitsStaticFallback": true,
+      "fareGroupsSortedBy": "hierarchy",
+      "displayCalendarRoundTrip": false,
+      "alternativeOfferNoOutbound": false,
+      "showSeatmapAvailabilityLink": true
+    }
+  },
+  {
+    "name": "LhgAppConfig",
+    "library": "@lhg/lh",
+    "config": {
+      "gatewayConfigPath": "/go/gateway-config.json",
+      "showContactInfoStandalone": false,
+      "cabinToMetaCFF": [
+        {
+          "value": "DEMALLFPP",
+          "key": "eco"
+        },
+        {
+          "value": "DEPALLFPP",
+          "key": "ecoPremium"
+        },
+        {
+          "value": "DECALLFPP",
+          "key": "business"
+        },
+        {
+          "value": "DEFALLFPP",
+          "key": "first"
+        }
+      ],
+      "cabinToCff": [
+        {
+          "cff": "DEMALLFPP",
+          "cabin": "ECONOMY",
+          "complexCff": "COMPLEXM"
+        },
+        {
+          "cff": "DEPALLFPP",
+          "cabin": "PREMIUMECO",
+          "complexCff": "COMPLEXP"
+        },
+        {
+          "cff": "DECALLFPP",
+          "cabin": "BUSINESS",
+          "complexCff": "COMPLEXC"
+        },
+        {
+          "cff": "DEFALLFPP",
+          "cabin": "FIRST",
+          "complexCff": "COMPLEXF"
+        }
+      ],
+      "cabintoCFFForReward": [
+        {
+          "cff": "CFFECORTW",
+          "cabin": "ECONOMY"
+        },
+        {
+          "cff": "CFFPECORTW",
+          "cabin": "PREMIUMECO"
+        },
+        {
+          "cff": "CFFBUSRTW",
+          "cabin": "BUSINESS"
+        },
+        {
+          "cff": "CFFFIRSRTW",
+          "cabin": "FIRST"
+        }
+      ],
+      "hiddenUnconfirmedMessageServices": [
+        {
+          "value": "NO",
+          "key": "CHML"
+        },
+        {
+          "value": " ",
+          "key": "ADTK"
+        },
+        {
+          "value": " ",
+          "key": "ADMD"
+        },
+        {
+          "value": " ",
+          "key": "ADPI"
+        },
+        {
+          "value": " ",
+          "key": "NAME"
+        }
+      ],
+      "airline": "LHG",
+      "seatMapFacilityKeysBlacklist": [
+        "AR",
+        "BA",
+        "CL",
+        "GF",
+        "LG",
+        "SO",
+        "MV",
+        "KN",
+        "TA"
+      ],
+      "tierLevelMapping": [
+        {
+          "overdraft": "100000",
+          "tierLevel": "HON",
+          "priorityCode": "3"
+        },
+        {
+          "overdraft": "50000",
+          "tierLevel": "SEN",
+          "priorityCode": "1"
+        },
+        {
+          "overdraft": "0",
+          "tierLevel": "FTL",
+          "priorityCode": "2"
+        },
+        {
+          "overdraft": "0",
+          "tierLevel": "MAM",
+          "priorityCode": "9"
+        }
+      ],
+      "lhgListOfAirlinesASCAllowed": [
+        "LH",
+        "LX",
+        "OS",
+        "SN",
+        "VL",
+        "4Y"
+      ],
+      "listTenantsRedirectionActivated": [
+        "LH",
+        "LX",
+        "OS",
+        "SN"
+      ],
+      "defaultTenantList": [
+        "LH",
+        "LX",
+        "OS",
+        "SN",
+        "AZ"
+      ],
+      "displayReviewAndPayServices": false,
+      "enableClosedUserGroups": false,
+      "minHoursCheckInWindowByOperatingAirline": [
+        {
+          "opsCarrier": "LH",
+          "minCheckInWindow": 30.0,
+          "alternativeMinCheckInWindow": 30.0
+        },
+        {
+          "opsCarrier": "LX",
+          "minCheckInWindow": 23.0,
+          "alternativeMinCheckInWindow": 23.0
+        },
+        {
+          "opsCarrier": "OS",
+          "minCheckInWindow": 46.0,
+          "alternativeMinCheckInWindow": 46.0
+        },
+        {
+          "opsCarrier": "SN",
+          "minCheckInWindow": 24.0,
+          "alternativeMinCheckInWindow": 24.0
+        },
+        {
+          "opsCarrier": "AZ",
+          "minCheckInWindow": 48.0,
+          "alternativeMinCheckInWindow": 24.0
+        }
+      ],
+      "tenantDomains": [
+        {
+          "domain": "ita-airways.com",
+          "tenant": "AZ"
+        },
+        {
+          "domain": "lufthansa.com",
+          "tenant": "LH"
+        },
+        {
+          "domain": "swiss.com",
+          "tenant": "LX"
+        },
+        {
+          "domain": "miles-and-more.com",
+          "tenant": "MAM"
+        },
+        {
+          "domain": "austrian.com",
+          "tenant": "OS"
+        },
+        {
+          "domain": "brusselsairlines.com",
+          "tenant": "SN"
+        }
+      ],
+      "globalDiscountMarketEnabled": true,
+      "mappingOpsCarrierWetlease": [
+        {
+          "wetlease": "EW",
+          "opsCarrier": "LH"
+        },
+        {
+          "wetlease": "2A",
+          "opsCarrier": "LH"
+        },
+        {
+          "wetlease": "CL",
+          "opsCarrier": "LH"
+        },
+        {
+          "wetlease": "4Y",
+          "opsCarrier": "LH"
+        },
+        {
+          "wetlease": "VL",
+          "opsCarrier": "LH"
+        },
+        {
+          "wetlease": "WK",
+          "opsCarrier": "LX"
+        },
+        {
+          "wetlease": "BT",
+          "opsCarrier": "LX"
+        },
+        {
+          "wetlease": "2L",
+          "opsCarrier": "LX"
+        },
+        {
+          "wetlease": "WX",
+          "opsCarrier": "SN"
+        }
+      ],
+      "dapiCodesToHide": [
+        {
+          "code": "8700",
+          "flowType": "all"
+        },
+        {
+          "code": "37184",
+          "flowType": "all"
+        },
+        {
+          "code": "20001",
+          "flowType": "all"
+        },
+        {
+          "code": "20002",
+          "flowType": "all"
+        },
+        {
+          "code": "29149",
+          "flowType": "all"
+        },
+        {
+          "code": "41219",
+          "flowType": "all"
+        },
+        {
+          "code": "40929",
+          "flowType": "all"
+        },
+        {
+          "code": "37242",
+          "flowType": "all"
+        },
+        {
+          "code": "8500",
+          "flowType": "all"
+        },
+        {
+          "code": "41636",
+          "flowType": "all"
+        },
+        {
+          "code": "39436",
+          "flowType": "all"
+        },
+        {
+          "code": "20005",
+          "flowType": "all"
+        },
+        {
+          "code": "146",
+          "flowType": "all"
+        },
+        {
+          "code": "70006",
+          "flowType": "all"
+        },
+        {
+          "code": "13202",
+          "flowType": "all"
+        },
+        {
+          "code": "40834",
+          "flowType": "reward"
+        },
+        {
+          "code": "50088",
+          "flowType": "all"
+        },
+        {
+          "code": "40001",
+          "flowType": "all"
+        },
+        {
+          "code": "70009",
+          "flowType": "all"
+        },
+        {
+          "code": "42520",
+          "flowType": "all"
+        },
+        {
+          "code": "42667",
+          "flowType": "all"
+        },
+        {
+          "code": "41581",
+          "flowType": "all"
+        },
+        {
+          "code": "50120",
+          "flowType": "all"
+        },
+        {
+          "code": "42514",
+          "flowType": "all"
+        },
+        {
+          "code": "50000",
+          "flowType": "all"
+        },
+        {
+          "code": "50120",
+          "flowType": "all"
+        },
+        {
+          "code": "65021",
+          "flowType": "all"
+        },
+        {
+          "code": "50088",
+          "flowType": "all"
+        },
+        {
+          "code": "70002",
+          "flowType": "all"
+        },
+        {
+          "code": "42511",
+          "flowType": "all"
+        },
+        {
+          "code": "50121",
+          "flowType": "all"
+        },
+        {
+          "code": "37729",
+          "flowType": "all"
+        },
+        {
+          "code": "24360",
+          "flowType": "all"
+        },
+        {
+          "code": "41575",
+          "flowType": "all"
+        }
+      ],
+      "ficeACVs": [
+        "A42",
+        "A45",
+        "A46",
+        "78F",
+        "78K",
+        "A74"
+      ],
+      "intercontAircraftCodes": [
+        "789",
+        "359",
+        "343",
+        "388",
+        "744",
+        "346",
+        "74H",
+        "333",
+        "77W",
+        "772",
+        "76W",
+        "339",
+        "330"
+      ],
+      "badgeForAircraftTypeMarketing": [
+        {
+          "aircraftCode": "388",
+          "operatingAirline": "LH"
+        }
+      ],
+      "showPromoCode": false,
+      "enableClosedUserGroupsInComplexFlow": false,
+      "listOfFormOfPaymentNotAllowedForRebooking": [
+        "CASH",
+        "CHECK",
+        "INV"
+      ],
+      "enableMultiCurrencyPricingInComplexFlow": false,
+      "enableMultiCurrencyPricing": false,
+      "charterFlightsMap": [
+        {
+          "flightNumberRangeEnd": 349.0,
+          "operatingAirline": "LH",
+          "flightNumberRangeStart": 342.0
+        },
+        {
+          "flightNumberRangeEnd": 2599.0,
+          "operatingAirline": "LH",
+          "flightNumberRangeStart": 2570.0
+        },
+        {
+          "flightNumberRangeEnd": 2999.0,
+          "operatingAirline": "4Y",
+          "flightNumberRangeStart": 2000.0
+        }
+      ],
+      "tenantsWithTicketStart": [
+        {
+          "airline": "LH",
+          "startsWith": "220"
+        },
+        {
+          "airline": "LX",
+          "startsWith": "724"
+        },
+        {
+          "airline": "OS",
+          "startsWith": "257"
+        },
+        {
+          "airline": "SN",
+          "startsWith": "082"
+        },
+        {
+          "airline": "AZ",
+          "startsWith": "055"
+        }
+      ],
+      "airSearchTechnicalErrorHttpCodesRegex": "[4|5][0-9]{2}",
+      "promoCodeTrim": 3.0,
+      "defaultOfficeId": "NYCLH08BC",
+      "productTypeByAircraftNames": [
+        {
+          "aircraftName": "321",
+          "productType": "continental",
+          "manufacturer": "Airbus"
+        },
+        {
+          "aircraftName": "32M",
+          "productType": "continental",
+          "manufacturer": "Airbus"
+        },
+        {
+          "aircraftName": "32V",
+          "productType": "continental",
+          "manufacturer": "Airbus"
+        },
+        {
+          "aircraftName": "32A",
+          "productType": "continental",
+          "manufacturer": "Airbus"
+        },
+        {
+          "aircraftName": "32N",
+          "productType": "continental",
+          "manufacturer": "Airbus"
+        },
+        {
+          "aircraftName": "320",
+          "productType": "continental",
+          "manufacturer": "Airbus"
+        },
+        {
+          "aircraftName": "32Q",
+          "productType": "continental",
+          "manufacturer": "Airbus"
+        },
+        {
+          "aircraftName": "32B",
+          "productType": "continental",
+          "manufacturer": "Airbus"
+        },
+        {
+          "aircraftName": "20N",
+          "productType": "continental",
+          "manufacturer": "Airbus"
+        },
+        {
+          "aircraftName": "221",
+          "productType": "continental",
+          "manufacturer": "Airbus"
+        },
+        {
+          "aircraftName": "223",
+          "productType": "continental",
+          "manufacturer": "Airbus"
+        },
+        {
+          "aircraftName": "319",
+          "productType": "continental",
+          "manufacturer": "Airbus"
+        },
+        {
+          "aircraftName": "31K",
+          "productType": "continental",
+          "manufacturer": "Airbus"
+        },
+        {
+          "aircraftName": "388",
+          "productType": "intercontinental",
+          "manufacturer": "Airbus"
+        },
+        {
+          "aircraftName": "359",
+          "productType": "intercontinental",
+          "manufacturer": "Airbus"
+        },
+        {
+          "aircraftName": "346",
+          "productType": "intercontinental",
+          "manufacturer": "Airbus"
+        },
+        {
+          "aircraftName": "343",
+          "productType": "intercontinental",
+          "manufacturer": "Airbus"
+        },
+        {
+          "aircraftName": "34A",
+          "productType": "intercontinental",
+          "manufacturer": "Airbus"
+        },
+        {
+          "aircraftName": "333",
+          "productType": "intercontinental",
+          "manufacturer": "Airbus"
+        },
+        {
+          "aircraftName": "332",
+          "productType": "intercontinental",
+          "manufacturer": "Airbus"
+        },
+        {
+          "aircraftName": "33Y",
+          "productType": "intercontinental",
+          "manufacturer": "Airbus"
+        },
+        {
+          "aircraftName": "339",
+          "productType": "intercontinental",
+          "manufacturer": "Airbus"
+        },
+        {
+          "aircraftName": "35S",
+          "productType": "intercontinental",
+          "manufacturer": "Airbus"
+        },
+        {
+          "aircraftName": "359",
+          "productType": "intercontinental",
+          "manufacturer": "Airbus"
+        },
+        {
+          "aircraftName": "35Z",
+          "productType": "intercontinental",
+          "manufacturer": "Airbus"
+        },
+        {
+          "aircraftName": "E95",
+          "productType": "continental",
+          "manufacturer": "Embraer"
+        },
+        {
+          "aircraftName": "E90",
+          "productType": "continental",
+          "manufacturer": "Embraer"
+        },
+        {
+          "aircraftName": "CR9",
+          "productType": "continental",
+          "manufacturer": "Bombardier"
+        },
+        {
+          "aircraftName": "CRK",
+          "productType": "continental",
+          "manufacturer": "Bombardier"
+        },
+        {
+          "aircraftName": "748",
+          "productType": "intercontinental",
+          "manufacturer": "Boeing"
+        },
+        {
+          "aircraftName": "744",
+          "productType": "intercontinental",
+          "manufacturer": "Boeing"
+        },
+        {
+          "aircraftName": "77W",
+          "productType": "intercontinental",
+          "manufacturer": "Boeing"
+        },
+        {
+          "aircraftName": "772",
+          "productType": "intercontinental",
+          "manufacturer": "Boeing"
+        },
+        {
+          "aircraftName": "763",
+          "productType": "intercontinental",
+          "manufacturer": "Boeing"
+        },
+        {
+          "aircraftName": "74H",
+          "productType": "intercontinental",
+          "manufacturer": "Boeing"
+        }
+      ],
+      "lhgListOfMarketsNotAllowedForASC": [
+        "IR",
+        "RU"
+      ],
+      "lhgListOfSSRsNotAllowedForASC": [
+        "FCSP"
+      ],
+      "enableOnboardCateringBenefit": true,
+      "enableCashUpgradeFeature": true,
+      "lhgExcludedSkeletalRoutes": [
+        "availability-complex",
+        "rebooking/availability",
+        "reward/availability"
+      ],
+      "lhgSkeletalRoutes": [
+        "availability"
+      ],
+      "unitedAirlinesStaticLink": "https://www.united.com/xx/xx/manageres/mytrips",
+      "prioritizeClosedUserGroupConfigFromCms": false,
+      "knownGdsOIDSuffixes": [
+        "08BC",
+        "08MM",
+        "08AA"
+      ],
+      "lhgListOfFlightStatusCodesAllowedForASC": [
+        "HK",
+        "KK",
+        "RR"
+      ],
+      "filterOnboardCateringWithPriceChangedWarning": true,
+      "serviceCenterOrPayByLinkOID": [
+        {
+          "OIDNumberStart": "0200",
+          "OIDNumberEnd": "0240",
+          "tenant": "LH"
+        },
+        {
+          "OIDNumberStart": "0707",
+          "OIDNumberEnd": "0707",
+          "tenant": "LH"
+        },
+        {
+          "OIDNumberStart": "0980",
+          "OIDNumberEnd": "0980",
+          "tenant": "LH"
+        },
+        {
+          "OIDNumberStart": "0983",
+          "OIDNumberEnd": "0983",
+          "tenant": "LH"
+        },
+        {
+          "OIDNumberStart": "120",
+          "OIDNumberEnd": "126",
+          "tenant": "LX"
+        },
+        {
+          "OIDNumberStart": "101",
+          "OIDNumberEnd": "101",
+          "tenant": "OS"
+        },
+        {
+          "OIDNumberStart": "250",
+          "OIDNumberEnd": "250",
+          "tenant": "OS"
+        },
+        {
+          "OIDNumberStart": "270",
+          "OIDNumberEnd": "270",
+          "tenant": "OS"
+        },
+        {
+          "OIDNumberStart": "280",
+          "OIDNumberEnd": "280",
+          "tenant": "OS"
+        },
+        {
+          "OIDNumberStart": "290",
+          "OIDNumberEnd": "290",
+          "tenant": "OS"
+        },
+        {
+          "OIDNumberStart": "100",
+          "OIDNumberEnd": "100",
+          "tenant": "OS"
+        },
+        {
+          "OIDNumberStart": "102",
+          "OIDNumberEnd": "102",
+          "tenant": "OS"
+        },
+        {
+          "OIDNumberStart": "120",
+          "OIDNumberEnd": "121",
+          "tenant": "SN"
+        }
+      ],
+      "enableCabinUpsellTeaser": false,
+      "childRestrictionNumberOfChildAllowedPerAdult": 2.0,
+      "enableAllegrisChildRestrictions": true,
+      "enableReturnFlightButtonFeature": true,
+      "enableCheckInLinkOutUIIntegration": true,
+      "enableRailAndFlyFeature": true,
+      "enableRailAndFlyProminentVoucherLink": true,
+      "ficeAircrafts": [
+        {
+          "displayBadge": true,
+          "acv": "A35",
+          "suffix": "swissSenses",
+          "operatingAirlineCode": "LX"
+        },
+        {
+          "displayBadge": true,
+          "acv": "A36",
+          "suffix": "swissSenses",
+          "operatingAirlineCode": "LX"
+        },
+        {
+          "displayBadge": true,
+          "acv": "A42",
+          "suffix": "allegris",
+          "operatingAirlineCode": "LH"
+        },
+        {
+          "displayBadge": true,
+          "acv": "A45",
+          "suffix": "allegris",
+          "operatingAirlineCode": "LH"
+        },
+        {
+          "displayBadge": true,
+          "acv": "A46",
+          "suffix": "allegris",
+          "operatingAirlineCode": "LH"
+        },
+        {
+          "displayBadge": true,
+          "acv": "78F",
+          "suffix": "allegris",
+          "operatingAirlineCode": "LH"
+        },
+        {
+          "displayBadge": true,
+          "acv": "78K",
+          "suffix": "allegris",
+          "operatingAirlineCode": "LH"
+        },
+        {
+          "displayBadge": true,
+          "acv": "A74",
+          "suffix": "allegris",
+          "operatingAirlineCode": "LH"
+        },
+        {
+          "displayBadge": true,
+          "acv": "33F",
+          "suffix": "swissSenses",
+          "operatingAirlineCode": "LX"
+        },
+        {
+          "displayBadge": true,
+          "acv": "33R",
+          "suffix": "swissSenses",
+          "operatingAirlineCode": "LX"
+        },
+        {
+          "displayBadge": false,
+          "acv": "33S",
+          "suffix": "swissSenses",
+          "operatingAirlineCode": "LX"
+        },
+        {
+          "displayBadge": false,
+          "acv": "A43",
+          "suffix": "allegris",
+          "operatingAirlineCode": "LH"
+        },
+        {
+          "displayBadge": false,
+          "acv": "A44",
+          "suffix": "allegris",
+          "operatingAirlineCode": "LH"
+        },
+        {
+          "displayBadge": false,
+          "acv": "78G",
+          "suffix": "allegris",
+          "operatingAirlineCode": "LH"
+        },
+        {
+          "displayBadge": false,
+          "acv": "78J",
+          "suffix": "allegris",
+          "operatingAirlineCode": "LH"
+        },
+        {
+          "displayBadge": false,
+          "acv": "K74",
+          "suffix": "allegris",
+          "operatingAirlineCode": "LH"
+        },
+        {
+          "displayBadge": false,
+          "acv": "L74",
+          "suffix": "allegris",
+          "operatingAirlineCode": "LH"
+        },
+        {
+          "displayBadge": false,
+          "acv": "O74",
+          "suffix": "allegris",
+          "operatingAirlineCode": "LH"
+        },
+        {
+          "displayBadge": true,
+          "acv": "B74",
+          "suffix": "allegris",
+          "operatingAirlineCode": "LH"
+        },
+        {
+          "displayBadge": false,
+          "acv": "C74",
+          "suffix": "allegris",
+          "operatingAirlineCode": "LH"
+        },
+        {
+          "displayBadge": false,
+          "acv": "A37",
+          "suffix": "swissSenses",
+          "operatingAirlineCode": "LX"
+        }
+      ],
+      "enableWarningMessageMissingTravelerDocument": false,
+      "enableStopover": true,
+      "bcmRuleCodeMappingToSpecificMessageForSSR": [
+        {
+          "ruleCode": "EE_RULE_1",
+          "localizationKey": "lhg-confirmation-rebooking-ineligible.country"
+        },
+        {
+          "ruleCode": "EE_RULE_4",
+          "localizationKey": "lhg-confirmation-rebooking-ineligible.medicalService"
+        },
+        {
+          "ruleCode": "EE_RULE_5",
+          "localizationKey": "lhg-confirmation-rebooking-ineligible.wheelchair"
+        },
+        {
+          "ruleCode": "EE_RULE_6",
+          "localizationKey": "lhg-confirmation-rebooking-ineligible.milesAndMore"
+        },
+        {
+          "ruleCode": "EE_RULE_7",
+          "localizationKey": "lhg-confirmation-rebooking-ineligible.loyalty"
+        },
+        {
+          "ruleCode": "EE_RULE_8",
+          "localizationKey": "lhg-confirmation-rebooking-ineligible.pet"
+        },
+        {
+          "ruleCode": "EE_RULE_9",
+          "localizationKey": "lhg-confirmation-rebooking-ineligible.childAlone"
+        },
+        {
+          "ruleCode": "EE_RULE_10",
+          "localizationKey": "lhg-confirmation-rebooking-ineligible.sportEquipment"
+        },
+        {
+          "ruleCode": "EE_RULE_11",
+          "localizationKey": "lhg-confirmation-rebooking-ineligible.specialService"
+        },
+        {
+          "ruleCode": "EE_RULE_12",
+          "localizationKey": "lhg-confirmation-rebooking-ineligible.firstClass"
+        },
+        {
+          "ruleCode": "EE_RULE_13",
+          "localizationKey": "lhg-confirmation-rebooking-ineligible.upgrade"
+        },
+        {
+          "ruleCode": "EE_RULE_14",
+          "localizationKey": "lhg-confirmation-rebooking-ineligible.specialAssistance"
+        },
+        {
+          "ruleCode": "EE_RULE_15",
+          "localizationKey": "lhg-confirmation-rebooking-ineligible.childAlone"
+        },
+        {
+          "ruleCode": "012",
+          "localizationKey": "lhg-confirmation-rebooking-ineligible.upgrade"
+        }
+      ],
+      "closedUserGroupModifySearchRestrictions": [],
+      "enableCashUpgrade2LinkOutFeature": true,
+      "countryCodeUsingAlternativeMinCheckInWindow": [
+        "US",
+        "CA"
+      ],
+      "travelerDisplayOption": "PAGE",
+      "enableSuitePlusTeaser": false,
+      "enableMileageCalculatorEngine": false
+    }
+  },
+  {
+    "name": "ConfirmationConfig",
+    "library": "@lhg/lh",
+    "config": {
+      "isServicingAllowed": true,
+      "showYiluWidget": true,
+      "componentOrders": [
+        "insuranceTeaser",
+        "co2Neutralisation"
+      ],
+      "componentOrdersForMMB": [
+        "insuranceTeaser",
+        "co2Neutralisation"
+      ],
+      "enableRedirectionForMMB": true,
+      "displayRefundButton": false,
+      "isRefxATCFlow": true,
+      "useDynamicFareBenefits": true,
+      "fareBenefitsStaticFallback": true,
+      "showReviewConditions": true,
+      "showDangerousGoodsPolicies": false,
+      "showCreditCardFee": false,
+      "showReceipts": true,
+      "showBaggagePolicies": true,
+      "redirectToSelfReaccFlowFromMMB": true,
+      "carTeaserPosition": "none",
+      "carTeaserUrl": "",
+      "amopIdsForTransactionIdDisplay": [],
+      "enableActivitiesWidget": false,
+      "flowsForGetReceiptButton": [],
+      "useAmadeusServiceChangerForSeats": "required",
+      "isOnlineTicketIssuancePermitted": true,
+      "isOnlineTimeToThinkEmdIssuancePermitted": true,
+      "enablePlusgradeTeaser": false,
+      "plusgradeTeaserPosition": "top",
+      "useAmadeusServiceChangerForServices": "never",
+      "shouldSendBootstrapConfigToRefund": true,
+      "shouldSendBootstrapConfigToSelfReacc": false,
+      "setPreferredExpirationDateTimeForDeferredPayment": "sessionValidity",
+      "enableSelfReaccEntryForTenantTicketsAndDocuments": true,
+      "selfReaccAllowedTenantEntrys": [
+        "LH",
+        "LX",
+        "SN",
+        "OS"
+      ],
+      "enableFlightUpgradesWithMiles": false,
+      "enableRebookViaChatAssistant": true,
+      "enableBespokeItineraryDetailsComponent": true
+    }
+  },
+  {
+    "name": "LastCallConfig",
+    "library": "@lhg/lh",
+    "config": {
+      "showMessageAndTimerBar": true,
+      "inactivityDuration": 180.0,
+      "messageTimer": 900.0,
+      "messageDuration": 15.0,
+      "activateStickyFooter": true
+    }
+  },
+  {
+    "name": "ServicesConfig",
+    "library": "@lhg/lh",
+    "config": {
+      "bookingServiceCategorySelectionCustomComponentKey": "",
+      "multiCurrencySelectorContCustomComponentKey": "",
+      "servicesBookedByAsynchronousProcess": [
+        {
+          "specialServiceRequestCode": "CHML",
+          "operatingAirlineCode": "SN"
+        },
+        {
+          "specialServiceRequestCode": "CHML",
+          "operatingAirlineCode": "LX"
+        }
+      ]
+    }
+  },
+  {
+    "name": "SecondaryTeasersConfig",
+    "library": "@lhg/lh",
+    "config": {
+      "isCollapsible": false,
+      "displayPlusIcon": false
+    }
+  },
+  {
+    "name": "TenantRedirectionMessageContConfig",
+    "library": "@lhg/lh",
+    "config": {
+      "supportedMarkets": [
+        "TIALH08AA",
+        "TIALH08BC",
+        "ALGLH08AA",
+        "ALGLH08BC",
+        "MADLH08AA",
+        "BUELH08AA",
+        "SYDLH08AA",
+        "SYDLH08BC",
+        "VIELH08AA",
+        "VIELH08BC",
+        "BAKLH08AA",
+        "BAKLH08BC",
+        "BAHLH08AA",
+        "BAHLH08BC",
+        "MSQLH08AA",
+        "MSQLH08BC",
+        "BRULH08AA",
+        "BRULH08BC",
+        "COOLH08BC",
+        "SJJLH08AA",
+        "SJJLH08BC",
+        "SAOLH08AA",
+        "SAOLH08BC",
+        "SOFLH08AA",
+        "SOFLH08BC",
+        "YTOLH08AA",
+        "YTOLH08BC",
+        "SCLLH08AA",
+        "SCLLH08BC",
+        "BJSLH08AA",
+        "BJSLH08BC",
+        "BOGLH08AA",
+        "BOGLH08BC",
+        "PNRLH08AA",
+        "FIHLH08BC",
+        "ZAGLH08AA",
+        "ZAGLH08BC",
+        "LCALH08AA",
+        "LCALH08BC",
+        "PRGLH08AA",
+        "PRGLH08BC",
+        "CPHLH08AA",
+        "CPHLH08BC",
+        "CAILH08AA",
+        "CAILH08BC",
+        "SSGLH08AA",
+        "SSGLH08BC",
+        "ASMLH08AA",
+        "TLLLH08AA",
+        "TLLLH08BC",
+        "ADDLH08BC",
+        "HELLH08AA",
+        "HELLH08BC",
+        "PARLH08AA",
+        "PARLH08BC",
+        "LBVLH08AA",
+        "TBSLH08AA",
+        "TBSLH08BC",
+        "FRALH010Z",
+        "FRALH08BC",
+        "ACCLH08AA",
+        "ACCLH08BC",
+        "ATHLH08AA",
+        "ATHLH08BC",
+        "HKGLH08AA",
+        "HKGLH08BC",
+        "BUDLH08AA",
+        "BUDLH08BC",
+        "KEFLH08AA",
+        "KEFLH08BC",
+        "DELLH08AA",
+        "DELLH08BC",
+        "JKTLH08AA",
+        "JKTLH08BC",
+        "THRLH08AA",
+        "THRLH08BC",
+        "BGWLH08AA",
+        "BGWLH08BC",
+        "DUBLH08AA",
+        "DUBLH08BC",
+        "TLVLH08AA",
+        "TLVLH08BC",
+        "MILLH08AA",
+        "MILLH08BC",
+        "TYOLH08AA",
+        "TYOLH08BC",
+        "AMMLH08AA",
+        "AMMLH08BC",
+        "ALALH08AA",
+        "ALALH08BC",
+        "NBOLH08AA",
+        "NBOLH08BC",
+        "SELLH08AA",
+        "SELLH08BC",
+        "FRALH010Z",
+        "PRNLH08BC",
+        "KWILH08AA",
+        "KWILH08BC",
+        "RIXLH08AA",
+        "RIXLH08BC",
+        "BEYLH08AA",
+        "BEYLH08BC",
+        "TIPLH08AA",
+        "TIPLH08BC",
+        "ZRHLH08AA",
+        "VNOLH08AA",
+        "VNOLH08BC",
+        "BRULH08AA",
+        "LUXLH08BC",
+        "KULLH08AA",
+        "KULLH08BC",
+        "MLELH08AA",
+        "MLELH08BC",
+        "MLALH08AA",
+        "MLALH08BC",
+        "MRULH08AA",
+        "MRULH08BC",
+        "MEXLH08AA",
+        "MEXLH08BC",
+        "KIVLH08AA",
+        "RMOLH08BC",
+        "PARLH08AA",
+        "BEGLH08AA",
+        "CASLH08AA",
+        "CMNLH08BC",
+        "AMSLH08AA",
+        "AMSLH08BC",
+        "AKLLH08AA",
+        "AKLLH08BC",
+        "LOSLH08AA",
+        "LOSLH08BC",
+        "OSLLH08AA",
+        "OSLLH08BC",
+        "MCTLH08AA",
+        "MCTLH08BC",
+        "NYCLH08YZ",
+        "MNLLH08AA",
+        "MNLLH08BC",
+        "WAWLH08AA",
+        "WAWLH08BC",
+        "LISLH08AA",
+        "LISLH08BC",
+        "SJULH08AA",
+        "SJULH08BC",
+        "DOHLH08AA",
+        "DOHLH08BC",
+        "BUHLH08AA",
+        "BUHLH08BC",
+        "NYCLH08YZ",
+        "NYCLH08BC",
+        "RUHLH08AA",
+        "RUHLH08BC",
+        "BEGLH08AA",
+        "BEGLH08BC",
+        "SINLH08AA",
+        "SINLH08BC",
+        "BTSLH08AA",
+        "BTSLH08BC",
+        "LJULH08AA",
+        "LJULH08BC",
+        "JNBLH08AA",
+        "JNBLH08BC",
+        "MADLH08AA",
+        "MADLH08BC",
+        "STOLH08AA",
+        "STOLH08BC",
+        "ZRHLH08AA",
+        "ZRHLH08BC",
+        "TPELH08AA",
+        "TPELH08BC",
+        "BKKLH08AA",
+        "BKKLH08BC",
+        "TUNLH08AA",
+        "TUNLH08BC",
+        "ISTLH08AA",
+        "ISTLH08BC",
+        "ASBLH08AA",
+        "ASBLH08BC",
+        "IEVLH08AA",
+        "IEVLH08BC",
+        "DXBLH08AA",
+        "DXBLH08BC",
+        "LONLH08AA",
+        "LONLH08BC",
+        "NYCLH08YZ",
+        "NYCLH08BC",
+        "TASLH08AA",
+        "CCSLH08AA",
+        "CCSLH08BC",
+        "SGNLH08AA",
+        "SGNLH08BC",
+        "SAHLH08AA"
+      ],
+      "activateVOLRedirection": true,
+      "redirectToCorrectTenantForInvol": true
+    }
+  },
+  {
+    "name": "LhgSportEquipmentBannerConfig",
+    "library": "@lhg/lh",
+    "config": {
+      "displaySportEquipmentBanner": true
+    }
+  },
+  {
+    "name": "GenericFailureConfig",
+    "library": "@lhg/lh",
+    "config": {
+      "seatSoldOutErrorDetails": [
+        {
+          "code": "37181",
+          "detail": "34651 SEGMENT SELL FAILURE - Not Available but Waitlist is Open"
+        },
+        {
+          "code": "37181",
+          "detail": "34651 SEGMENT SELL FAILURE - Not Available and Waitlist is Closed"
+        },
+        {
+          "code": "37181",
+          "detail": "34651 SEGMENT SELL FAILURE - NOT AVAILABLE BUT WAITLIST OPEN"
+        },
+        {
+          "code": "37181",
+          "detail": "34651 SEGMENT SELL FAILURE - NOT AVAILABLE AND WAITLIST CLOSED"
+        },
+        {
+          "code": "37181",
+          "detail": "34651 SEGMENT SELL FAILURE - IGNORE AND RE-ENTER"
+        },
+        {
+          "code": "37181",
+          "detail": "34651 SEGMENT SELL FAILURE - SELL REFUSED"
+        },
+        {
+          "code": "37181",
+          "detail": "37937 INVALID FLIGHT STATUS"
+        }
+      ]
+    }
+  },
+  {
+    "name": "SuitePlusTeaserContConfig",
+    "library": "@lhg/lh",
+    "config": {
+      "teaserImages": [
+        {
+          "imagePath": "/img/rich-content/senses-suite-plus.jpg",
+          "ficeSuffix": "swissSenses"
+        }
+      ],
+      "seatIdentifier": "1D",
+      "allowedPaxCombinations": [
+        "ADT_CHD",
+        "ADT_ADT",
+        "ADT_ADT_INF",
+        "B15_B15",
+        "ADT_B15",
+        "ADT_B15_INF"
+      ],
+      "allowedFiceProducts": [
+        "allegris",
+        "swissSenses"
+      ],
+      "allowedCabin": "first",
+      "phoneNumbers": [
+        {
+          "number": "+49 69 86 799 444",
+          "countryCode": "DE",
+          "ficeSuffix": "allegris"
+        },
+        {
+          "number": "+1 855 427 4377",
+          "countryCode": "US",
+          "ficeSuffix": "allegris"
+        },
+        {
+          "number": "+41 44 564 11 00",
+          "countryCode": "CH",
+          "ficeSuffix": "swissSenses"
+        }
+      ]
+    }
+  },
+  {
+    "name": "LhgFlightFaresPresConfig",
+    "library": "@lhg/lh",
+    "config": {
+      "showInstructions": true,
+      "childRestrictedFareCabins": [
+        "business"
+      ],
+      "upsellTeaserMaxPriceDifference": 25.0,
+      "countriesWithoutFareUpsellOverlayDialog": [
+        "IT"
+      ],
+      "fareSelectionTwoClicks": true,
+      "messagePosition": "middle",
+      "activateFareUpsellOverlay": true,
+      "lhgAirlineCodes": [
+        "LH",
+        "LX",
+        "OS",
+        "SN",
+        "4Y",
+        "EN",
+        "WK",
+        "CL",
+        "2Y",
+        "BT"
+      ],
+      "enableSortAirBoundItemsByFareFamilyHierarchy": true
+    }
+  },
+  {
+    "name": "RetargetingToolboxContConfig",
+    "library": "@lhg/lh",
+    "config": {
+      "timeToDepartureCutoff": 180.0,
+      "enableExitIntent": true,
+      "inactivityTimeout": 210.0,
+      "exitIntentDelay": 120.0
+    }
+  },
+  {
+    "name": "LhgManageBookingItineraryCardContConfig",
+    "library": "@lhg/lh",
+    "config": {
+      "showZeroAmount": true,
+      "fallbackCurrencyName": "EURO",
+      "displayCabins": true,
+      "fallbackCurrencyCode": "EUR",
+      "airlineLogosEnabled": true,
+      "showInformationHeader": true,
+      "fallbackCurrencyDecimalPlaces": 2.0,
+      "amountDisplaySize": "default",
+      "useLhgRebookFlightCardPresComponent": false
+    }
+  },
+  {
+    "name": "UpsellComplexFlowContConfig",
+    "library": "@refx/booking-components",
+    "config": {
+      "boundTimelineType": "secondary",
+      "expanded": false,
+      "showSearchNewFlightButton": false,
+      "displayCollapseButton": false,
+      "displayChangeFlightButton": false,
+      "displayMessageWhenChangeNotPossible": false,
+      "displayYourFareAfterJourneyDetails": true,
+      "displayDatesInSubHeader": false,
+      "displayTooltip": false,
+      "showMoreBenefitsLink": false,
+      "showTripTypeHeader": false,
+      "enableFixedWidthView": false,
+      "showFareBenefitsPerSegment": false,
+      "noFlightsFoundImagePath": "img/no-flight-found.svg",
+      "noFlightsFoundLinkType": "routerLink",
+      "onlyCloseToDepartureFlightsFoundImagePath": "img/flight-too-close-to-departure/only-too-close-to-departure-flight-found.svg",
+      "onlyCloseToDepartureFlightsFoundLinkType": "href",
+      "fareFamiliesWithRecommendedTag": [],
+      "messagePosition": "middle",
+      "cabinsToStylePrioritized": [
+        "first",
+        "business",
+        "ecoPremium",
+        "eco"
+      ],
+      "closedUserGroupConfig": [
+        {
+          "fareMatchingAttribute": "CORPORATE_CODE",
+          "match": "",
+          "highlightTypeId": "corporate"
+        }
+      ],
+      "displayCarbonEmission": false
+    }
+  },
+  {
+    "name": "UpsellPremiumContConfig",
+    "library": "@refx/booking-components",
+    "config": {
+      "defaultSortingMethod": "relevance",
+      "secondLevelSortingMethod": "earliestDeparture",
+      "showCloseToDepartureFlights": true,
+      "stopOverIndicatorEnabled": false,
+      "stopOverDurationWarningLimit": 7200.0,
+      "upsellPremiumPresCustomKey": "",
+      "fareFamiliesWithRecommendedTag": [
+        "BFEUM4NFGR",
+        "BFEUC3NFGR",
+        "BFCHM4NFGR",
+        "BFCHC3NFGR",
+        "HIGHM4NFGR",
+        "HIGHC3NFGR",
+        "WWMRFICGR",
+        "WWPRFICGR",
+        "WWCRFICGR",
+        "WWFRFICGR",
+        "PLANETBLUM",
+        "PLANETBLUC",
+        "WWMRGICGR",
+        "WWPRGICGR",
+        "WWCRGICGR",
+        "WWFRGICGR"
+      ],
+      "availableFilteringMethodsInRewardFlow": [
+        "departure",
+        "arrival",
+        "stops",
+        "operatingAirlines"
+      ],
+      "availableSortingMethods": [
+        "relevance",
+        "price",
+        "earliestDeparture",
+        "latestDeparture",
+        "duration"
+      ],
+      "availableFilteringMethods": [
+        "price",
+        "duration",
+        "departure",
+        "arrival",
+        "stops",
+        "operatingAirlines"
+      ],
+      "closedUserGroupConfig": [
+        {
+          "fareMatchingAttribute": "CORPORATE_CODE",
+          "match": "G1",
+          "highlightTypeId": "MTC"
+        },
+        {
+          "fareMatchingAttribute": "FARE_CLASS",
+          "match": "[a-zA-Z0-9]+PQ[A-Za-z0-9]+",
+          "highlightTypeId": "PROMOPLUS"
+        },
+        {
+          "fareMatchingAttribute": "TICKET_DESIGNATOR",
+          "match": "OGBB",
+          "highlightTypeId": "SPECIAL"
+        },
+        {
+          "fareMatchingAttribute": "TICKET_DESIGNATOR",
+          "match": "MIBL",
+          "highlightTypeId": "SPECIAL"
+        },
+        {
+          "fareMatchingAttribute": "TICKET_DESIGNATOR",
+          "match": "DXSF",
+          "highlightTypeId": "STUDENT"
+        }
+      ],
+      "displayCarbonEmission": false
+    }
+  },
+  {
+    "name": "UpsellTeaserContConfig",
+    "library": "@refx/booking-components",
+    "config": {
+      "upsellTeaserImageUrl": "img/rich-content/upsell-teaser.png",
+      "cabinMaxPriceDifference": 0.0,
+      "ffMaxPriceDifference": 0.0,
+      "makeUpsellCallOnlyIfSameFareFamilyCodes": true
+    }
+  },
+  {
+    "name": "UpsellPremiumExchangeContConfig",
+    "library": "@refx/booking-components",
+    "config": {
+      "defaultSortingMethod": "relevance",
+      "secondLevelSortingMethod": "earliestDeparture",
+      "showCloseToDepartureFlights": true,
+      "includePenaltyInFirstBoundPriceOnly": false,
+      "availableFilteringMethods": [
+        "price",
+        "departure",
+        "arrival",
+        "stops",
+        "operatingAirlines"
+      ],
+      "availableSortingMethods": [
+        "price",
+        "earliestDeparture",
+        "latestDeparture",
+        "duration",
+        "relevance"
+      ],
+      "stopOverDurationWarningLimit": 7200.0,
+      "stopOverIndicatorEnabled": false
+    }
+  },
+  {
+    "name": "TravelerManagementContConfig",
+    "library": "@refx/booking-components",
+    "config": {
+      "displayApisInBookingFlow": false,
+      "displayApisInMmbFlow": true,
+      "frequentFlyerDetailsRequired": false,
+      "frequentFlyerShowSubmitButton": false,
+      "programs": [
+        "LH",
+        "AC",
+        "NZ",
+        "NH",
+        "CX",
+        "OZ",
+        "CM",
+        "MS",
+        "AI",
+        "KM",
+        "BR",
+        "SQ",
+        "LA",
+        "AV",
+        "UA",
+        "A3",
+        "TK",
+        "CA",
+        "TG",
+        "ET",
+        "TP",
+        "AZ",
+        "UK",
+        "SA"
+      ],
+      "showFreqFlyerNotice": false,
+      "displayAirlineCode": false,
+      "defaultProgram": "",
+      "shouldDisableFrequentFlyerUpdate": false,
+      "displayEmergencyContact": false,
+      "isEmergencyContactMandatory": false,
+      "showEmergencyContactName": true,
+      "travelerManagementPresCustomKey": "",
+      "displayGDPRConsentInRewardFlow": true,
+      "enableNewsLetterSubscription": false,
+      "newsletterBasePath": "https://amadeus.com/newsletter.php",
+      "newsletterSubscription": "NEWSLETTER_SUBSCRIPTION",
+      "disableFieldsWhenUserInfoPrefilled": false,
+      "frequentFlyerContComponentKey": "",
+      "shouldLockProgramInRewardFlow": false,
+      "shouldUpdateFrequentFlyerCardsInCartWithSponsor": true,
+      "newsletterSubscriptionWaitingInterval": 1000.0,
+      "showAdditionalInfoMessageForPaxSinglePage": false,
+      "showFillInfoMessageForPaxSinglePage": true
+    }
+  },
+  {
+    "name": "ModifySearchContConfig",
+    "library": "@refx/booking-components",
+    "config": {
+      "shouldDisplayCabin": true,
+      "modifySearchCalendarRangeDays": 365.0,
+      "shouldDisplayMultiCityOption": false,
+      "shouldDisplaySpanishResidentDiscount": false,
+      "paxListToDisplay": [
+        "ADT",
+        "B15",
+        "CHD",
+        "INF"
+      ],
+      "exclusion": [],
+      "discount": [],
+      "discountPaxCode": [],
+      "portalFacts": "",
+      "enableOriginDestinationModification": true,
+      "showModifyExpansionButton": true,
+      "showModifyCancelButton": false,
+      "modifySearchPresComponentCutomKey": "",
+      "shouldHighlightSearchText": true
+    }
+  },
+  {
+    "name": "FlightDetailsConfig",
+    "library": "@refx/shared-components",
+    "config": {
+      "hideItinDetailsLink": false,
+      "airlineLogosEnabled": true,
+      "useDefaultLogoWhenNoAirlineCode": false,
+      "airlineLogoList": [
+        "2L",
+        "4Y",
+        "AC",
+        "AF",
+        "AI",
+        "AZ",
+        "BT",
+        "CL",
+        "EN",
+        "ET",
+        "EW",
+        "KC",
+        "LH",
+        "LX",
+        "MS",
+        "OS",
+        "SA",
+        "SN",
+        "SQ",
+        "UA",
+        "WK",
+        "WY",
+        "TF",
+        "WX",
+        "A3",
+        "VL"
+      ],
+      "airlineLogosPath": "img/airlines/icon-${airlineCode}.svg",
+      "isSingleLineDisplay": true,
+      "displayCabinChanges": false,
+      "showFlightDetailsStatusCapsule": false,
+      "displayFareFamily": true
+    }
+  },
+  {
+    "name": "BoundTimelineConfig",
+    "library": "@refx/shared-components",
+    "config": {
+      "showStopInformation": true,
+      "showTerminal": true,
+      "displayTypedLabelForStops": false,
+      "showAirportNameOrCode": "code"
+    }
+  },
+  {
+    "name": "ApisRegulatoryDetailsContConfig",
+    "library": "@refx/shared-components",
+    "config": {
+      "useDocumentTypesCustomLogic": false,
+      "displayApisAddressFields": true,
+      "toggleButtonColorPalette": "primary",
+      "expandPanelByDefault": false,
+      "displayAddDocumentButton": true,
+      "displayRemoveDocumentButton": true,
+      "useDOBNativeInput": false,
+      "documentNumberMaxLength": 15.0,
+      "issuancePlaceMaxLength": 99.0,
+      "birthPlaceMaxLength": 99.0,
+      "expiryDateYearsRange": 10.0,
+      "secondaryDocumentTypeList": [
+        "redressNumber",
+        "knownTravellerNumber",
+        "visa",
+        "permanentResidentCard"
+      ],
+      "autofillIssuingCountry": true,
+      "allowApiRegulatoryDocumentTypeOnce": true,
+      "line1Configuration": "required",
+      "line2Configuration": "visible",
+      "zipCodeConfiguration": "required",
+      "cityConfiguration": "required",
+      "countryConfiguration": "required",
+      "stateConfiguration": "required",
+      "locationConfiguration": "hidden",
+      "addressFieldLength": 35.0,
+      "zipCodeFieldLength": 17.0,
+      "regulatoryAddressZipCodePattern": "[a-zA-Z0-9 ]{1,20}",
+      "addressZipCodePattern": "[a-zA-Z0-9 -]{1,20}",
+      "cityFieldLength": 30.0,
+      "locationFieldDisplayType": "radio",
+      "addressLineFieldPattern": "^[a-zA-Z0-9][a-zA-Z0-9 .&/#-ß]*$",
+      "accentedAddressLineFieldPattern": "^[0-9a-zA-ZŠŒŽšœœžŸŸ£¥ª¯³¹¿ÀàÁáÂâÃãÄäÅåÆæÇçÈèÉéÊêËëÌìÍíÎîÏïÑñÒòÓóÔôÕõÖöØøßÙùÚúÛûÜüÝýÿÐðÞþ][0-9a-zA-ZŠŒŽšœœžŸŸ£¥ª¯³¹¿ÀàÁáÂâÃãÄäÅåÆæÇçÈèÉéÊêËëÌìÍíÎîÏïÑñÒòÓóÔôÕõÖöØøßÙùÚúÛûÜüÝýÿÐðÞþ ]*$",
+      "accentedRegulatoryAddressCityNamePattern": "^[a-zA-ZŠŒŽšœœžŸŸ£¥ª¯³¹¿ÀàÁáÂâÃãÄäÅåÆæÇçÈèÉéÊêËëÌìÍíÎîÏïÑñÒòÓóÔôÕõÖöØøßÙùÚúÛûÜüÝýÿÐðÞþ -]+$",
+      "accentedAddressCityNamePattern": "^[a-zA-ZŠŒŽšœœžŸŸ£¥ª¯³¹¿ÀàÁáÂâÃãÄäÅåÆæÇçÈèÉéÊêËëÌìÍíÎîÏïÑñÒòÓóÔôÕõÖöØøßÙùÚúÛûÜüÝýÿÐðÞþ -]+$",
+      "accentedRegulatoryAddressZipCodePattern": "^[a-zA-Z0-9ŠŒŽšœœžŸŸ£¥ª¯³¹¿ÀàÁáÂâÃãÄäÅåÆæÇçÈèÉéÊêËëÌìÍíÎîÏïÑñÒòÓóÔôÕõÖöØøßÙùÚúÛûÜüÝýÿÐðÞþ ]+$",
+      "accentedAddressZipCodePattern": "^[a-zA-Z0-9ŠŒŽšœœžŸŸ£¥ª¯³¹¿ÀàÁáÂâÃãÄäÅåÆæÇçÈèÉéÊêËëÌìÍíÎîÏïÑñÒòÓóÔôÕõÖöØøßÙùÚúÛûÜüÝýÿÐðÞþ -]+$",
+      "locationFieldOrder": [
+        "homeAddress",
+        "destinationAddress"
+      ],
+      "fieldsToDisableInRewardFlowForPrimaryProfile": []
+    }
+  },
+  {
+    "name": "CalendarPresConfig",
+    "library": "@refx/shared-components",
+    "config": {
+      "minHeight": 60.0,
+      "maxHeight": 100.0,
+      "displayType": "flat",
+      "selectedDateIcon": "",
+      "expandedOnLoad": true,
+      "alwaysExpanded": true,
+      "displayDateOnSelectedDay": true,
+      "displayCalendarWidget": false,
+      "displayMoreDatesButtons": true,
+      "displayCalendarSkeleton": true
+    }
+  },
+  {
+    "name": "SegmentDetailsPresConfig",
+    "library": "@refx/shared-components",
+    "config": {
+      "timelineIcon": "bullet",
+      "displayDurationOnLeftTimeline": true,
+      "displayFlightInfoAfterTimeline": true,
+      "displayFlightInfoInTimeline": false,
+      "displayDurationInSegmentInfo": false,
+      "displayFamilyFareSegmentInfo": true,
+      "displayStatusCode": false,
+      "displayBookingClassSegmentInfo": false,
+      "displayCabins": true,
+      "airlineLogosEnabled": true,
+      "useDefaultLogoWhenNoAirlineCode": false,
+      "airlineLogoList": [
+        "2L",
+        "4Y",
+        "A3",
+        "AC",
+        "AF",
+        "AI",
+        "AZ",
+        "BT",
+        "CL",
+        "EN",
+        "ET",
+        "EW",
+        "KC",
+        "LH",
+        "LX",
+        "MS",
+        "OS",
+        "SA",
+        "SN",
+        "SQ",
+        "UA",
+        "WK",
+        "WY",
+        "VL"
+      ],
+      "airlineLogosPath": "img/airlines/icon-${airlineCode}.svg",
+      "notchAttachedToUpperContainer": false,
+      "notchCentered": false
+    }
+  },
+  {
+    "name": "AirBoundsFilteringDialogPresConfig",
+    "library": "@refx/shared-components",
+    "config": {
+      "dateTimeFilterOptions": [
+        {
+          "toMinutes": 59.0,
+          "fromHour": 0.0,
+          "fromMinutes": 0.0,
+          "toHour": 11.0
+        },
+        {
+          "toMinutes": 59.0,
+          "fromHour": 12.0,
+          "fromMinutes": 0.0,
+          "toHour": 17.0
+        },
+        {
+          "toMinutes": 59.0,
+          "fromHour": 18.0,
+          "fromMinutes": 0.0,
+          "toHour": 23.0
+        }
+      ],
+      "priceStepValue": 10.0,
+      "displayCloseBtn": "bottom",
+      "expandedFilters": [
+        "price",
+        "departure",
+        "arrival",
+        "stops",
+        "operatingAirlines"
+      ]
+    }
+  },
+  {
+    "name": "TransferredServicesConfig",
+    "library": "@refx/shared-components",
+    "config": {
+      "showTransferredServicesLink": false,
+      "standardSeats": [
+        "A",
+        "N",
+        "W",
+        "WA",
+        "9"
+      ],
+      "specialSeats": [
+        "B",
+        "L",
+        "E",
+        "O"
+      ],
+      "showLostOrDegradedServices": true
+    }
+  },
+  {
+    "name": "RefxComponentsCommonRuntimeConfig",
+    "library": "@refx/shared-common",
+    "config": {
+      "globalShowContactInfoStandalone": false,
+      "globalIncludeCallbackParameter": true,
+      "globalOnlineOfficeIdPattern": "^(([a-zA-Z]{3}(LX|OS|LH|SN|AZ)(01FP|(08(BC|AA|CG|AT|AF))))|FRALH010Z|NYCLH08YZ)$",
+      "globalSupportedPTC": [
+        {
+          "maxDobRestrictionReference": "outbound",
+          "code": "ADT",
+          "maxAge": 150.0,
+          "dobOffset": 0.0,
+          "minAge": 12.0,
+          "minDobRestrictionReference": "outbound"
+        },
+        {
+          "maxDobRestrictionReference": "outbound",
+          "code": "B12",
+          "maxAge": 13.0,
+          "dobOffset": 0.0,
+          "minAge": 12.0,
+          "minDobRestrictionReference": "outbound"
+        },
+        {
+          "maxDobRestrictionReference": "outbound",
+          "code": "B13",
+          "maxAge": 14.0,
+          "dobOffset": 0.0,
+          "minAge": 13.0,
+          "minDobRestrictionReference": "outbound"
+        },
+        {
+          "maxDobRestrictionReference": "outbound",
+          "code": "B14",
+          "maxAge": 15.0,
+          "dobOffset": 0.0,
+          "minAge": 14.0,
+          "minDobRestrictionReference": "outbound"
+        },
+        {
+          "maxDobRestrictionReference": "outbound",
+          "code": "B15",
+          "maxAge": 16.0,
+          "dobOffset": 0.0,
+          "minAge": 12.0,
+          "minDobRestrictionReference": "outbound"
+        },
+        {
+          "maxDobRestrictionReference": "inbound",
+          "code": "CHD",
+          "maxAge": 12.0,
+          "dobOffset": 0.0,
+          "minAge": 2.0,
+          "minDobRestrictionReference": "outbound"
+        },
+        {
+          "maxDobRestrictionReference": "current",
+          "code": "INF",
+          "maxAge": 2.0,
+          "dobOffset": 7.0,
+          "minAge": 0.0,
+          "minDobRestrictionReference": "inbound"
+        },
+        {
+          "maxDobRestrictionReference": "outbound",
+          "code": "UNN",
+          "maxAge": 16.0,
+          "dobOffset": 0.0,
+          "minAge": 5.0,
+          "minDobRestrictionReference": "outbound"
+        },
+        {
+          "maxDobRestrictionReference": "outbound",
+          "code": "U05",
+          "maxAge": 6.0,
+          "dobOffset": 0.0,
+          "minAge": 5.0,
+          "minDobRestrictionReference": "outbound"
+        },
+        {
+          "maxDobRestrictionReference": "outbound",
+          "code": "U06",
+          "maxAge": 7.0,
+          "dobOffset": 0.0,
+          "minAge": 6.0,
+          "minDobRestrictionReference": "outbound"
+        },
+        {
+          "maxDobRestrictionReference": "outbound",
+          "code": "U07",
+          "maxAge": 8.0,
+          "dobOffset": 0.0,
+          "minAge": 7.0,
+          "minDobRestrictionReference": "outbound"
+        },
+        {
+          "maxDobRestrictionReference": "outbound",
+          "code": "U08",
+          "maxAge": 9.0,
+          "dobOffset": 0.0,
+          "minAge": 8.0,
+          "minDobRestrictionReference": "outbound"
+        },
+        {
+          "maxDobRestrictionReference": "outbound",
+          "code": "U09",
+          "maxAge": 10.0,
+          "dobOffset": 0.0,
+          "minAge": 9.0,
+          "minDobRestrictionReference": "outbound"
+        },
+        {
+          "maxDobRestrictionReference": "outbound",
+          "code": "U10",
+          "maxAge": 11.0,
+          "dobOffset": 0.0,
+          "minAge": 10.0,
+          "minDobRestrictionReference": "outbound"
+        },
+        {
+          "maxDobRestrictionReference": "outbound",
+          "code": "U11",
+          "maxAge": 12.0,
+          "dobOffset": 0.0,
+          "minAge": 11.0,
+          "minDobRestrictionReference": "outbound"
+        },
+        {
+          "maxDobRestrictionReference": "outbound",
+          "code": "U12",
+          "maxAge": 13.0,
+          "dobOffset": 0.0,
+          "minAge": 12.0,
+          "minDobRestrictionReference": "outbound"
+        },
+        {
+          "maxDobRestrictionReference": "outbound",
+          "code": "U13",
+          "maxAge": 14.0,
+          "dobOffset": 0.0,
+          "minAge": 13.0,
+          "minDobRestrictionReference": "outbound"
+        },
+        {
+          "maxDobRestrictionReference": "outbound",
+          "code": "U14",
+          "maxAge": 15.0,
+          "dobOffset": 0.0,
+          "minAge": 14.0,
+          "minDobRestrictionReference": "outbound"
+        },
+        {
+          "maxDobRestrictionReference": "outbound",
+          "code": "U15",
+          "maxAge": 16.0,
+          "dobOffset": 0.0,
+          "minAge": 15.0,
+          "minDobRestrictionReference": "outbound"
+        },
+        {
+          "maxDobRestrictionReference": "outbound",
+          "code": "U16",
+          "maxAge": 17.0,
+          "dobOffset": 0.0,
+          "minAge": 16.0,
+          "minDobRestrictionReference": "outbound"
+        },
+        {
+          "maxDobRestrictionReference": "outbound",
+          "code": "U17",
+          "maxAge": 18.0,
+          "dobOffset": 0.0,
+          "minAge": 17.0,
+          "minDobRestrictionReference": "outbound"
+        },
+        {
+          "maxDobRestrictionReference": "outbound",
+          "code": "YTH",
+          "maxAge": 25.0,
+          "dobOffset": 0.0,
+          "minAge": 12.0,
+          "minDobRestrictionReference": "outbound"
+        }
+      ],
+      "globalCatalogServicesStatusCodeConfirmed": [
+        "HK",
+        "KK",
+        "MCF"
+      ],
+      "globalShowAddressConfig": [
+        {
+          "paxType": "ADT",
+          "isDisplayed": true
+        },
+        {
+          "paxType": "INF",
+          "isDisplayed": true
+        },
+        {
+          "paxType": "CHD",
+          "isDisplayed": true
+        }
+      ],
+      "globalMaximumDocumentTypes": [
+        {
+          "paxType": "ADT",
+          "maximum": 2.0
+        },
+        {
+          "paxType": "INF",
+          "maximum": 2.0
+        },
+        {
+          "paxType": "CHD",
+          "maximum": 2.0
+        }
+      ],
+      "globalPreselectPrimaryLoginProfile": false,
+      "globalPreselectPrimaryLoginProfileInRewardFlow": true,
+      "globalEnablePrimaryPassengerRememberMeOption": false,
+      "globalCreditCardIcons": [
+        {
+          "cvvImagePath": "img/creditcards/cvv/visa.png",
+          "code": "VI",
+          "icon": "icons/payment/visa.png",
+          "cvvLength": 3.0,
+          "useVendorAsLabel": false,
+          "cvvHint": "back"
+        },
+        {
+          "cvvImagePath": "img/creditcards/cvv/visa.png",
+          "code": "CA",
+          "icon": "icons/payment/mastercard.png",
+          "cvvLength": 3.0,
+          "useVendorAsLabel": false,
+          "cvvHint": "back"
+        },
+        {
+          "cvvImagePath": "img/creditcards/cvv/visa.png",
+          "code": "DC",
+          "icon": "icons/payment/dinersclub.png",
+          "cvvLength": 3.0,
+          "useVendorAsLabel": false,
+          "cvvHint": "back"
+        },
+        {
+          "cvvImagePath": "img/creditcards/cvv/visa.png",
+          "code": "DS",
+          "icon": "icons/payment/discovercard.png",
+          "cvvLength": 3.0,
+          "useVendorAsLabel": false,
+          "cvvHint": "back"
+        },
+        {
+          "cvvImagePath": "img/creditcards/cvv/american-express.png",
+          "code": "AX",
+          "icon": "icons/payment/americanexpress.png",
+          "cvvLength": 4.0,
+          "useVendorAsLabel": false,
+          "cvvHint": "front"
+        },
+        {
+          "cvvImagePath": "img/creditcards/cvv/visa.png",
+          "code": "TP",
+          "icon": "icons/payment/uatp.png",
+          "cvvLength": 0.0,
+          "useVendorAsLabel": false,
+          "cvvHint": "back"
+        }
+      ],
+      "globalConvertAccentedCharacters": true,
+      "globalUnitSystem": "both",
+      "globalUniqueUserID": "UUID",
+      "globalUniqueUserIDConsent": "",
+      "globalUniqueUserIDProvider": "UUID_PROVIDER",
+      "globalUniqueUserTrackingItemKey": "UUID_TRACKINGITEM_KEY",
+      "globalAllowEmailNotification": false,
+      "globalEmailLayoutId": "",
+      "globalExternalRedirectionConfig": [],
+      "globalAirlineTokenMaxLength": 250.0,
+      "globalNameTitles": [
+        "UNKNOWN",
+        "MR",
+        "MRS",
+        "MISS",
+        "MSTR",
+        "MS",
+        "REV",
+        "DR",
+        "PROF",
+        "LORD",
+        "LADY",
+        "SIR"
+      ],
+      "globalBusinessTypes": [
+        "UNSPECIFIED",
+        "S",
+        "P",
+        "U"
+      ],
+      "globalCountryLocations": [
+        "AD",
+        "AE",
+        "AF",
+        "AG",
+        "AI",
+        "AL",
+        "AM",
+        "AO",
+        "AQ",
+        "AR",
+        "AS",
+        "AT",
+        "AU",
+        "AW",
+        "AX",
+        "AZ",
+        "BA",
+        "BB",
+        "BD",
+        "BE",
+        "BF",
+        "BG",
+        "BH",
+        "BI",
+        "BJ",
+        "BL",
+        "BM",
+        "BN",
+        "BO",
+        "BQ",
+        "BR",
+        "BS",
+        "BT",
+        "BV",
+        "BW",
+        "BY",
+        "BZ",
+        "CA",
+        "CC",
+        "CD",
+        "CF",
+        "CG",
+        "CH",
+        "CI",
+        "CK",
+        "CL",
+        "CM",
+        "CN",
+        "CO",
+        "CR",
+        "CU",
+        "CV",
+        "CW",
+        "CX",
+        "CY",
+        "CZ",
+        "DE",
+        "DJ",
+        "DK",
+        "DM",
+        "DO",
+        "DZ",
+        "EC",
+        "EE",
+        "EG",
+        "EH",
+        "ER",
+        "ES",
+        "ET",
+        "FI",
+        "FJ",
+        "FK",
+        "FM",
+        "FO",
+        "FR",
+        "GA",
+        "GB",
+        "GD",
+        "GE",
+        "GF",
+        "GG",
+        "GH",
+        "GI",
+        "GL",
+        "GM",
+        "GN",
+        "GP",
+        "GQ",
+        "GR",
+        "GS",
+        "GT",
+        "GU",
+        "GW",
+        "GY",
+        "HK",
+        "HM",
+        "HN",
+        "HR",
+        "HT",
+        "HU",
+        "ID",
+        "IE",
+        "IL",
+        "IM",
+        "IN",
+        "IO",
+        "IQ",
+        "IR",
+        "IS",
+        "IT",
+        "JE",
+        "JM",
+        "JO",
+        "JP",
+        "KE",
+        "KG",
+        "KH",
+        "KI",
+        "KM",
+        "KN",
+        "KP",
+        "KR",
+        "KW",
+        "KY",
+        "KZ",
+        "LA",
+        "LB",
+        "LC",
+        "LI",
+        "LK",
+        "LR",
+        "LS",
+        "LT",
+        "LU",
+        "LV",
+        "LY",
+        "MA",
+        "MC",
+        "MD",
+        "ME",
+        "MF",
+        "MG",
+        "MH",
+        "MK",
+        "ML",
+        "MM",
+        "MN",
+        "MO",
+        "MP",
+        "MQ",
+        "MR",
+        "MS",
+        "MT",
+        "MU",
+        "MV",
+        "MW",
+        "MX",
+        "MY",
+        "MZ",
+        "NA",
+        "NC",
+        "NE",
+        "NF",
+        "NG",
+        "NI",
+        "NL",
+        "NO",
+        "NP",
+        "NR",
+        "NU",
+        "NZ",
+        "OM",
+        "PA",
+        "PE",
+        "PF",
+        "PG",
+        "PH",
+        "PK",
+        "PL",
+        "PM",
+        "PN",
+        "PR",
+        "PS",
+        "PT",
+        "PW",
+        "PY",
+        "QA",
+        "RE",
+        "RO",
+        "RS",
+        "RU",
+        "RW",
+        "SA",
+        "SB",
+        "SC",
+        "SD",
+        "SE",
+        "SG",
+        "SH",
+        "SI",
+        "SJ",
+        "SK",
+        "SL",
+        "SM",
+        "SN",
+        "SO",
+        "SR",
+        "SS",
+        "ST",
+        "SV",
+        "SX",
+        "SY",
+        "SZ",
+        "TC",
+        "TD",
+        "TF",
+        "TG",
+        "TH",
+        "TJ",
+        "TK",
+        "TL",
+        "TM",
+        "TN",
+        "TO",
+        "TR",
+        "TT",
+        "TV",
+        "TW",
+        "TZ",
+        "UA",
+        "UG",
+        "UM",
+        "US",
+        "UY",
+        "UZ",
+        "VA",
+        "VC",
+        "VE",
+        "VG",
+        "VI",
+        "VN",
+        "VU",
+        "WF",
+        "WS",
+        "YE",
+        "YT",
+        "ZA",
+        "ZM",
+        "ZW",
+        "XK"
+      ],
+      "globalIssuingCountryOptions": [
+        "AD",
+        "AE",
+        "AF",
+        "AG",
+        "AI",
+        "AL",
+        "AM",
+        "AO",
+        "AR",
+        "AS",
+        "AT",
+        "AU",
+        "AZ",
+        "BA",
+        "BB",
+        "BD",
+        "BE",
+        "BF",
+        "BG",
+        "BH",
+        "BI",
+        "BJ",
+        "BN",
+        "BO",
+        "BR",
+        "BS",
+        "BT",
+        "BW",
+        "BY",
+        "BZ",
+        "CA",
+        "CD",
+        "CF",
+        "CG",
+        "CH",
+        "CI",
+        "CL",
+        "CM",
+        "CN",
+        "CO",
+        "CR",
+        "CU",
+        "CV",
+        "CY",
+        "CZ",
+        "DE",
+        "DJ",
+        "DK",
+        "DM",
+        "DO",
+        "DZ",
+        "EC",
+        "EE",
+        "EG",
+        "ER",
+        "ES",
+        "ET",
+        "FI",
+        "FJ",
+        "FM",
+        "FR",
+        "GA",
+        "GB",
+        "GD",
+        "GE",
+        "GH",
+        "GM",
+        "GN",
+        "GQ",
+        "GR",
+        "GT",
+        "GW",
+        "GY",
+        "HK",
+        "HN",
+        "HR",
+        "HT",
+        "HU",
+        "ID",
+        "IE",
+        "IL",
+        "IN",
+        "IQ",
+        "IR",
+        "IS",
+        "IT",
+        "JM",
+        "JO",
+        "JP",
+        "KE",
+        "KG",
+        "KH",
+        "KI",
+        "KM",
+        "KN",
+        "KP",
+        "KR",
+        "KW",
+        "KZ",
+        "LA",
+        "LB",
+        "LC",
+        "LI",
+        "LK",
+        "LR",
+        "LS",
+        "LT",
+        "LU",
+        "LV",
+        "LY",
+        "MA",
+        "MC",
+        "MD",
+        "ME",
+        "MG",
+        "MH",
+        "MK",
+        "ML",
+        "MM",
+        "MN",
+        "MO",
+        "MR",
+        "MT",
+        "MU",
+        "MV",
+        "MW",
+        "MX",
+        "MY",
+        "MZ",
+        "NA",
+        "NE",
+        "NG",
+        "NI",
+        "NL",
+        "NO",
+        "NP",
+        "NR",
+        "NZ",
+        "OM",
+        "PA",
+        "PE",
+        "PG",
+        "PH",
+        "PK",
+        "PL",
+        "PS",
+        "PT",
+        "PW",
+        "PY",
+        "QA",
+        "RO",
+        "RS",
+        "RU",
+        "RW",
+        "SA",
+        "SB",
+        "SC",
+        "SD",
+        "SE",
+        "SG",
+        "SI",
+        "SK",
+        "SL",
+        "SM",
+        "SN",
+        "SO",
+        "SR",
+        "SS",
+        "ST",
+        "SV",
+        "SY",
+        "SZ",
+        "TD",
+        "TG",
+        "TH",
+        "TJ",
+        "TL",
+        "TM",
+        "TN",
+        "TO",
+        "TR",
+        "TT",
+        "TV",
+        "TW",
+        "TZ",
+        "UA",
+        "UG",
+        "US",
+        "UY",
+        "UZ",
+        "VA",
+        "VC",
+        "VE",
+        "VN",
+        "VU",
+        "WS",
+        "YE",
+        "ZA",
+        "ZM",
+        "ZW",
+        "XK",
+        "AX"
+      ],
+      "globalNationalityOptions": [
+        "AD",
+        "AE",
+        "AF",
+        "AG",
+        "AI",
+        "AL",
+        "AM",
+        "AO",
+        "AQ",
+        "AR",
+        "AS",
+        "AT",
+        "AU",
+        "AZ",
+        "BA",
+        "BB",
+        "BD",
+        "BE",
+        "BF",
+        "BG",
+        "BH",
+        "BI",
+        "BJ",
+        "BN",
+        "BO",
+        "BR",
+        "BS",
+        "BT",
+        "BW",
+        "BY",
+        "BZ",
+        "CA",
+        "CD",
+        "CF",
+        "CG",
+        "CH",
+        "CI",
+        "CL",
+        "CM",
+        "CN",
+        "CO",
+        "CR",
+        "CU",
+        "CV",
+        "CY",
+        "CZ",
+        "DE",
+        "DJ",
+        "DK",
+        "DM",
+        "DO",
+        "DZ",
+        "EC",
+        "EE",
+        "EG",
+        "ER",
+        "ES",
+        "ET",
+        "FI",
+        "FJ",
+        "FM",
+        "FR",
+        "GA",
+        "GB",
+        "GD",
+        "GE",
+        "GH",
+        "GM",
+        "GN",
+        "GQ",
+        "GR",
+        "GT",
+        "GW",
+        "GY",
+        "HK",
+        "HN",
+        "HR",
+        "HT",
+        "HU",
+        "ID",
+        "IE",
+        "IL",
+        "IN",
+        "IQ",
+        "IR",
+        "IS",
+        "IT",
+        "JM",
+        "JO",
+        "JP",
+        "KE",
+        "KG",
+        "KH",
+        "KI",
+        "KM",
+        "KN",
+        "KP",
+        "KR",
+        "KW",
+        "KZ",
+        "LA",
+        "LB",
+        "LC",
+        "LI",
+        "LK",
+        "LR",
+        "LS",
+        "LT",
+        "LU",
+        "LV",
+        "LY",
+        "MA",
+        "MC",
+        "MD",
+        "ME",
+        "MG",
+        "MH",
+        "MK",
+        "ML",
+        "MM",
+        "MN",
+        "MO",
+        "MR",
+        "MT",
+        "MU",
+        "MV",
+        "MW",
+        "MX",
+        "MY",
+        "MZ",
+        "NA",
+        "NE",
+        "NG",
+        "NI",
+        "NL",
+        "NO",
+        "NP",
+        "NR",
+        "NZ",
+        "OM",
+        "PA",
+        "PE",
+        "PG",
+        "PH",
+        "PK",
+        "PL",
+        "PS",
+        "PT",
+        "PW",
+        "PY",
+        "QA",
+        "RO",
+        "RS",
+        "RU",
+        "RW",
+        "SA",
+        "SB",
+        "SC",
+        "SD",
+        "SE",
+        "SG",
+        "SI",
+        "SK",
+        "SL",
+        "SM",
+        "SN",
+        "SO",
+        "SR",
+        "ST",
+        "SV",
+        "SY",
+        "SZ",
+        "TD",
+        "TG",
+        "TH",
+        "TJ",
+        "TL",
+        "TM",
+        "TN",
+        "TO",
+        "TR",
+        "TT",
+        "TV",
+        "TW",
+        "TZ",
+        "UA",
+        "UG",
+        "US",
+        "UY",
+        "UZ",
+        "VA",
+        "VC",
+        "VE",
+        "VN",
+        "VU",
+        "WS",
+        "YE",
+        "ZA",
+        "ZM",
+        "ZW",
+        "XK",
+        "AX"
+      ],
+      "globalLateLoginEnable": true,
+      "globalProminentLateLoginEnabled": false,
+      "globalDocumentTypeOptions": [
+        "airAttendanceLicense",
+        "approvedIdentityDocument",
+        "birthCertificate",
+        "borderCrossingCard",
+        "chinaExitAndEntryPermit",
+        "chinaTravelPermit",
+        "chinaTravelPermitHongKongMacao",
+        "crewMemberCertificate",
+        "drivingLicense",
+        "flightMechanicalLicense",
+        "foreignNationalRegistration",
+        "homeReentryPermit",
+        "identityCard",
+        "knownTravellerNumber",
+        "loyalAttorneyIdentification",
+        "militaryIdentityCard",
+        "naturalisationCardUS",
+        "nexusCard",
+        "operationalDispatcherLicense",
+        "passport",
+        "passportCard",
+        "permanentResidentCard",
+        "pilotLicense",
+        "reEntryPermit",
+        "redressNumber",
+        "residentAlienCard",
+        "residentTravelPermit",
+        "residentTravelPermitToFromHongKongMacao",
+        "residentTravelPermitToFromTaiwanAndChina",
+        "residentTravelPermitToHongKongMacao",
+        "taiwanExitAndEntryPermit",
+        "visa",
+        "workPermit"
+      ],
+      "globalSpanishResidentDiscountCodes": [
+        "BP",
+        "BI"
+      ],
+      "globalLargeFamilyDiscountCodes": [
+        "F1",
+        "F2"
+      ],
+      "globalDisplayDiscountOptions": false,
+      "globalPriceCurrencyFormat": "code",
+      "globalDisplayContactInfoFieldsPerPax": true,
+      "globalDisplayDiscounts": false,
+      "globalDisplayAncillariesDiscounts": false,
+      "globalDisableFocusOnMessagePanel": true,
+      "globalVendorListCheckoutSDK": [
+        {
+          "secureIcon": "",
+          "icon": "",
+          "vendorId": "visa",
+          "vendorCode": "VI"
+        },
+        {
+          "secureIcon": "",
+          "icon": "",
+          "vendorId": "mastercard",
+          "vendorCode": "CA"
+        },
+        {
+          "secureIcon": "",
+          "icon": "",
+          "vendorId": "amex",
+          "vendorCode": "AX"
+        },
+        {
+          "secureIcon": "",
+          "icon": "",
+          "vendorId": "mada",
+          "vendorCode": "MD"
+        }
+      ],
+      "globalSpanishResidentTravelerTypes": [
+        "spanishCitizen",
+        "europeanCitizen",
+        "governmentWorker",
+        "minorWithoutId"
+      ],
+      "globalDisplayPersonalInfoFieldsInApis": true,
+      "globalExcludeSSRCodesInOtherServices": [
+        "ADTK",
+        "AOXY",
+        "ARLG",
+        "ASAF",
+        "ASVC",
+        "AUCF",
+        "AUEC",
+        "AUMC",
+        "AUME",
+        "BCOZ",
+        "BLND",
+        "CHML",
+        "CKIN",
+        "CLID",
+        "COFB",
+        "CSFL",
+        "CSXA",
+        "CSXB",
+        "CSXC",
+        "CSXD",
+        "CSXE",
+        "CTCR",
+        "DEAF",
+        "DEPA",
+        "DEPU",
+        "DOCA",
+        "DOCO",
+        "DOCS",
+        "DPNA",
+        "ESAN",
+        "EXLG",
+        "FBAG",
+        "FBLG",
+        "FOID",
+        "FQTR",
+        "FQTV",
+        "FRAG",
+        "FRED",
+        "FWLG",
+        "GBAG",
+        "GSTA",
+        "GSTE",
+        "GSTN",
+        "GSTP",
+        "HCFT",
+        "HCLG",
+        "INAD",
+        "INFT",
+        "LOAD",
+        "LOUG",
+        "MAAS",
+        "MBAG",
+        "MEDA",
+        "MEQT",
+        "NGST",
+        "OBLA",
+        "OBLW",
+        "OFCS",
+        "OFLG",
+        "OFSL",
+        "OSFL",
+        "OTHS",
+        "PCTC",
+        "PEFB",
+        "PELG",
+        "PEWG",
+        "QIRG",
+        "QLHG",
+        "REAC",
+        "RFTV",
+        "RLFF",
+        "RLFY",
+        "SBAG",
+        "SEMN",
+        "SLPR",
+        "SUCF",
+        "SUEC",
+        "SUMC",
+        "SUME",
+        "TIME",
+        "TKNE",
+        "TKNM",
+        "TWOV",
+        "UPGD",
+        "VDAL",
+        "ZZZZ",
+        "PTPH",
+        "ADMD",
+        "PTEM",
+        "NAME"
+      ],
+      "globalShouldBlockServicesForBusTrains": true,
+      "globalEnableHighlightOrdering": false,
+      "globalServicesImpactingSeatSelection": [
+        "BLND",
+        "DEAF",
+        "PETC",
+        "WCHC",
+        "WCHR",
+        "WCHS"
+      ],
+      "globalEnableGoodsAndServicesTaxInformation": false,
+      "globalShowTitleWithTravelerName": false,
+      "globalDisplayGenderAndNationalityinPersonalInfo": false,
+      "globalDisplayOtherServices": true,
+      "globalEnableGETQueryParamsDeeplinkForPage": [
+        {
+          "pageId": "SHOPPINGCART",
+          "type": "cart"
+        }
+      ],
+      "globalRoundConvertedPriceInFavorOfCustomer": false,
+      "globalHideServicesForCodeShareAndInterlineFlightsAirlineCode": "",
+      "globalShowMixedCabin": true,
+      "globalGenerateUniqueUserIdWithoutConsent": true,
+      "globalAddFrequentFlyerForDiscounts": false,
+      "globalRequireLoggedInTravelerInCartInRewardFlow": true,
+      "globalCartEngagement": false,
+      "globalDisplayUnavailableFareBenefits": true,
+      "globalEnableMultiCurrencyProposal": false,
+      "globalEnableMultiCurrencyProposalFromPage": "payment",
+      "globalHighlightMixedAirportConnection": true,
+      "globalFareBenefitsOrdering": [
+        "bookingClass",
+        "change",
+        "refund",
+        "cabinBag1",
+        "cabinBag2",
+        "bag",
+        "PSE",
+        "STANDARDSEAT",
+        "middleSeat",
+        "co2-compensation-carbon-offset",
+        "CAO-carbon-offset",
+        "CA1-carbon-offset",
+        "CA2-carbon-offset",
+        "business-continental-meal",
+        "prioLane",
+        "priority-security-in-germany",
+        "loungeAccess",
+        "05Z-PreferredSeat",
+        "prioBoarding",
+        "EARLYBIRD",
+        "business-and-first-intercont-meal",
+        "economy-intercont-meal",
+        "catering-on-europe-flts",
+        "seat",
+        "SECURITY_LANE",
+        "co2-compensation-bonus-miles",
+        "06P-co2-compensation-bonus-miles",
+        "plane-wifi",
+        "benefit-ticket-name-change"
+      ],
+      "globalRemainingSeatsDisplayLimit": 8.0,
+      "globalCustomEmailContactValidators": [],
+      "globalCustomPhoneContactValidators": [],
+      "globalDisplayFrequentFlyerTierWithColor": false,
+      "globalMaxFrequentFlyerCards": 1.0,
+      "globalDcNotificationType": "CTC",
+      "globalBeSsrCtceUnique": true,
+      "globalBeSsrCtcmUnique": true,
+      "globalEnable3dSeatmap": false,
+      "globalOneStepInsuranceBooking": false,
+      "globalDisplayApisInRebookingFlow": false,
+      "globalDisplayApisPerRoute": false,
+      "globalAlwaysDisplayCheckoutUI": false,
+      "globalEnableOriginDestinationModificationInATCFlow": false,
+      "globalSupportPayLater": false,
+      "globalReaccommodateDisruptedBoundsTogether": false,
+      "globalMaxBoundsToReaccommodateTogether": 2.0,
+      "globalSponsoredPNRRemarksRegex": "SPONSOR:",
+      "globalInsuranceServiceList": [
+        {
+          "serviceLocation": "none",
+          "serviceFlavor": "airline",
+          "serviceAllowMMB": false,
+          "hideWhenNoService": false,
+          "servicedisplayPosition": "TOP",
+          "serviceName": "",
+          "forceSelection": true
+        }
+      ],
+      "globalUseNgaServices": false,
+      "globalDisplayTermsAndConditionCheckboxesKeysForCancelForAnyReason": [
+        "checkboxlabel"
+      ],
+      "globalServiceSessionURL": "",
+      "globalServiceRedirectionURL": "",
+      "globalServiceCouponStatus": [],
+      "globalEnableSkeletalLoader": false,
+      "globalServicePartnerID": "",
+      "globalSelectPassengersForRefund": true,
+      "globalCancelForAnyReasonSpecialKeyword": "",
+      "globalDateFnsLanguageOnlyLocales": [],
+      "globalSupportRebookingOfNonDisruptedBounds": false,
+      "globalButtonSpinnerType": "css",
+      "globalUseExternalPaymentPage": false,
+      "globalUseSSRCTCxOnly": true,
+      "globalUsePhoneAsNotification": true,
+      "globalUseEmailAsNotification": true,
+      "globalButtonSpinnerImagePath": "img/animation/button-animation-loader.gif",
+      "globalCreateNotificationContactInCart": true,
+      "globalPhoneCountryOptions": [
+        "AD",
+        "AE",
+        "AF",
+        "AG",
+        "AI",
+        "AL",
+        "AM",
+        "AO",
+        "AQ",
+        "AR",
+        "AS",
+        "AT",
+        "AU",
+        "AW",
+        "AX",
+        "AZ",
+        "BA",
+        "BB",
+        "BD",
+        "BE",
+        "BF",
+        "BG",
+        "BH",
+        "BI",
+        "BJ",
+        "BL",
+        "BM",
+        "BN",
+        "BO",
+        "BQ",
+        "BR",
+        "BS",
+        "BT",
+        "BV",
+        "BW",
+        "BY",
+        "BZ",
+        "CA",
+        "CC",
+        "CD",
+        "CF",
+        "CG",
+        "CH",
+        "CI",
+        "CK",
+        "CL",
+        "CM",
+        "CN",
+        "CO",
+        "CR",
+        "CU",
+        "CV",
+        "CW",
+        "CX",
+        "CY",
+        "CZ",
+        "DE",
+        "DJ",
+        "DK",
+        "DM",
+        "DO",
+        "DZ",
+        "EC",
+        "EE",
+        "EG",
+        "EH",
+        "ER",
+        "ES",
+        "ET",
+        "FI",
+        "FJ",
+        "FK",
+        "FM",
+        "FO",
+        "FR",
+        "GA",
+        "GB",
+        "GD",
+        "GE",
+        "GF",
+        "GG",
+        "GH",
+        "GI",
+        "GL",
+        "GM",
+        "GN",
+        "GP",
+        "GQ",
+        "GR",
+        "GS",
+        "GT",
+        "GU",
+        "GW",
+        "GY",
+        "HK",
+        "HM",
+        "HN",
+        "HR",
+        "HT",
+        "HU",
+        "ID",
+        "IE",
+        "IL",
+        "IM",
+        "IN",
+        "IO",
+        "IQ",
+        "IR",
+        "IS",
+        "IT",
+        "JE",
+        "JM",
+        "JO",
+        "JP",
+        "KE",
+        "KG",
+        "KH",
+        "KI",
+        "KM",
+        "KN",
+        "KP",
+        "KR",
+        "KW",
+        "KY",
+        "KZ",
+        "LA",
+        "LB",
+        "LC",
+        "LI",
+        "LK",
+        "LR",
+        "LS",
+        "LT",
+        "LU",
+        "LV",
+        "LY",
+        "MA",
+        "MC",
+        "MD",
+        "ME",
+        "MF",
+        "MG",
+        "MH",
+        "MK",
+        "ML",
+        "MM",
+        "MN",
+        "MO",
+        "MP",
+        "MQ",
+        "MR",
+        "MS",
+        "MT",
+        "MU",
+        "MV",
+        "MW",
+        "MX",
+        "MY",
+        "MZ",
+        "NA",
+        "NC",
+        "NE",
+        "NF",
+        "NG",
+        "NI",
+        "NL",
+        "NO",
+        "NP",
+        "NR",
+        "NU",
+        "NZ",
+        "OM",
+        "PA",
+        "PE",
+        "PF",
+        "PG",
+        "PH",
+        "PK",
+        "PL",
+        "PM",
+        "PN",
+        "PR",
+        "PS",
+        "PT",
+        "PW",
+        "PY",
+        "QA",
+        "RE",
+        "RO",
+        "RS",
+        "RU",
+        "RW",
+        "SA",
+        "SB",
+        "SC",
+        "SD",
+        "SE",
+        "SG",
+        "SH",
+        "SI",
+        "SJ",
+        "SK",
+        "SL",
+        "SM",
+        "SN",
+        "SO",
+        "SR",
+        "SS",
+        "ST",
+        "SV",
+        "SX",
+        "SY",
+        "SZ",
+        "TC",
+        "TD",
+        "TF",
+        "TG",
+        "TH",
+        "TJ",
+        "TK",
+        "TL",
+        "TM",
+        "TN",
+        "TO",
+        "TR",
+        "TT",
+        "TV",
+        "TW",
+        "TZ",
+        "UA",
+        "UG",
+        "UM",
+        "US",
+        "UY",
+        "UZ",
+        "VA",
+        "VC",
+        "VE",
+        "VG",
+        "VI",
+        "VN",
+        "VU",
+        "WF",
+        "WS",
+        "XK",
+        "YE",
+        "YT",
+        "ZA",
+        "ZM",
+        "ZW"
+      ],
+      "globalServiceInsuranceTeaserCouponStatus": [
+        "open"
+      ],
+      "globalDisableDeselectionOfPrimaryLoginProfile": false,
+      "globalInsuranceEligibilityMaxAge": 0.0,
+      "globalOnHoldPNRRegex": "STATUS:ON HOLD((?!CONFIRMED).)*$",
+      "globalSupportSisterCityReaccommodation": false,
+      "globalInsuranceDisplayCountryOfResidence": false,
+      "globalInsuranceEligibilityMinAge": 0.0,
+      "globalIsSinglePageTravelers": false,
+      "globalEnableHandleSessionContext": false,
+      "globalDisplayTermsAndConditionCheckboxesKeysForBlueRibbonBags": [
+        "checkboxLabel"
+      ],
+      "globalAllowUnaccompaniedMinor": false,
+      "globalServiceBlueRibbonBagsTeaserCouponStatus": [
+        "open"
+      ],
+      "globalListOfPhoneTypesToBlockSMSDelivery": [
+        "SHARED_COST",
+        "PREMIUM_RATE"
+      ],
+      "globalEnableInsuranceShoppingPOSTEndpoint": false,
+      "globalDatePlaceholderMaskDirectivePattern": "dd/mm/yyyy"
+    }
+  }
+]

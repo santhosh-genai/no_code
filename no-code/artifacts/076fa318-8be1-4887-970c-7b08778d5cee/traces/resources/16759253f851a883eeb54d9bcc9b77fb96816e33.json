@@ -1,0 +1,107 @@
+{
+  "seatsDisplay": [
+    {
+      "type": "available",
+      "enabled": true,
+      "label": "refx-seatmap-legend-pres.seatAvailableFreeOfCharge",
+      "isDynamicInLegend": true,
+      "displayPriceInLegend": false,
+      "icon": "",
+      "orderInLegend": 0,
+      "priority": 0,
+      "characteristics": [],
+      "seatInfo": []
+    },
+    {
+      "type": "extra-leg",
+      "enabled": true,
+      "label": "refx-seatmap-legend-pres.seatExtraLeg",
+      "isDynamicInLegend": true,
+      "displayPriceInLegend": false,
+      "icon": "",
+      "orderInLegend": 0,
+      "priority": 0,
+      "characteristics": [],
+      "seatInfo": []
+    },
+    {
+      "type": "chargeable",
+      "enabled": true,
+      "label": "refx-seatmap-legend-pres.seatAvailableChargeable",
+      "isDynamicInLegend": true,
+      "displayPriceInLegend": false,
+      "icon": "chargeable",
+      "orderInLegend": 0,
+      "priority": 0,
+      "characteristics": [],
+      "seatInfo": []
+    },
+    {
+      "type": "selected",
+      "enabled": true,
+      "label": "refx-seatmap-legend-pres.seatSelected",
+      "isDynamicInLegend": false,
+      "displayPriceInLegend": false,
+      "icon": "",
+      "orderInLegend": 0,
+      "priority": 0,
+      "characteristics": [],
+      "seatInfo": []
+    },
+    {
+      "type": "unavailable",
+      "enabled": true,
+      "label": "refx-seatmap-legend-pres.seatUnavailable",
+      "isDynamicInLegend": false,
+      "displayPriceInLegend": false,
+      "icon": "cross",
+      "orderInLegend": 0,
+      "priority": 0,
+      "characteristics": [],
+      "seatInfo": []
+    },
+    {
+      "type": "bassinet",
+      "enabled": true,
+      "label": "refx-seatmap-legend-pres.seatBassinet",
+      "isDynamicInLegend": true,
+      "displayPriceInLegend": false,
+      "icon": "bassinet",
+      "orderInLegend": 0,
+      "priority": 0,
+      "characteristics": [],
+      "seatInfo": []
+    },
+    {
+      "type": "O",
+      "enabled": true,
+      "label": "global.seat-characteristic.O",
+      "isDynamicInLegend": true,
+      "displayPriceInLegend": false,
+      "icon": "preferential",
+      "orderInLegend": 0,
+      "priority": 1,
+      "characteristics": [
+        "O"
+      ],
+      "seatInfo": []
+    }
+  ],
+  "facilitiesIcons": {
+    "ST": "stairs",
+    "KN": "bulkhead",
+    "GN": "galley",
+    "CL": "closet",
+    "MV": "movie-screen",
+    "TA": "table",
+    "AR": "airphone",
+    "BS": "bassinet",
+    "EX": "arrow-left",
+    "LA": "toilet",
+    "LG": "luggage-torage",
+    "SO": "storage-space",
+    "BA": "bar",
+    "GF": "general-facility"
+  },
+  "passengerTypeIcons": {}
+}

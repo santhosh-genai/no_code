@@ -1,0 +1,110 @@
+{
+  "banks": {
+    "BARCLAYS": {
+      "providerBank": "BARCLAYS",
+      "isActive": true,
+      "isEnrollmentAfterBooking": false,
+      "richContent": {
+        "title": "lhg-credit-card-enrollment.title.BARCLAYS",
+        "subtitle": "lhg-credit-card-enrollment.subtitle.BARCLAYS",
+        "offerTitle": "lhg-credit-card-enrollment.offerTitle.BARCLAYS",
+        "offerDescription": "lhg-credit-card-enrollment.offerDescription.BARCLAYS",
+        "payToday": "lhg-credit-card-enrollment.payToday.BARCLAYS",
+        "cashbackLabel": "lhg-credit-card-enrollment.cashbackLabel.BARCLAYS",
+        "newTotal": "lhg-credit-card-enrollment.newTotal.BARCLAYS",
+        "exclusiveDescription": "lhg-credit-card-enrollment.exclusiveDescription.BARCLAYS",
+        "termsAndConditions": "lhg-credit-card-enrollment.termsAndConditions.BARCLAYS",
+        "applyNow": "lhg-credit-card-enrollment.applyNow.BARCLAYS",
+        "imageAltDescription": "lhg-credit-card-enrollment.imageAltDescription.BARCLAYS",
+        "issuingBank": "lhg-credit-card-enrollment.issuingBank.BARCLAYS"
+      },
+      "medias": {
+        "cardDesktopImagePath": "img/credit-card-enrollment/barclays-desktop.png",
+        "cardMobileImagePath": "img/credit-card-enrollment/barclays-mobile.png"
+      },
+      "links": {
+        "termsAndConditionsLink": "https://www.barclaycardus.com/applycontent/TnCs.jsp?tc46697",
+        "providerPortalLink": "BARCLAYS_PORTAL_LINK"
+      },
+      "benefits": [
+        {
+          "name": "Lounge Access",
+          "icon": "img/credit-card-enrollment/lounge-access.svg",
+          "titleKey": "lhg-credit-card-enrollment.benefitTitle1.BARCLAYS",
+          "descriptionKey": "lhg-credit-card-enrollment.benefitDescription1.BARCLAYS"
+        },
+        {
+          "name": "2 Miles per USD 1",
+          "icon": "img/credit-card-enrollment/miles-per-usd.svg",
+          "titleKey": "lhg-credit-card-enrollment.benefitTitle2.BARCLAYS",
+          "descriptionKey": "lhg-credit-card-enrollment.benefitDescription2.BARCLAYS"
+        },
+        {
+          "name": "Annual Companion Ticket",
+          "icon": "img/credit-card-enrollment/annual-companion-ticket.svg",
+          "titleKey": "lhg-credit-card-enrollment.benefitTitle3.BARCLAYS",
+          "descriptionKey": "lhg-credit-card-enrollment.benefitDescription3.BARCLAYS"
+        },
+        {
+          "name": "Redeem for Flight Tickets",
+          "icon": "img/credit-card-enrollment/redeem-for-flight-tickets.svg",
+          "titleKey": "lhg-credit-card-enrollment.benefitTitle4.BARCLAYS",
+          "descriptionKey": "lhg-credit-card-enrollment.benefitDescription4.BARCLAYS"
+        }
+      ]
+    },
+    "DB": {
+      "providerBank": "DB",
+      "isActive": true,
+      "isEnrollmentAfterBooking": true,
+      "richContent": {
+        "title": "lhg-credit-card-enrollment.title.DEUTSCHEBANK",
+        "subtitle": "lhg-credit-card-enrollment.subtitle.DEUTSCHEBANK",
+        "offerTitle": "lhg-credit-card-enrollment.offerTitle.DEUTSCHEBANK",
+        "offerDescription": "lhg-credit-card-enrollment.offerDescription.DEUTSCHEBANK",
+        "payToday": "lhg-credit-card-enrollment.payToday.DEUTSCHEBANK",
+        "cashbackLabel": "lhg-credit-card-enrollment.cashbackLabel.DEUTSCHEBANK",
+        "newTotal": "lhg-credit-card-enrollment.newTotal.DEUTSCHEBANK",
+        "exclusiveDescription": "lhg-credit-card-enrollment.exclusiveDescription.DEUTSCHEBANK",
+        "termsAndConditions": "lhg-credit-card-enrollment.termsAndConditions.DEUTSCHEBANK",
+        "applyNow": "lhg-credit-card-enrollment.applyNow.DEUTSCHEBANK",
+        "imageAltDescription": "lhg-credit-card-enrollment.imageAltDescription.DEUTSCHEBANK",
+        "issuingBank": "lhg-credit-card-enrollment.issuingBank.DEUTSCHEBANK"
+      },
+      "medias": {
+        "cardDesktopImagePath": "img/credit-card-enrollment/deutsche-desktop.png",
+        "cardMobileImagePath": "img/credit-card-enrollment/deutsche-mobile.png"
+      },
+      "links": {
+        "termsAndConditionsLink": "https://www.miles-and-more-kreditkarte.com/de/privatkunden/kreditkarten/miles-and-more-gold-credit-card.html",
+        "providerPortalLink": "DEUTSCHEBANK_PORTAL_LINK"
+      },
+      "benefits": [
+        {
+          "name": "Premium insurance package",
+          "icon": "img/credit-card-enrollment/premium-insurance-package.svg",
+          "titleKey": "lhg-credit-card-enrollment.benefitTitle1.DEUTSCHEBANK",
+          "descriptionKey": "lhg-credit-card-enrollment.benefitDescription1.DEUTSCHEBANK"
+        },
+        {
+          "name": "Earn miles worldwide",
+          "icon": "img/credit-card-enrollment/earn-miles-worldwide.svg",
+          "titleKey": "lhg-credit-card-enrollment.benefitTitle2.DEUTSCHEBANK",
+          "descriptionKey": "lhg-credit-card-enrollment.benefitDescription2.DEUTSCHEBANK"
+        },
+        {
+          "name": "Unlimited mileage protection",
+          "icon": "img/credit-card-enrollment/unlimited-mileage-protection.svg",
+          "titleKey": "lhg-credit-card-enrollment.benefitTitle3.DEUTSCHEBANK",
+          "descriptionKey": "lhg-credit-card-enrollment.benefitDescription3.DEUTSCHEBANK"
+        },
+        {
+          "name": "Switching bonus",
+          "icon": "img/credit-card-enrollment/switching-bonus.svg",
+          "titleKey": "lhg-credit-card-enrollment.benefitTitle4.DEUTSCHEBANK",
+          "descriptionKey": "lhg-credit-card-enrollment.benefitDescription4.DEUTSCHEBANK"
+        }
+      ]
+    }
+  }
+}

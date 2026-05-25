@@ -1,0 +1,901 @@
+{
+  "fareFamilies": {
+    "SN": {
+      "id": "SN",
+      "fareFamiliesByOperatingAirline": {
+        "ECOPREMIUM": {
+          "id": "ECOPREMIUM",
+          "benefitsIds": [
+            "space-and-legroom",
+            "culinary-experience",
+            "welcome-drink",
+            "priority-checkin"
+          ]
+        },
+        "BUSINESS": {
+          "id": "BUSINESS",
+          "benefitsIds": [
+            "free-adjacent-seat",
+            "snack-and-drink",
+            "priority-lane",
+            "flat-bed-seat",
+            "business-class-meal",
+            "lounge-access",
+            "priority-boarding",
+            "welcome-drink"
+          ]
+        }
+      }
+    },
+    "LX": {
+      "id": "LX",
+      "fareFamiliesByOperatingAirline": {
+        "ECOPREMIUM": {
+          "id": "ECOPREMIUM",
+          "benefitsIds": [
+            "space-and-legroom",
+            "culinary-experience",
+            "welcome-drink",
+            "travel-kit"
+          ]
+        },
+        "BUSINESS": {
+          "id": "BUSINESS",
+          "benefitsIds": [
+            "free-adjacent-seat",
+            "culinary-experience-business",
+            "priority-checkin",
+            "flat-bed-seat",
+            "business-class-meal",
+            "lounge-access",
+            "priority-boarding",
+            "mileage-accrual"
+          ]
+        },
+        "FIRST": {
+          "id": "FIRST",
+          "benefitsIds": [
+            "flat-bed-seat",
+            "first-class-meal",
+            "first-class-lounge-access",
+            "priority-boarding",
+            "mileage-accrual"
+          ]
+        }
+      }
+    },
+    "OS": {
+      "id": "OS",
+      "fareFamiliesByOperatingAirline": {
+        "ECOPREMIUM": {
+          "id": "ECOPREMIUM",
+          "benefitsIds": [
+            "space-and-legroom",
+            "culinary-experience",
+            "welcome-drink",
+            "travel-kit"
+          ]
+        },
+        "BUSINESS": {
+          "id": "BUSINESS",
+          "benefitsIds": [
+            "free-adjacent-seat",
+            "business-class-meal",
+            "flat-bed-seat",
+            "priority-checkin",
+            "lounge-access",
+            "priority-boarding",
+            "mileage-accrual"
+          ]
+        }
+      }
+    },
+    "LH": {
+      "id": "LH",
+      "fareFamiliesByOperatingAirline": {
+        "ECOPREMIUM": {
+          "id": "ECOPREMIUM",
+          "benefitsIds": [
+            "space-and-legroom",
+            "culinary-experience",
+            "welcome-drink",
+            "travel-kit"
+          ]
+        },
+        "BUSINESS": {
+          "id": "BUSINESS",
+          "benefitsIds": [
+            "free-adjacent-seat",
+            "fine-dining",
+            "priority-checkin",
+            "flat-bed-seat",
+            "business-class-meal",
+            "lounge-access",
+            "priority-boarding",
+            "mileage-accrual"
+          ]
+        },
+        "FIRST": {
+          "id": "FIRST",
+          "benefitsIds": [
+            "flat-bed-seat",
+            "first-class-meal",
+            "first-class-lounge-access",
+            "priority-boarding",
+            "mileage-accrual"
+          ]
+        }
+      }
+    }
+  },
+  "fareBenefits": {
+    "LH": {
+      "id": "LH",
+      "fareBenefitsByOperatingAirline": {
+        "free-adjacent-seat": {
+          "id": "free-adjacent-seat",
+          "icon": "benefit-free-middle-seat",
+          "labels": [
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.free-adjacent-seat.label.LH",
+              "flightType": "both"
+            }
+          ],
+          "flightType": "short-haul",
+          "popupTitle": "lhg-cash-upgrade-fare-benefits.free-adjacent-seat.popup-title.LH",
+          "popupDescription": "lhg-cash-upgrade-fare-benefits.free-adjacent-seat.popup-description.LH",
+          "popupImage": "img/dialog/cash-upgrade-fare-benefits/free-adjacent-seat.png"
+        },
+        "fine-dining": {
+          "id": "fine-dining",
+          "icon": "menu-premium",
+          "labels": [
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.fine-dining.label.LH",
+              "flightType": "both"
+            }
+          ],
+          "flightType": "short-haul",
+          "popupTitle": "lhg-cash-upgrade-fare-benefits.fine-dining.popup-title.LH",
+          "popupDescription": "lhg-cash-upgrade-fare-benefits.fine-dining.popup-description.LH",
+          "popupImage": "img/dialog/cash-upgrade-fare-benefits/fine-dining.png"
+        },
+        "priority-checkin": {
+          "id": "priority-checkin",
+          "icon": "benefit-priority-check-in",
+          "labels": [
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.priority-checkin.label.LH",
+              "flightType": "both"
+            }
+          ],
+          "flightType": "short-haul",
+          "popupTitle": "",
+          "popupDescription": "",
+          "popupImage": ""
+        },
+        "space-and-legroom": {
+          "id": "space-and-legroom",
+          "icon": "benefit-legspace",
+          "labels": [
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.space-and-legroom.label.LH",
+              "flightType": "both"
+            }
+          ],
+          "flightType": "long-haul",
+          "popupTitle": "",
+          "popupDescription": "",
+          "popupImage": ""
+        },
+        "culinary-experience": {
+          "id": "culinary-experience",
+          "icon": "benefit-fine-dining-menus",
+          "labels": [
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.culinary-experience.label.LH",
+              "flightType": "both"
+            }
+          ],
+          "flightType": "long-haul",
+          "popupTitle": "",
+          "popupDescription": "",
+          "popupImage": ""
+        },
+        "flat-bed-seat": {
+          "id": "flat-bed-seat",
+          "icon": "benefit-fully-flat-bed-seat",
+          "labels": [
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.flat-bed-seat.label.LH",
+              "flightType": "both"
+            }
+          ],
+          "flightType": "long-haul",
+          "popupTitle": "",
+          "popupDescription": "",
+          "popupImage": ""
+        },
+        "business-class-meal": {
+          "id": "business-class-meal",
+          "icon": "menu-premium",
+          "labels": [
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.business-class-meal.label.LH",
+              "flightType": "both"
+            }
+          ],
+          "flightType": "long-haul",
+          "popupTitle": "",
+          "popupDescription": "",
+          "popupImage": ""
+        },
+        "lounge-access": {
+          "id": "lounge-access",
+          "icon": "benefit-lounge-access",
+          "labels": [
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.lounge-access-short-haul.label.LH",
+              "flightType": "short-haul"
+            },
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.lounge-access-long-haul.label.LH",
+              "flightType": "long-haul"
+            }
+          ],
+          "flightType": "both",
+          "popupTitle": "lhg-cash-upgrade-fare-benefits.lounge-access.popup-title.LH",
+          "popupDescription": "lhg-cash-upgrade-fare-benefits.lounge-access.popup-description.LH",
+          "popupImage": "img/dialog/cash-upgrade-fare-benefits/lounge-access.png"
+        },
+        "welcome-drink": {
+          "id": "welcome-drink",
+          "icon": "benefit-welcome-drink",
+          "labels": [
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.welcome-drink.label.LH",
+              "flightType": "both"
+            }
+          ],
+          "flightType": "long-haul",
+          "popupTitle": "",
+          "popupDescription": "",
+          "popupImage": ""
+        },
+        "travel-kit": {
+          "id": "travel-kit",
+          "icon": "benefit-travel-kit",
+          "labels": [
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.travel-kit.label.LH",
+              "flightType": "both"
+            }
+          ],
+          "flightType": "long-haul",
+          "popupTitle": "",
+          "popupDescription": "",
+          "popupImage": ""
+        },
+        "first-class-meal": {
+          "id": "first-class-meal",
+          "icon": "menu-premium",
+          "labels": [
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.first-class-meal.label.LH",
+              "flightType": "both"
+            }
+          ],
+          "flightType": "long-haul",
+          "popupTitle": "",
+          "popupDescription": "",
+          "popupImage": ""
+        },
+        "first-class-lounge-access": {
+          "id": "first-class-lounge-access",
+          "icon": "benefit-lounge-access",
+          "labels": [
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.first-class-lounge-access.label.LH",
+              "flightType": "both"
+            }
+          ],
+          "flightType": "long-haul",
+          "popupTitle": "",
+          "popupDescription": "",
+          "popupImage": ""
+        },
+        "priority-boarding": {
+          "id": "priority-boarding",
+          "icon": "benefit-priority-boarding",
+          "labels": [
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.priority-boarding-long-haul.label.LH",
+              "flightType": "long-haul"
+            },
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.priority-boarding-short-haul.label.LH",
+              "flightType": "short-haul"
+            }
+          ],
+          "flightType": "both",
+          "popupTitle": "lhg-cash-upgrade-fare-benefits.priority-boarding.popup-title.LH",
+          "popupDescription": "lhg-cash-upgrade-fare-benefits.priority-boarding.popup-description.LH",
+          "popupImage": "img/dialog/cash-upgrade-fare-benefits/priority-boarding.png"
+        },
+        "mileage-accrual": {
+          "id": "mileage-accrual",
+          "icon": "benefit-mileage",
+          "labels": [
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.mileage-accrual-short-haul.label.LH",
+              "flightType": "short-haul"
+            },
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.mileage-accrual-long-haul.label.LH",
+              "flightType": "long-haul"
+            }
+          ],
+          "flightType": "both",
+          "popupTitle": "",
+          "popupDescription": "",
+          "popupImage": ""
+        }
+      }
+    },
+    "OS": {
+      "id": "OS",
+      "fareBenefitsByOperatingAirline": {
+        "free-adjacent-seat": {
+          "id": "free-adjacent-seat",
+          "icon": "benefit-free-middle-seat",
+          "labels": [
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.free-adjacent-seat.label.OS",
+              "flightType": "both"
+            }
+          ],
+          "flightType": "short-haul",
+          "popupTitle": "",
+          "popupDescription": "",
+          "popupImage": ""
+        },
+        "priority-checkin": {
+          "id": "priority-checkin",
+          "icon": "benefit-priority-check-in",
+          "labels": [
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.priority-checkin.label.OS",
+              "flightType": "both"
+            }
+          ],
+          "flightType": "short-haul",
+          "popupTitle": "",
+          "popupDescription": "",
+          "popupImage": ""
+        },
+        "space-and-legroom": {
+          "id": "space-and-legroom",
+          "icon": "benefit-legspace",
+          "labels": [
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.space-and-legroom.label.OS",
+              "flightType": "both"
+            }
+          ],
+          "flightType": "long-haul",
+          "popupTitle": "",
+          "popupDescription": "",
+          "popupImage": ""
+        },
+        "flat-bed-seat": {
+          "id": "flat-bed-seat",
+          "icon": "benefit-fully-flat-bed-seat",
+          "labels": [
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.flat-bed-seat.label.OS",
+              "flightType": "both"
+            }
+          ],
+          "flightType": "long-haul",
+          "popupTitle": "",
+          "popupDescription": "",
+          "popupImage": ""
+        },
+        "lounge-access": {
+          "id": "lounge-access",
+          "icon": "benefit-lounge-access",
+          "labels": [
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.lounge-access-short-haul.label.OS",
+              "flightType": "short-haul"
+            },
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.lounge-access-long-haul.label.OS",
+              "flightType": "long-haul"
+            }
+          ],
+          "flightType": "both",
+          "popupTitle": "",
+          "popupDescription": "",
+          "popupImage": ""
+        },
+        "welcome-drink": {
+          "id": "welcome-drink",
+          "icon": "benefit-welcome-drink",
+          "labels": [
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.welcome-drink.label.OS",
+              "flightType": "both"
+            }
+          ],
+          "flightType": "long-haul",
+          "popupTitle": "",
+          "popupDescription": "",
+          "popupImage": ""
+        },
+        "travel-kit": {
+          "id": "travel-kit",
+          "icon": "benefit-travel-kit",
+          "labels": [
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.travel-kit.label.OS",
+              "flightType": "both"
+            }
+          ],
+          "flightType": "long-haul",
+          "popupTitle": "",
+          "popupDescription": "",
+          "popupImage": ""
+        },
+        "culinary-experience": {
+          "id": "culinary-experience",
+          "icon": "benefit-fine-dining-menus",
+          "labels": [
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.culinary-experience.label.OS",
+              "flightType": "both"
+            }
+          ],
+          "flightType": "long-haul",
+          "popupTitle": "",
+          "popupDescription": "",
+          "popupImage": ""
+        },
+        "priority-boarding": {
+          "id": "priority-boarding",
+          "icon": "benefit-priority-boarding",
+          "labels": [
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.priority-boarding-long-haul.label.OS",
+              "flightType": "long-haul"
+            },
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.priority-boarding-short-haul.label.OS",
+              "flightType": "short-haul"
+            }
+          ],
+          "flightType": "both",
+          "popupTitle": "",
+          "popupDescription": "",
+          "popupImage": ""
+        },
+        "mileage-accrual": {
+          "id": "mileage-accrual",
+          "icon": "benefit-mileage",
+          "labels": [
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.mileage-accrual-long-haul.label.OS",
+              "flightType": "long-haul"
+            },
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.mileage-accrual-short-haul.label.OS",
+              "flightType": "short-haul"
+            }
+          ],
+          "flightType": "both",
+          "popupTitle": "",
+          "popupDescription": "",
+          "popupImage": ""
+        },
+        "business-class-meal": {
+          "id": "business-class-meal",
+          "icon": "menu-premium",
+          "labels": [
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.business-class-meal-short-haul.label.OS",
+              "flightType": "short-haul"
+            },
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.business-class-meal-long-haul.label.OS",
+              "flightType": "long-haul"
+            }
+          ],
+          "flightType": "both",
+          "popupTitle": "",
+          "popupDescription": "",
+          "popupImage": ""
+        }
+      }
+    },
+    "LX": {
+      "id": "LX",
+      "fareBenefitsByOperatingAirline": {
+        "free-adjacent-seat": {
+          "id": "free-adjacent-seat",
+          "icon": "benefit-free-middle-seat",
+          "labels": [
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.free-adjacent-seat.label.LX",
+              "flightType": "both"
+            }
+          ],
+          "flightType": "short-haul",
+          "popupTitle": "",
+          "popupDescription": "",
+          "popupImage": ""
+        },
+        "priority-checkin": {
+          "id": "priority-checkin",
+          "icon": "benefit-priority-check-in",
+          "labels": [
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.priority-checkin.label.LX",
+              "flightType": "both"
+            }
+          ],
+          "flightType": "short-haul",
+          "popupTitle": "",
+          "popupDescription": "",
+          "popupImage": ""
+        },
+        "space-and-legroom": {
+          "id": "space-and-legroom",
+          "icon": "benefit-legspace",
+          "labels": [
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.space-and-legroom.label.LX",
+              "flightType": "both"
+            }
+          ],
+          "flightType": "long-haul",
+          "popupTitle": "",
+          "popupDescription": "",
+          "popupImage": ""
+        },
+        "flat-bed-seat": {
+          "id": "flat-bed-seat",
+          "icon": "benefit-fully-flat-bed-seat",
+          "labels": [
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.flat-bed-seat.label.LX",
+              "flightType": "both"
+            }
+          ],
+          "flightType": "long-haul",
+          "popupTitle": "",
+          "popupDescription": "",
+          "popupImage": ""
+        },
+        "business-class-meal": {
+          "id": "business-class-meal",
+          "icon": "menu-premium",
+          "labels": [
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.business-class-meal.label.LX",
+              "flightType": "both"
+            }
+          ],
+          "flightType": "long-haul",
+          "popupTitle": "",
+          "popupDescription": "",
+          "popupImage": ""
+        },
+        "lounge-access": {
+          "id": "lounge-access",
+          "icon": "benefit-lounge-access",
+          "labels": [
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.lounge-access-short-haul.label.LX",
+              "flightType": "short-haul"
+            },
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.lounge-access-long-haul.label.LX",
+              "flightType": "long-haul"
+            }
+          ],
+          "flightType": "both",
+          "popupTitle": "",
+          "popupDescription": "",
+          "popupImage": ""
+        },
+        "welcome-drink": {
+          "id": "welcome-drink",
+          "icon": "benefit-welcome-drink",
+          "labels": [
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.welcome-drink.label.LX",
+              "flightType": "both"
+            }
+          ],
+          "flightType": "long-haul",
+          "popupTitle": "",
+          "popupDescription": "",
+          "popupImage": ""
+        },
+        "travel-kit": {
+          "id": "travel-kit",
+          "icon": "benefit-travel-kit",
+          "labels": [
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.travel-kit.label.LX",
+              "flightType": "both"
+            }
+          ],
+          "flightType": "long-haul",
+          "popupTitle": "",
+          "popupDescription": "",
+          "popupImage": ""
+        },
+        "first-class-meal": {
+          "id": "first-class-meal",
+          "icon": "menu-premium",
+          "labels": [
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.first-class-meal.label.LX",
+              "flightType": "both"
+            }
+          ],
+          "flightType": "long-haul",
+          "popupTitle": "",
+          "popupDescription": "",
+          "popupImage": ""
+        },
+        "first-class-lounge-access": {
+          "id": "first-class-lounge-access",
+          "icon": "benefit-lounge-access",
+          "labels": [
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.first-class-lounge-access.label.LX",
+              "flightType": "both"
+            }
+          ],
+          "flightType": "long-haul",
+          "popupTitle": "",
+          "popupDescription": "",
+          "popupImage": ""
+        },
+        "culinary-experience": {
+          "id": "culinary-experience",
+          "icon": "benefit-fine-dining-menus",
+          "labels": [
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.culinary-experience-long-haul.label.LX",
+              "flightType": "long-haul"
+            }
+          ],
+          "flightType": "long-haul",
+          "popupTitle": "",
+          "popupDescription": "",
+          "popupImage": ""
+        },
+        "priority-boarding": {
+          "id": "priority-boarding",
+          "icon": "benefit-priority-boarding",
+          "labels": [
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.priority-boarding-long-haul.label.LX",
+              "flightType": "long-haul"
+            },
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.priority-boarding-short-haul.label.LX",
+              "flightType": "short-haul"
+            }
+          ],
+          "flightType": "both",
+          "popupTitle": "",
+          "popupDescription": "",
+          "popupImage": ""
+        },
+        "mileage-accrual": {
+          "id": "mileage-accrual",
+          "icon": "benefit-mileage",
+          "labels": [
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.mileage-accrual-short-haul.label.LX",
+              "flightType": "short-haul"
+            },
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.mileage-accrual-long-haul.label.LX",
+              "flightType": "long-haul"
+            }
+          ],
+          "flightType": "both",
+          "popupTitle": "",
+          "popupDescription": "",
+          "popupImage": ""
+        },
+        "culinary-experience-business": {
+          "id": "culinary-experience-business",
+          "icon": "benefit-fine-dining-menus",
+          "labels": [
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.culinary-experience-short-haul.label.LX",
+              "flightType": "short-haul"
+            }
+          ],
+          "flightType": "short-haul",
+          "popupTitle": "",
+          "popupDescription": "",
+          "popupImage": ""
+        }
+      }
+    },
+    "SN": {
+      "id": "SN",
+      "fareBenefitsByOperatingAirline": {
+        "free-adjacent-seat": {
+          "id": "free-adjacent-seat",
+          "icon": "benefit-free-middle-seat",
+          "labels": [
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.free-adjacent-seat.label.SN",
+              "flightType": "both"
+            }
+          ],
+          "flightType": "short-haul",
+          "popupTitle": "",
+          "popupDescription": "",
+          "popupImage": ""
+        },
+        "snack-and-drink": {
+          "id": "snack-and-drink",
+          "icon": "benefit-more-enjoyment",
+          "labels": [
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.snack-and-drink.label.SN",
+              "flightType": "both"
+            }
+          ],
+          "flightType": "short-haul",
+          "popupTitle": "",
+          "popupDescription": "",
+          "popupImage": ""
+        },
+        "priority-lane": {
+          "id": "priority-lane",
+          "icon": "benefit-priority-lane",
+          "labels": [
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.priority-lane.label.SN",
+              "flightType": "both"
+            }
+          ],
+          "flightType": "short-haul",
+          "popupTitle": "",
+          "popupDescription": "",
+          "popupImage": ""
+        },
+        "priority-checkin": {
+          "id": "priority-checkin",
+          "icon": "benefit-priority-check-in",
+          "labels": [
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.priority-checkin.label.SN",
+              "flightType": "both"
+            }
+          ],
+          "flightType": "long-haul",
+          "popupTitle": "",
+          "popupDescription": "",
+          "popupImage": ""
+        },
+        "space-and-legroom": {
+          "id": "space-and-legroom",
+          "icon": "benefit-legspace",
+          "labels": [
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.space-and-legroom.label.SN",
+              "flightType": "both"
+            }
+          ],
+          "flightType": "long-haul",
+          "popupTitle": "",
+          "popupDescription": "",
+          "popupImage": ""
+        },
+        "flat-bed-seat": {
+          "id": "flat-bed-seat",
+          "icon": "benefit-fully-flat-bed-seat",
+          "labels": [
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.flat-bed-seat.label.SN",
+              "flightType": "both"
+            }
+          ],
+          "flightType": "long-haul",
+          "popupTitle": "",
+          "popupDescription": "",
+          "popupImage": ""
+        },
+        "lounge-access": {
+          "id": "lounge-access",
+          "icon": "benefit-lounge-access",
+          "labels": [
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.lounge-access-short-haul.label.SN",
+              "flightType": "short-haul"
+            },
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.lounge-access-long-haul.label.SN",
+              "flightType": "long-haul"
+            }
+          ],
+          "flightType": "both",
+          "popupTitle": "",
+          "popupDescription": "",
+          "popupImage": ""
+        },
+        "welcome-drink": {
+          "id": "welcome-drink",
+          "icon": "benefit-welcome-drink",
+          "labels": [
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.welcome-drink.label.SN",
+              "flightType": "both"
+            }
+          ],
+          "flightType": "long-haul",
+          "popupTitle": "",
+          "popupDescription": "",
+          "popupImage": ""
+        },
+        "culinary-experience": {
+          "id": "culinary-experience",
+          "icon": "benefit-fine-dining-menus",
+          "labels": [
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.culinary-experience.label.SN",
+              "flightType": "both"
+            }
+          ],
+          "flightType": "long-haul",
+          "popupTitle": "",
+          "popupDescription": "",
+          "popupImage": ""
+        },
+        "business-class-meal": {
+          "id": "business-class-meal",
+          "icon": "menu-premium",
+          "labels": [
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.business-class-meal.label.SN",
+              "flightType": "both"
+            }
+          ],
+          "flightType": "long-haul",
+          "popupTitle": "",
+          "popupDescription": "",
+          "popupImage": ""
+        },
+        "priority-boarding": {
+          "id": "priority-boarding",
+          "icon": "benefit-priority-boarding",
+          "labels": [
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.priority-boarding-short-haul.label.SN",
+              "flightType": "short-haul"
+            },
+            {
+              "key": "lhg-cash-upgrade-fare-benefits.priority-boarding-long-haul.label.SN",
+              "flightType": "long-haul"
+            }
+          ],
+          "flightType": "both",
+          "popupTitle": "",
+          "popupDescription": "",
+          "popupImage": ""
+        }
+      }
+    }
+  }
+}

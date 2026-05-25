@@ -1,0 +1,748 @@
+{
+  "scenarios": [
+    {
+      "id": "default-ecoPremium",
+      "active": true,
+      "priority": 30,
+      "description": "Default scenario for upsell to Economy Premium",
+      "baseCabin": "eco",
+      "targetCabin": "ecoPremium",
+      "originAirports": [],
+      "destinationAirports": [],
+      "tripTypes": [],
+      "operatingCarriers": [
+        "LH",
+        "LX",
+        "OS",
+        "SN",
+        "4Y"
+      ],
+      "aircraftConfigurationVersions": [],
+      "baseCabinBookingClasses": [],
+      "targetCabinBookingClasses": [],
+      "ficeTypes": [],
+      "fromDate": "",
+      "toDate": "",
+      "analyticsIdentifier": "default-ecoPremium",
+      "benefits": [
+        {
+          "id": "02-restful-flight-experience",
+          "icon": "refx-icon-flight-take-off",
+          "textKey": "lhg-cabin-upsell.benefits.Restful-flight-experience"
+        },
+        {
+          "id": "01-more-comfortable-seat",
+          "icon": "refx-icon-benefit-legspace",
+          "textKey": "lhg-cabin-upsell.benefits.More-comfortable-seat"
+        },
+        {
+          "id": "03-benefit",
+          "icon": "refx-icon-bags",
+          "textKey": "lhg-cabin-upsell.benefits.Higher-baggage-allowance"
+        }
+      ],
+      "designVariant": "",
+      "imagePath": ""
+    },
+    {
+      "id": "default-first",
+      "active": true,
+      "priority": 10,
+      "description": "Default scenario for upsell to First Class",
+      "baseCabin": "business",
+      "targetCabin": "first",
+      "originAirports": [],
+      "destinationAirports": [],
+      "tripTypes": [],
+      "operatingCarriers": [
+        "LH",
+        "LX",
+        "OS",
+        "SN",
+        "4Y"
+      ],
+      "aircraftConfigurationVersions": [],
+      "baseCabinBookingClasses": [],
+      "targetCabinBookingClasses": [],
+      "ficeTypes": [],
+      "fromDate": "",
+      "toDate": "",
+      "analyticsIdentifier": "default-first",
+      "benefits": [
+        {
+          "id": "02-benefit",
+          "icon": "refx-icon-airport-takeoff",
+          "textKey": "lhg-cabin-upsell.benefits.First-class-lounge-access"
+        },
+        {
+          "id": "01-benefit",
+          "icon": "refx-icon-privacy-seat",
+          "textKey": "lhg-cabin-upsell.benefits.Spacious-private-space"
+        },
+        {
+          "id": "03-benefit",
+          "icon": "refx-icon-menu-premium",
+          "textKey": "lhg-cabin-upsell.benefits.Award-winning-fine-dining-and-wines"
+        }
+      ],
+      "designVariant": "",
+      "imagePath": ""
+    },
+    {
+      "id": "default-business-cont",
+      "active": true,
+      "priority": 20,
+      "description": "Default scenario for upsell to Business Class Cont",
+      "baseCabin": "eco",
+      "targetCabin": "business",
+      "originAirports": [],
+      "destinationAirports": [],
+      "tripTypes": [],
+      "operatingCarriers": [
+        "LH",
+        "LX",
+        "OS",
+        "SN",
+        "4Y"
+      ],
+      "aircraftConfigurationVersions": [],
+      "baseCabinBookingClasses": [],
+      "targetCabinBookingClasses": [],
+      "ficeTypes": [],
+      "fromDate": "",
+      "toDate": "",
+      "analyticsIdentifier": "default-business-cont",
+      "benefits": [
+        {
+          "id": "01-more-comfortable-seat",
+          "icon": "refx-icon-benefit-legspace",
+          "textKey": "lhg-cabin-upsell.benefits.More-comfortable-seat"
+        },
+        {
+          "id": "02-priority-boarding",
+          "icon": "refx-icon-prio-boarding",
+          "textKey": "lhg-cabin-upsell.benefits.Priority-boarding"
+        },
+        {
+          "id": "03-lounge-access",
+          "icon": "refx-icon-lounge-access",
+          "textKey": "lhg-cabin-upsell.benefits.Lounge-access"
+        },
+        {
+          "id": "04-benefit",
+          "icon": "refx-icon-menu-premium",
+          "textKey": "lhg-cabin-upsell.benefits.complimentary-meal-beverages"
+        }
+      ],
+      "designVariant": "",
+      "imagePath": ""
+    },
+    {
+      "id": "allegris-first-fra",
+      "active": true,
+      "priority": 215,
+      "description": "Allegris scenario for upsell to First Class in Franffurt",
+      "baseCabin": "business",
+      "targetCabin": "first",
+      "originAirports": [
+        "FRA"
+      ],
+      "destinationAirports": [],
+      "tripTypes": [],
+      "operatingCarriers": [
+        "LH",
+        "LX",
+        "OS",
+        "SN",
+        "4Y"
+      ],
+      "aircraftConfigurationVersions": [],
+      "baseCabinBookingClasses": [],
+      "targetCabinBookingClasses": [],
+      "ficeTypes": [
+        "allegris"
+      ],
+      "fromDate": "",
+      "toDate": "",
+      "analyticsIdentifier": "allegris-first-fra",
+      "benefits": [
+        {
+          "id": "01-benefit",
+          "icon": "refx-icon-privacy-seat",
+          "textKey": "lhg-cabin-upsell.benefits.Spacious-private-space"
+        },
+        {
+          "id": "02-benefit",
+          "icon": "refx-icon-airport-takeoff",
+          "textKey": "lhg-cabin-upsell.benefits.First-class-terminal-access"
+        },
+        {
+          "id": "03-benefit",
+          "icon": "refx-icon-menu-premium",
+          "textKey": "lhg-cabin-upsell.benefits.Award-winning-fine-dining-and-wines"
+        }
+      ],
+      "designVariant": "ImageTeaser",
+      "imagePath": "img/rich-content/allegris-first.jpg"
+    },
+    {
+      "id": "default-business-intercont",
+      "active": true,
+      "priority": 25,
+      "description": "Default scenario for upsell to Business Class Intercont",
+      "baseCabin": "ecoPremium",
+      "targetCabin": "business",
+      "originAirports": [],
+      "destinationAirports": [],
+      "tripTypes": [],
+      "operatingCarriers": [
+        "LH",
+        "LX",
+        "OS",
+        "SN",
+        "4Y"
+      ],
+      "aircraftConfigurationVersions": [],
+      "baseCabinBookingClasses": [],
+      "targetCabinBookingClasses": [],
+      "ficeTypes": [],
+      "fromDate": "",
+      "toDate": "",
+      "analyticsIdentifier": "default-business-intercont",
+      "benefits": [
+        {
+          "id": "01-fully-reclining-seat",
+          "icon": "refx-icon-fully-flat-bed-seat",
+          "textKey": "lhg-cabin-upsell.benefits.Fully-reclining-seat"
+        },
+        {
+          "id": "02-priority-boarding",
+          "icon": "refx-icon-prio-boarding",
+          "textKey": "lhg-cabin-upsell.benefits.Priority-boarding"
+        },
+        {
+          "id": "03-lounge-access",
+          "icon": "refx-icon-lounge-access",
+          "textKey": "lhg-cabin-upsell.benefits.Lounge-access"
+        },
+        {
+          "id": "04-benefit",
+          "icon": "refx-icon-menu-premium",
+          "textKey": "lhg-cabin-upsell.benefits.Award-winning-fine-dining-and-wines"
+        }
+      ],
+      "designVariant": "",
+      "imagePath": ""
+    },
+    {
+      "id": "SwissSenses-first",
+      "active": true,
+      "priority": 110,
+      "description": "Swiss Senses scenario for upsell to First Class",
+      "baseCabin": "business",
+      "targetCabin": "first",
+      "originAirports": [],
+      "destinationAirports": [],
+      "tripTypes": [],
+      "operatingCarriers": [
+        "LH",
+        "LX",
+        "OS",
+        "SN",
+        "4Y"
+      ],
+      "aircraftConfigurationVersions": [],
+      "baseCabinBookingClasses": [],
+      "targetCabinBookingClasses": [],
+      "ficeTypes": [
+        "swissSenses"
+      ],
+      "fromDate": "",
+      "toDate": "",
+      "analyticsIdentifier": "swiss-senses-first",
+      "benefits": [
+        {
+          "id": "01-benefit",
+          "icon": "refx-icon-privacy-seat",
+          "textKey": "lhg-cabin-upsell.benefits.Spacious-private-space"
+        },
+        {
+          "id": "02-benefit",
+          "icon": "refx-icon-airport-takeoff",
+          "textKey": "lhg-cabin-upsell.benefits.First-class-lounge-access"
+        },
+        {
+          "id": "03-benefit",
+          "icon": "refx-icon-menu-premium",
+          "textKey": "lhg-cabin-upsell.benefits.Award-winning-fine-dining-and-wines"
+        }
+      ],
+      "designVariant": "ImageTeaser",
+      "imagePath": "img/rich-content/swiss-senses-first.jpg"
+    },
+    {
+      "id": "SwissSenses-ecoPremium",
+      "active": true,
+      "priority": 130,
+      "description": "Swiss Senses scenario for upsell to Economy Premium",
+      "baseCabin": "eco",
+      "targetCabin": "ecoPremium",
+      "originAirports": [],
+      "destinationAirports": [],
+      "tripTypes": [],
+      "operatingCarriers": [
+        "LH",
+        "LX",
+        "OS",
+        "SN",
+        "4Y"
+      ],
+      "aircraftConfigurationVersions": [],
+      "baseCabinBookingClasses": [],
+      "targetCabinBookingClasses": [],
+      "ficeTypes": [
+        "swissSenses"
+      ],
+      "fromDate": "",
+      "toDate": "",
+      "analyticsIdentifier": "swiss-senses-ecoPremium",
+      "benefits": [
+        {
+          "id": "01-more-comfortable-seat",
+          "icon": "refx-icon-benefit-legspace",
+          "textKey": "lhg-cabin-upsell.benefits.More-comfortable-seat"
+        },
+        {
+          "id": "02-restful-flight-experience",
+          "icon": "refx-icon-flight-take-off",
+          "textKey": "lhg-cabin-upsell.benefits.Restful-flight-experience"
+        },
+        {
+          "id": "03-benefit",
+          "icon": "refx-icon-bags",
+          "textKey": "lhg-cabin-upsell.benefits.Higher-baggage-allowance"
+        }
+      ],
+      "designVariant": "ImageTeaser",
+      "imagePath": "img/rich-content/swiss-senses-ecopremium.jpg"
+    },
+    {
+      "id": "SwissSenses-first-fra",
+      "active": true,
+      "priority": 115,
+      "description": "Swiss Senses scenario for upsell to First Class in Franffurt",
+      "baseCabin": "business",
+      "targetCabin": "first",
+      "originAirports": [
+        "FRA"
+      ],
+      "destinationAirports": [],
+      "tripTypes": [],
+      "operatingCarriers": [
+        "LH",
+        "LX",
+        "OS",
+        "SN",
+        "4Y"
+      ],
+      "aircraftConfigurationVersions": [],
+      "baseCabinBookingClasses": [],
+      "targetCabinBookingClasses": [],
+      "ficeTypes": [
+        "swissSenses"
+      ],
+      "fromDate": "",
+      "toDate": "",
+      "analyticsIdentifier": "swiss-senses-first-fra",
+      "benefits": [
+        {
+          "id": "01-benefit",
+          "icon": "refx-icon-privacy-seat",
+          "textKey": "lhg-cabin-upsell.benefits.Spacious-private-space"
+        },
+        {
+          "id": "02-benefit",
+          "icon": "refx-icon-airport-takeoff",
+          "textKey": "lhg-cabin-upsell.benefits.First-class-terminal-access"
+        },
+        {
+          "id": "03-benefit",
+          "icon": "refx-icon-menu-premium",
+          "textKey": "lhg-cabin-upsell.benefits.Award-winning-fine-dining-and-wines"
+        }
+      ],
+      "designVariant": "ImageTeaser",
+      "imagePath": "img/rich-content/swiss-senses-first.jpg"
+    },
+    {
+      "id": "allegris-business-intercont",
+      "active": true,
+      "priority": 225,
+      "description": "Allegris scenario for upsell to Business Class Intercont",
+      "baseCabin": "ecoPremium",
+      "targetCabin": "business",
+      "originAirports": [],
+      "destinationAirports": [],
+      "tripTypes": [],
+      "operatingCarriers": [
+        "LH",
+        "LX",
+        "OS",
+        "SN",
+        "4Y"
+      ],
+      "aircraftConfigurationVersions": [],
+      "baseCabinBookingClasses": [],
+      "targetCabinBookingClasses": [],
+      "ficeTypes": [
+        "allegris"
+      ],
+      "fromDate": "",
+      "toDate": "",
+      "analyticsIdentifier": "allegris-business-intercont",
+      "benefits": [
+        {
+          "id": "01-fully-reclining-seat",
+          "icon": "refx-icon-fully-flat-bed-seat",
+          "textKey": "lhg-cabin-upsell.benefits.Fully-reclining-seat"
+        },
+        {
+          "id": "02-priority-boarding",
+          "icon": "refx-icon-prio-boarding",
+          "textKey": "lhg-cabin-upsell.benefits.Priority-boarding"
+        },
+        {
+          "id": "03-lounge-access",
+          "icon": "refx-icon-lounge-access",
+          "textKey": "lhg-cabin-upsell.benefits.Lounge-access"
+        },
+        {
+          "id": "04-benefit",
+          "icon": "refx-icon-menu-premium",
+          "textKey": "lhg-cabin-upsell.benefits.Award-winning-fine-dining-and-wines"
+        }
+      ],
+      "designVariant": "ImageTeaser",
+      "imagePath": "img/rich-content/allegris-business.jpg"
+    },
+    {
+      "id": "SwissSenses-business-intercont",
+      "active": true,
+      "priority": 125,
+      "description": "Swiss Senses scenario for upsell to Business Class Intercont",
+      "baseCabin": "ecoPremium",
+      "targetCabin": "business",
+      "originAirports": [],
+      "destinationAirports": [],
+      "tripTypes": [],
+      "operatingCarriers": [
+        "LH",
+        "LX",
+        "OS",
+        "SN",
+        "4Y"
+      ],
+      "aircraftConfigurationVersions": [],
+      "baseCabinBookingClasses": [],
+      "targetCabinBookingClasses": [],
+      "ficeTypes": [
+        "swissSenses"
+      ],
+      "fromDate": "",
+      "toDate": "",
+      "analyticsIdentifier": "swiss-senses-business-intercont",
+      "benefits": [
+        {
+          "id": "01-fully-reclining-seat",
+          "icon": "refx-icon-fully-flat-bed-seat",
+          "textKey": "lhg-cabin-upsell.benefits.Fully-reclining-seat"
+        },
+        {
+          "id": "02-priority-boarding",
+          "icon": "refx-icon-prio-boarding",
+          "textKey": "lhg-cabin-upsell.benefits.Priority-boarding"
+        },
+        {
+          "id": "03-lounge-access",
+          "icon": "refx-icon-lounge-access",
+          "textKey": "lhg-cabin-upsell.benefits.Lounge-access"
+        },
+        {
+          "id": "04-benefit",
+          "icon": "refx-icon-menu-premium",
+          "textKey": "lhg-cabin-upsell.benefits.Award-winning-fine-dining-and-wines"
+        }
+      ],
+      "designVariant": "ImageTeaser",
+      "imagePath": "img/rich-content/swiss-senses-business.jpg"
+    },
+    {
+      "id": "allegris-first",
+      "active": true,
+      "priority": 210,
+      "description": "Allegris scenario for upsell to First Class",
+      "baseCabin": "business",
+      "targetCabin": "first",
+      "originAirports": [],
+      "destinationAirports": [],
+      "tripTypes": [],
+      "operatingCarriers": [
+        "LH",
+        "LX",
+        "OS",
+        "SN",
+        "4Y"
+      ],
+      "aircraftConfigurationVersions": [],
+      "baseCabinBookingClasses": [],
+      "targetCabinBookingClasses": [],
+      "ficeTypes": [
+        "allegris"
+      ],
+      "fromDate": "",
+      "toDate": "",
+      "analyticsIdentifier": "allegris-first",
+      "benefits": [
+        {
+          "id": "01-benefit",
+          "icon": "refx-icon-privacy-seat",
+          "textKey": "lhg-cabin-upsell.benefits.Spacious-private-space"
+        },
+        {
+          "id": "02-benefit",
+          "icon": "refx-icon-airport-takeoff",
+          "textKey": "lhg-cabin-upsell.benefits.First-class-lounge-access"
+        },
+        {
+          "id": "03-benefit",
+          "icon": "refx-icon-menu-premium",
+          "textKey": "lhg-cabin-upsell.benefits.Award-winning-fine-dining-and-wines"
+        }
+      ],
+      "designVariant": "ImageTeaser",
+      "imagePath": "img/rich-content/allegris-first.jpg"
+    },
+    {
+      "id": "allegris-ecoPremium",
+      "active": true,
+      "priority": 230,
+      "description": "Allegris scenario for upsell to Economy Premium",
+      "baseCabin": "eco",
+      "targetCabin": "ecoPremium",
+      "originAirports": [],
+      "destinationAirports": [],
+      "tripTypes": [],
+      "operatingCarriers": [
+        "LH",
+        "LX",
+        "OS",
+        "SN",
+        "4Y"
+      ],
+      "aircraftConfigurationVersions": [],
+      "baseCabinBookingClasses": [],
+      "targetCabinBookingClasses": [],
+      "ficeTypes": [
+        "allegris"
+      ],
+      "fromDate": "",
+      "toDate": "",
+      "analyticsIdentifier": "allegris-ecoPremium",
+      "benefits": [
+        {
+          "id": "01-more-comfortable-seat",
+          "icon": "refx-icon-benefit-legspace",
+          "textKey": "lhg-cabin-upsell.benefits.More-comfortable-seat"
+        },
+        {
+          "id": "02-restful-flight-experience",
+          "icon": "refx-icon-flight-take-off",
+          "textKey": "lhg-cabin-upsell.benefits.Restful-flight-experience"
+        },
+        {
+          "id": "03-benefit",
+          "icon": "refx-icon-bags",
+          "textKey": "lhg-cabin-upsell.benefits.Higher-baggage-allowance"
+        }
+      ],
+      "designVariant": "ImageTeaser",
+      "imagePath": "img/rich-content/allegris-ecopremium.jpg"
+    },
+    {
+      "id": "default-first-fra",
+      "active": true,
+      "priority": 15,
+      "description": "Default scenario for upsell to First Class in Franffurt",
+      "baseCabin": "business",
+      "targetCabin": "first",
+      "originAirports": [
+        "FRA"
+      ],
+      "destinationAirports": [],
+      "tripTypes": [],
+      "operatingCarriers": [
+        "LH",
+        "LX",
+        "OS",
+        "SN",
+        "4Y"
+      ],
+      "aircraftConfigurationVersions": [],
+      "baseCabinBookingClasses": [],
+      "targetCabinBookingClasses": [],
+      "ficeTypes": [],
+      "fromDate": "",
+      "toDate": "",
+      "analyticsIdentifier": "default-first-fra",
+      "benefits": [
+        {
+          "id": "01-benefit",
+          "icon": "refx-icon-privacy-seat",
+          "textKey": "lhg-cabin-upsell.benefits.Spacious-private-space"
+        },
+        {
+          "id": "02-benefit",
+          "icon": "refx-icon-airport-takeoff",
+          "textKey": "lhg-cabin-upsell.benefits.First-class-terminal-access"
+        },
+        {
+          "id": "03-benefit",
+          "icon": "refx-icon-menu-premium",
+          "textKey": "lhg-cabin-upsell.benefits.Award-winning-fine-dining-and-wines"
+        }
+      ],
+      "designVariant": "",
+      "imagePath": ""
+    },
+    {
+      "id": "4Y-ecoPremium",
+      "active": true,
+      "priority": 50,
+      "description": "4Y scenario for upsell to Economy Premium",
+      "baseCabin": "eco",
+      "targetCabin": "ecoPremium",
+      "originAirports": [],
+      "destinationAirports": [],
+      "tripTypes": [],
+      "operatingCarriers": [
+        "4Y"
+      ],
+      "aircraftConfigurationVersions": [],
+      "baseCabinBookingClasses": [],
+      "targetCabinBookingClasses": [],
+      "ficeTypes": [],
+      "fromDate": "",
+      "toDate": "",
+      "analyticsIdentifier": "4Y-ecoPremium",
+      "benefits": [
+        {
+          "id": "01-more-comfortable-seat",
+          "icon": "refx-icon-benefit-legspace",
+          "textKey": "lhg-cabin-upsell.benefits.More-comfortable-seat"
+        },
+        {
+          "id": "02-benefit",
+          "icon": "refx-icon-bags",
+          "textKey": "lhg-cabin-upsell.benefits.Higher-baggage-allowance-check-in"
+        },
+        {
+          "id": "03-benefit",
+          "icon": "refx-icon-menu-premium",
+          "textKey": "lhg-cabin-upsell.benefits.Enhanced-culinary-experience"
+        }
+      ],
+      "designVariant": "",
+      "imagePath": ""
+    },
+    {
+      "id": "4Y-business-intercont",
+      "active": true,
+      "priority": 45,
+      "description": "4Y scenario for upsell to Business Class Intercont",
+      "baseCabin": "ecoPremium",
+      "targetCabin": "business",
+      "originAirports": [],
+      "destinationAirports": [],
+      "tripTypes": [],
+      "operatingCarriers": [
+        "4Y"
+      ],
+      "aircraftConfigurationVersions": [],
+      "baseCabinBookingClasses": [],
+      "targetCabinBookingClasses": [],
+      "ficeTypes": [],
+      "fromDate": "",
+      "toDate": "",
+      "analyticsIdentifier": "4Y-business-intercont",
+      "benefits": [
+        {
+          "id": "01-fully reclining seat",
+          "icon": "refx-icon-fully-flat-bed-seat",
+          "textKey": "lhg-cabin-upsell.benefits.Fully-reclining-seat"
+        },
+        {
+          "id": "02-lounge-access",
+          "icon": "refx-icon-lounge-access",
+          "textKey": "lhg-cabin-upsell.benefits.Lounge-access-where-available"
+        },
+        {
+          "id": "03-priority boarding",
+          "icon": "refx-icon-prio-boarding",
+          "textKey": "lhg-cabin-upsell.benefits.Priority-boarding-check-in"
+        },
+        {
+          "id": "04-benefit",
+          "icon": "refx-icon-menu-premium",
+          "textKey": "lhg-cabin-upsell.benefits.High-quality-dining"
+        }
+      ],
+      "designVariant": "",
+      "imagePath": ""
+    },
+    {
+      "id": "4Y-business-cont",
+      "active": true,
+      "priority": 40,
+      "description": "4Y scenario for upsell to Business Class Cont",
+      "baseCabin": "eco",
+      "targetCabin": "business",
+      "originAirports": [],
+      "destinationAirports": [],
+      "tripTypes": [],
+      "operatingCarriers": [
+        "4Y"
+      ],
+      "aircraftConfigurationVersions": [],
+      "baseCabinBookingClasses": [],
+      "targetCabinBookingClasses": [],
+      "ficeTypes": [],
+      "fromDate": "",
+      "toDate": "",
+      "analyticsIdentifier": "4Y-business-cont",
+      "benefits": [
+        {
+          "id": "01-more comfortable seat",
+          "icon": "refx-icon-benefit-legspace",
+          "textKey": "lhg-cabin-upsell.benefits.More-comfortable-seat-free-neighbor"
+        },
+        {
+          "id": "02-lounge access",
+          "icon": "refx-icon-lounge-access",
+          "textKey": "lhg-cabin-upsell.benefits.Lounge-access-where-available"
+        },
+        {
+          "id": "03-priority boarding",
+          "icon": "refx-icon-prio-boarding",
+          "textKey": "lhg-cabin-upsell.benefits.Priority-boarding"
+        },
+        {
+          "id": "04-benefit",
+          "icon": "refx-icon-menu-premium",
+          "textKey": "lhg-cabin-upsell.benefits.Enhanced-culinary-experience"
+        }
+      ],
+      "designVariant": "",
+      "imagePath": ""
+    }
+  ]
+}

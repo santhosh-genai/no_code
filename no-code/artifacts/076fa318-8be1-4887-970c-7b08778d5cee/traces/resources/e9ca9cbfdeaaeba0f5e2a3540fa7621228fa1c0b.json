@@ -1,0 +1,57 @@
+{
+  "lhgTransferredServicesConfigs": [
+    {
+      "cabin": "eco",
+      "standardSeats": [
+        "A",
+        "N",
+        "W",
+        "9"
+      ],
+      "specialSeats": [
+        "O",
+        "L",
+        "K",
+        "EK"
+      ]
+    },
+    {
+      "cabin": "business",
+      "standardSeats": [
+        "A",
+        "N",
+        "W",
+        "9"
+      ],
+      "specialSeats": [
+        "L",
+        "O",
+        "Q",
+        "FC"
+      ]
+    },
+    {
+      "cabin": "ecoPremium",
+      "standardSeats": [
+        "A",
+        "N",
+        "W",
+        "9"
+      ],
+      "specialSeats": []
+    },
+    {
+      "cabin": "first",
+      "standardSeats": [
+        "A",
+        "N",
+        "W",
+        "WA",
+        "9"
+      ],
+      "specialSeats": [
+        "O"
+      ]
+    }
+  ]
+}

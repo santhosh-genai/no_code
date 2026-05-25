@@ -1,0 +1,388 @@
+{
+  "imagesByCityCode": {
+    "PAR": {
+      "cityCode": "PAR",
+      "small": "img/background/destination-images/par-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/par-cinescope.jpg"
+    },
+    "RSW": {
+      "cityCode": "RSW",
+      "small": "img/background/destination-images/rsw-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/rsw-cinescope.jpg"
+    },
+    "BHX": {
+      "cityCode": "BHX",
+      "small": "img/background/destination-images/bhx-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/bhx-cinescope.jpg"
+    },
+    "CHI": {
+      "cityCode": "CHI",
+      "small": "img/background/destination-images/chi-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/chi-cinescope.jpg"
+    },
+    "BEG": {
+      "cityCode": "BEG",
+      "small": "img/background/destination-images/beg-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/beg-cinescope.jpg"
+    },
+    "DUB": {
+      "cityCode": "DUB",
+      "small": "img/background/destination-images/dub-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/dub-cinescope.jpg"
+    },
+    "FMY": {
+      "cityCode": "FMY",
+      "small": "img/background/destination-images/fmy-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/fmy-cinescope.jpg"
+    },
+    "HAJ": {
+      "cityCode": "HAJ",
+      "small": "img/background/destination-images/haj-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/haj-cinescope.jpg"
+    },
+    "PMI": {
+      "cityCode": "PMI",
+      "small": "img/background/destination-images/pmi-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/pmi-cinescope.jpg"
+    },
+    "WAW": {
+      "cityCode": "WAW",
+      "small": "img/background/destination-images/waw-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/waw-cinescope.jpg"
+    },
+    "ZAG": {
+      "cityCode": "ZAG",
+      "small": "img/background/destination-images/zag-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/zag-cinescope.jpg"
+    },
+    "SOF": {
+      "cityCode": "SOF",
+      "small": "img/background/destination-images/sof-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/sof-cinescope.jpg"
+    },
+    "FRA": {
+      "cityCode": "FRA",
+      "small": "img/background/destination-images/fra-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/fra-cinescope.jpg"
+    },
+    "HAM": {
+      "cityCode": "HAM",
+      "small": "img/background/destination-images/ham-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/ham-cinescope.jpg"
+    },
+    "FAO": {
+      "cityCode": "FAO",
+      "small": "img/background/destination-images/fao-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/fao-cinescope.jpg"
+    },
+    "AMS": {
+      "cityCode": "AMS",
+      "small": "img/background/destination-images/ams-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/ams-cinescope.jpg"
+    },
+    "DUS": {
+      "cityCode": "DUS",
+      "small": "img/background/destination-images/dus-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/dus-cinescope.jpg"
+    },
+    "LON": {
+      "cityCode": "LON",
+      "small": "img/background/destination-images/lon-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/lon-cinescope.jpg"
+    },
+    "SFO": {
+      "cityCode": "SFO",
+      "small": "img/background/destination-images/sfo-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/sfo-cinescope.jpg"
+    },
+    "BRU": {
+      "cityCode": "BRU",
+      "small": "img/background/destination-images/bru-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/bru-cinescope.jpg"
+    },
+    "NAP": {
+      "cityCode": "NAP",
+      "small": "img/background/destination-images/nap-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/nap-cinescope.jpg"
+    },
+    "ROM": {
+      "cityCode": "ROM",
+      "small": "img/background/destination-images/rom-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/rom-cinescope.jpg"
+    },
+    "BRE": {
+      "cityCode": "BRE",
+      "small": "img/background/destination-images/bre-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/bre-cinescope.jpg"
+    },
+    "BOS": {
+      "cityCode": "BOS",
+      "small": "img/background/destination-images/bos-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/bos-cinescope.jpg"
+    },
+    "PRG": {
+      "cityCode": "PRG",
+      "small": "img/background/destination-images/prg-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/prg-cinescope.jpg"
+    },
+    "VIE": {
+      "cityCode": "VIE",
+      "small": "img/background/destination-images/vie-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/vie-cinescope.jpg"
+    },
+    "OSL": {
+      "cityCode": "OSL",
+      "small": "img/background/destination-images/osl-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/osl-cinescope.jpg"
+    },
+    "LAX": {
+      "cityCode": "LAX",
+      "small": "img/background/destination-images/lax-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/lax-cinescope.jpg"
+    },
+    "LIS": {
+      "cityCode": "LIS",
+      "small": "img/background/destination-images/lis-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/lis-cinescope.jpg"
+    },
+    "PUJ": {
+      "cityCode": "PUJ",
+      "small": "img/background/destination-images/puj-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/puj-cinescope.jpg"
+    },
+    "MIL": {
+      "cityCode": "MIL",
+      "small": "img/background/destination-images/mil-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/mil-cinescope.jpg"
+    },
+    "SIN": {
+      "cityCode": "SIN",
+      "small": "img/background/destination-images/sin-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/sin-cinescope.jpg"
+    },
+    "ATH": {
+      "cityCode": "ATH",
+      "small": "img/background/destination-images/ath-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/ath-cinescope.jpg"
+    },
+    "AGP": {
+      "cityCode": "AGP",
+      "small": "img/background/destination-images/agp-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/agp-cinescope.jpg"
+    },
+    "BER": {
+      "cityCode": "BER",
+      "small": "img/background/destination-images/ber-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/ber-cinescope.jpg"
+    },
+    "WDH": {
+      "cityCode": "WDH",
+      "small": "img/background/destination-images/wdh-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/wdh-cinescope.jpg"
+    },
+    "MAD": {
+      "cityCode": "MAD",
+      "small": "img/background/destination-images/mad-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/mad-cinescope.jpg"
+    },
+    "DBV": {
+      "cityCode": "DBV",
+      "small": "img/background/destination-images/dbv-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/dbv-cinescope.jpg"
+    },
+    "CTA": {
+      "cityCode": "CTA",
+      "small": "img/background/destination-images/cta-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/cta-cinescope.jpg"
+    },
+    "MLA": {
+      "cityCode": "MLA",
+      "small": "img/background/destination-images/mla-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/mla-cinescope.jpg"
+    },
+    "LPA": {
+      "cityCode": "LPA",
+      "small": "img/background/destination-images/lpa-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/lpa-cinescope.jpg"
+    },
+    "CPH": {
+      "cityCode": "CPH",
+      "small": "img/background/destination-images/cph-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/cph-cinescope.jpg"
+    },
+    "NCE": {
+      "cityCode": "NCE",
+      "small": "img/background/destination-images/nce-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/nce-cinescope.jpg"
+    },
+    "TPA": {
+      "cityCode": "TPA",
+      "small": "img/background/destination-images/tpa-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/tpa-cinescope.jpg"
+    },
+    "KRK": {
+      "cityCode": "KRK",
+      "small": "img/background/destination-images/krk-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/krk-cinescope.jpg"
+    },
+    "HEL": {
+      "cityCode": "HEL",
+      "small": "img/background/destination-images/hel-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/hel-cinescope.jpg"
+    },
+    "TCI": {
+      "cityCode": "TCI",
+      "small": "img/background/destination-images/tci-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/tci-cinescope.jpg"
+    },
+    "SHA": {
+      "cityCode": "SHA",
+      "small": "img/background/destination-images/sha-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/sha-cinescope.jpg"
+    },
+    "ZRH": {
+      "cityCode": "ZRH",
+      "small": "img/background/destination-images/zrh-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/zrh-cinescope.jpg"
+    },
+    "STO": {
+      "cityCode": "STO",
+      "small": "img/background/destination-images/sto-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/sto-cinescope.jpg"
+    },
+    "ACE": {
+      "cityCode": "ACE",
+      "small": "img/background/destination-images/ace-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/ace-cinescope.jpg"
+    },
+    "FNC": {
+      "cityCode": "FNC",
+      "small": "img/background/destination-images/fnc-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/fnc-cinescope.jpg"
+    },
+    "OPO": {
+      "cityCode": "OPO",
+      "small": "img/background/destination-images/opo-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/opo-cinescope.jpg"
+    },
+    "VLC": {
+      "cityCode": "VLC",
+      "small": "img/background/destination-images/vlc-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/vlc-cinescope.jpg"
+    },
+    "VCE": {
+      "cityCode": "VCE",
+      "small": "img/background/destination-images/vce-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/vce-cinescope.jpg"
+    },
+    "MUC": {
+      "cityCode": "MUC",
+      "small": "img/background/destination-images/muc-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/muc-cinescope.jpg"
+    },
+    "YYC": {
+      "cityCode": "YYC",
+      "small": "img/background/destination-images/yyc-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/yyc-cinescope.jpg"
+    },
+    "MAN": {
+      "cityCode": "MAN",
+      "small": "img/background/destination-images/man-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/man-cinescope.jpg"
+    },
+    "SPU": {
+      "cityCode": "SPU",
+      "small": "img/background/destination-images/spu-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/spu-cinescope.jpg"
+    },
+    "TYO": {
+      "cityCode": "TYO",
+      "small": "img/background/destination-images/tyo-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/tyo-cinescope.jpg"
+    },
+    "NYC": {
+      "cityCode": "NYC",
+      "small": "img/background/destination-images/nyc-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/nyc-cinescope.jpg"
+    },
+    "BCN": {
+      "cityCode": "BCN",
+      "small": "img/background/destination-images/bcn-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/bcn-cinescope.jpg"
+    },
+    "HKG": {
+      "cityCode": "HKG",
+      "small": "img/background/destination-images/hkg-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/hkg-cinescope.jpg"
+    },
+    "BUD": {
+      "cityCode": "BUD",
+      "small": "img/background/destination-images/bud-panorama.jpg",
+      "medium": "",
+      "large": "img/background/destination-images/bud-cinescope.jpg"
+    }
+  }
+}

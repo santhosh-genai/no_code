@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkrefx_booking=self.webpackChunkrefx_booking||[]).push([[9663],{99663:(i,n,_)=>{_.r(n),_.d(n,{default:()=>s});var a=_(46475),t=_(5252),o=_(23868),E=_(53436),e=_(54971);const s={code:"en-IE",formatDistance:a.A,formatLong:e.A,formatRelative:t.A,localize:o.A,match:E.A,options:{weekStartsOn:1,firstWeekContainsDate:4}}}}]);

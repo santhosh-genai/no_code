@@ -1,0 +1,98 @@
+{
+  "upsellScenarios": [
+    {
+      "id": "GreenUpsell",
+      "active": true,
+      "imagePath": "img/rich-content/upsell-teaser-green.png",
+      "titleKey": "lhg-upsell-overlay-greenfare-dialog-pres.title",
+      "subtitleKey": "lhg-upsell-overlay-greenfare-dialog-pres.subtitle",
+      "firstDescriptionKey": "lhg-upsell-overlay-greenfare-dialog-pres.firstDescription",
+      "characteristicsHeader": "lhg-upsell-overlay-greenfare-dialog-pres.characteristicsHeader",
+      "secondDescriptionKey": "lhg-upsell-overlay-greenfare-dialog-pres.secondDescription",
+      "continueButtonTextKey": "lhg-upsell-overlay-greenfare-dialog-pres.continueButton",
+      "targetButtonTextKey": "lhg-upsell-overlay-greenfare-dialog-pres.selectButton",
+      "upsellOverlayCharacteristics": [
+        "change",
+        "co2-compensation-carbon-offset",
+        "co2-compensation-bonus-miles",
+        "CA1-carbon-offset",
+        "06P-co2-compensation-bonus-miles",
+        "CAO-carbon-offset"
+      ],
+      "fareCardUpsellOverlayCodePairs": [
+        {
+          "originalFareFamilyCode": "BFEUM2NC0E",
+          "targetFareFamilyCode": "BFEUM4NFGR"
+        },
+        {
+          "originalFareFamilyCode": "BFEUC1NN0E",
+          "targetFareFamilyCode": "BFEUC3NFGR"
+        },
+        {
+          "originalFareFamilyCode": "BFCHM2NC0E",
+          "targetFareFamilyCode": "BFCHM4NFGR"
+        },
+        {
+          "originalFareFamilyCode": "BFCHC1NN0E",
+          "targetFareFamilyCode": "BFCHC3NFGR"
+        },
+        {
+          "originalFareFamilyCode": "JVAPP3RC0E",
+          "targetFareFamilyCode": "WWPRFICGR"
+        },
+        {
+          "originalFareFamilyCode": "STWWM3RC0E",
+          "targetFareFamilyCode": "WWMRFICGR"
+        },
+        {
+          "originalFareFamilyCode": "STWWC3RC0E",
+          "targetFareFamilyCode": "WWCRFICGR"
+        },
+        {
+          "originalFareFamilyCode": "AFRIC3RC0E",
+          "targetFareFamilyCode": "WWCRFICGR"
+        },
+        {
+          "originalFareFamilyCode": "JVJPM3RC0E",
+          "targetFareFamilyCode": "WWMRFICGR"
+        },
+        {
+          "originalFareFamilyCode": "AFRIM3RC0E",
+          "targetFareFamilyCode": "WWMRFICGR"
+        },
+        {
+          "originalFareFamilyCode": "JVJPP3RC0E",
+          "targetFareFamilyCode": "WWPRFICGR"
+        },
+        {
+          "originalFareFamilyCode": "STWWF3RC0E",
+          "targetFareFamilyCode": "WWFRFICGR"
+        },
+        {
+          "originalFareFamilyCode": "FKCOM3MRC",
+          "targetFareFamilyCode": "WWMRFICGR"
+        },
+        {
+          "originalFareFamilyCode": "AFRIP3RC0E",
+          "targetFareFamilyCode": "WWPRFICGR"
+        },
+        {
+          "originalFareFamilyCode": "STWWP3RC0E",
+          "targetFareFamilyCode": "WWPRFICGR"
+        },
+        {
+          "originalFareFamilyCode": "JVJPC3RC0E",
+          "targetFareFamilyCode": "WWCRFICGR"
+        },
+        {
+          "originalFareFamilyCode": "JVAPM3RC0E",
+          "targetFareFamilyCode": "WWMRFICGR"
+        },
+        {
+          "originalFareFamilyCode": "JVAPC3RC0E",
+          "targetFareFamilyCode": "WWCRFICGR"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "configurations": [
+    {
+      "id": "facebook",
+      "order": 1,
+      "isVisible": true,
+      "link": "https://facebook.com/Lufthansa/"
+    },
+    {
+      "id": "instagram",
+      "order": 2,
+      "isVisible": true,
+      "link": "https://instagram.com/lufthansa/"
+    },
+    {
+      "id": "twitter",
+      "order": 3,
+      "isVisible": true,
+      "link": "https://x.com/lufthansa/"
+    },
+    {
+      "id": "youtube",
+      "order": 4,
+      "isVisible": true,
+      "link": "https://www.youtube.com/user/Lufthansa/"
+    },
+    {
+      "id": "linkedin",
+      "order": 5,
+      "isVisible": true,
+      "link": "https://linkedin.com/company/lufthansa/"
+    },
+    {
+      "id": "tiktok",
+      "order": 6,
+      "isVisible": true,
+      "link": "https://tiktok.com/@lufthansa/"
+    },
+    {
+      "id": "wechat",
+      "order": 7,
+      "isVisible": false,
+      "link": "https://wechat.com/lufthansa/"
+    },
+    {
+      "id": "weibo",
+      "order": 8,
+      "isVisible": false,
+      "link": "https://weibo.com/lufthansa/"
+    }
+  ]
+}

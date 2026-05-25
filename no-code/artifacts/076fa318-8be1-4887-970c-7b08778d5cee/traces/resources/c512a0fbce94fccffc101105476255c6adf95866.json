@@ -1,0 +1,3250 @@
+{
+  "fareFamilies": {
+    "ECONOMY": {
+      "id": "ECONOMY",
+      "nameKey": "refx-fare-family.economy",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "ECONOMYPREMIUM": {
+      "id": "ECONOMYPREMIUM",
+      "nameKey": "refx-fare-family.economyPremium",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "BUSINESS": {
+      "id": "BUSINESS",
+      "nameKey": "refx-fare-family.business",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "FIRST": {
+      "id": "FIRST",
+      "nameKey": "refx-fare-family.first",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "BFEUC1NN0E": {
+      "id": "BFEUC1NN0E",
+      "nameKey": "refx-fare-family.businessSaver",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "AFRIC1NN0E": {
+      "id": "AFRIC1NN0E",
+      "nameKey": "refx-fare-family.businessSaver",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "JVJPC1NN0E": {
+      "id": "JVJPC1NN0E",
+      "nameKey": "refx-fare-family.businessSaver",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "JVAPC1NN0E": {
+      "id": "JVAPC1NN0E",
+      "nameKey": "refx-fare-family.businessSaver",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "BFEUC4FF0E": {
+      "id": "BFEUC4FF0E",
+      "nameKey": "refx-fare-family.businessFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "JVJPC4FF0E": {
+      "id": "JVJPC4FF0E",
+      "nameKey": "refx-fare-family.businessFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "BFEUC2NC4U": {
+      "id": "BFEUC2NC4U",
+      "nameKey": "refx-fare-family.eurowingsBizclass",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "BFEUC4FF4U": {
+      "id": "BFEUC4FF4U",
+      "nameKey": "refx-fare-family.eurowingsBizclassFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "AFRIC2NC0E": {
+      "id": "AFRIC2NC0E",
+      "nameKey": "refx-fare-family.businessBasic",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "JVJPC2NC0E": {
+      "id": "JVJPC2NC0E",
+      "nameKey": "refx-fare-family.businessBasic",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "JVAPC2NC0E": {
+      "id": "JVAPC2NC0E",
+      "nameKey": "refx-fare-family.businessBasic",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "AFRIC3RC0E": {
+      "id": "AFRIC3RC0E",
+      "nameKey": "refx-fare-family.businessMediumFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "AFRIC3RF0E": {
+      "id": "AFRIC3RF0E",
+      "nameKey": "refx-fare-family.businessBasicplusI",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "AFRIC4FF0E": {
+      "id": "AFRIC4FF0E",
+      "nameKey": "refx-fare-family.businessMaxFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "STWWF1NN0E": {
+      "id": "STWWF1NN0E",
+      "nameKey": "refx-fare-family.firstSaver",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "JVJPF1NN0E": {
+      "id": "JVJPF1NN0E",
+      "nameKey": "refx-fare-family.firstSaver",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "STWWF2NC0E": {
+      "id": "STWWF2NC0E",
+      "nameKey": "refx-fare-family.firstBasic",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "JVJPF2NC0E": {
+      "id": "JVJPF2NC0E",
+      "nameKey": "refx-fare-family.firstBasic",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "STWWF3RC0E": {
+      "id": "STWWF3RC0E",
+      "nameKey": "refx-fare-family.firstBasicPlus",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "JVJPF3RC0E": {
+      "id": "JVJPF3RC0E",
+      "nameKey": "refx-fare-family.firstBasicPlus",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "STWWF3RF0E": {
+      "id": "STWWF3RF0E",
+      "nameKey": "refx-fare-family.firstBasicPlusI",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "JVJPF3RF0E": {
+      "id": "JVJPF3RF0E",
+      "nameKey": "refx-fare-family.firstBasicPlusI",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "STWWF4FF0E": {
+      "id": "STWWF4FF0E",
+      "nameKey": "refx-fare-family.firstFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "JVJPF4FF0E": {
+      "id": "JVJPF4FF0E",
+      "nameKey": "refx-fare-family.firstFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "JVJPC1RN0E": {
+      "id": "JVJPC1RN0E",
+      "nameKey": "refx-fare-family.businessSaverPlus",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "JVJPC3RC0E": {
+      "id": "JVJPC3RC0E",
+      "nameKey": "refx-fare-family.businessBasicPlus",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "JVAPC3RC0E": {
+      "id": "JVAPC3RC0E",
+      "nameKey": "refx-fare-family.businessBasicPlus",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "STWWC3YY0E": {
+      "id": "STWWC3YY0E",
+      "nameKey": "refx-fare-family.businessBasicPlus",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "JVJPC3RF0E": {
+      "id": "JVJPC3RF0E",
+      "nameKey": "refx-fare-family.businessBasicPlusI",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "STWWC3RF0E": {
+      "id": "STWWC3RF0E",
+      "nameKey": "refx-fare-family.businessBasicPlusI",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "JVJPF1RN0E": {
+      "id": "JVJPF1RN0E",
+      "nameKey": "refx-fare-family.firstSaverPlus",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "JVAPC3RF0E": {
+      "id": "JVAPC3RF0E",
+      "nameKey": "refx-fare-family.businessBasicPlusI",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "JVAPC4FF0E": {
+      "id": "JVAPC4FF0E",
+      "nameKey": "refx-fare-family.businessFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "STWWC4FF0E": {
+      "id": "STWWC4FF0E",
+      "nameKey": "refx-fare-family.businessFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "SNILC4FFSN": {
+      "id": "SNILC4FFSN",
+      "nameKey": "refx-fare-family.businessFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "SNILC1NNSN": {
+      "id": "SNILC1NNSN",
+      "nameKey": "refx-fare-family.businessSaver",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "STWWC1NN0E": {
+      "id": "STWWC1NN0E",
+      "nameKey": "refx-fare-family.businessSaver",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "STWWC2NC0E": {
+      "id": "STWWC2NC0E",
+      "nameKey": "refx-fare-family.businessBasic",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "STWWC1RN0E": {
+      "id": "STWWC1RN0E",
+      "nameKey": "refx-fare-family.businessSaverPlus",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "STWWC3RC0E": {
+      "id": "STWWC3RC0E",
+      "nameKey": "refx-fare-family.businessBasicPlus",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "STWWF1RN0E": {
+      "id": "STWWF1RN0E",
+      "nameKey": "refx-fare-family.firstSaverPlus",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "BFEUM1NN0E": {
+      "id": "BFEUM1NN0E",
+      "nameKey": "refx-fare-family.economyLight",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "BFEUM2NC0E": {
+      "id": "BFEUM2NC0E",
+      "nameKey": "refx-fare-family.economyClassic",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "EBUSM3RC0E": {
+      "id": "EBUSM3RC0E",
+      "nameKey": "refx-fare-family.lhExpressBus",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "BFEUM1BUS1": {
+      "id": "BFEUM1BUS1",
+      "nameKey": "refx-fare-family.lhExpressBus",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "BFEUM3RF0E": {
+      "id": "BFEUM3RF0E",
+      "nameKey": "refx-fare-family.economyFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "JVAPM4FF0E": {
+      "id": "JVAPM4FF0E",
+      "nameKey": "refx-fare-family.economyFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "AFRIM4FF0E": {
+      "id": "AFRIM4FF0E",
+      "nameKey": "refx-fare-family.economyFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "JVJPM4FF0E": {
+      "id": "JVJPM4FF0E",
+      "nameKey": "refx-fare-family.economyFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "SNILM3RFSN": {
+      "id": "SNILM3RFSN",
+      "nameKey": "refx-fare-family.economyFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "STWWM4FF0E": {
+      "id": "STWWM4FF0E",
+      "nameKey": "refx-fare-family.economyFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "BFEUM2NC4U": {
+      "id": "BFEUM2NC4U",
+      "nameKey": "refx-fare-family.eurowingsSmart",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "BFEUM4FF4U": {
+      "id": "BFEUM4FF4U",
+      "nameKey": "refx-fare-family.eurowingsSmartFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "JVAPM1NNLG": {
+      "id": "JVAPM1NNLG",
+      "nameKey": "refx-fare-family.economyLight",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "AFRIM1NNLG": {
+      "id": "AFRIM1NNLG",
+      "nameKey": "refx-fare-family.economyLight",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "STWWM1NNLG": {
+      "id": "STWWM1NNLG",
+      "nameKey": "refx-fare-family.economyLight",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "SNILM1NNSN": {
+      "id": "SNILM1NNSN",
+      "nameKey": "refx-fare-family.economyLight",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "JVAPM2NC0E": {
+      "id": "JVAPM2NC0E",
+      "nameKey": "refx-fare-family.economyBasic",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "JVJPM2NC0E": {
+      "id": "JVJPM2NC0E",
+      "nameKey": "refx-fare-family.economyBasic",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "STWWM2NC0E": {
+      "id": "STWWM2NC0E",
+      "nameKey": "refx-fare-family.economyBasic",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "JVAPM3RC0E": {
+      "id": "JVAPM3RC0E",
+      "nameKey": "refx-fare-family.economyBasicPlus",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "JVJPM3RC0E": {
+      "id": "JVJPM3RC0E",
+      "nameKey": "refx-fare-family.economyBasicPlus",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "STWWM3RC0E": {
+      "id": "STWWM3RC0E",
+      "nameKey": "refx-fare-family.economyBasicPlus",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "JVAPM3RF0E": {
+      "id": "JVAPM3RF0E",
+      "nameKey": "refx-fare-family.economyBasicPlusI",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "AFRIM3RF0E": {
+      "id": "AFRIM3RF0E",
+      "nameKey": "refx-fare-family.economyBasicPlusI",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "JVJPM3RF0E": {
+      "id": "JVJPM3RF0E",
+      "nameKey": "refx-fare-family.EconomyBasicFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "STWWM3RF0E": {
+      "id": "STWWM3RF0E",
+      "nameKey": "refx-fare-family.economyBasicPlusI",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "JVAPP1NN0E": {
+      "id": "JVAPP1NN0E",
+      "nameKey": "refx-fare-family.premiumEconomySaver",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "AFRIP1NN0E": {
+      "id": "AFRIP1NN0E",
+      "nameKey": "refx-fare-family.premiumEconomySaver",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "JVJPP1NN0E": {
+      "id": "JVJPP1NN0E",
+      "nameKey": "refx-fare-family.premiumEconomySaver",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "STWWP1NN0E": {
+      "id": "STWWP1NN0E",
+      "nameKey": "refx-fare-family.premiumEconomySaver",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "JVAPP2NC0E": {
+      "id": "JVAPP2NC0E",
+      "nameKey": "refx-fare-family.premiumEconomyBasic",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "JVJPP2NC0E": {
+      "id": "JVJPP2NC0E",
+      "nameKey": "refx-fare-family.premiumEconomyBasic",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "STWWP2NC0E": {
+      "id": "STWWP2NC0E",
+      "nameKey": "refx-fare-family.premiumEconomyBasic",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "JVAPP3RC0E": {
+      "id": "JVAPP3RC0E",
+      "nameKey": "refx-fare-family.premiumEconomyBasicPlus",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "JVJPP3RC0E": {
+      "id": "JVJPP3RC0E",
+      "nameKey": "refx-fare-family.premiumEconomyBasicPlus",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "STWWP3RC0E": {
+      "id": "STWWP3RC0E",
+      "nameKey": "refx-fare-family.premiumEconomyBasicPlus",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "JVAPP3RF0E": {
+      "id": "JVAPP3RF0E",
+      "nameKey": "refx-fare-family.premiumEconomyBasicPlusI",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "AFRIP3RF0E": {
+      "id": "AFRIP3RF0E",
+      "nameKey": "refx-fare-family.premiumEconomyBasicPlusI",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "JVJPP3RF0E": {
+      "id": "JVJPP3RF0E",
+      "nameKey": "refx-fare-family.PremiumEconomyBasicFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "STWWP3RF0E": {
+      "id": "STWWP3RF0E",
+      "nameKey": "refx-fare-family.premiumEconomyBasicPlusI",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "JVAPP4FF0E": {
+      "id": "JVAPP4FF0E",
+      "nameKey": "refx-fare-family.premiumEconomyFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "JVJPP4FF0E": {
+      "id": "JVJPP4FF0E",
+      "nameKey": "refx-fare-family.premiumEconomyFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "STWWP4FF0E": {
+      "id": "STWWP4FF0E",
+      "nameKey": "refx-fare-family.premiumEconomyFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "JVAPM1NN0E": {
+      "id": "JVAPM1NN0E",
+      "nameKey": "refx-fare-family.economySaver",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "AFRIM1NN0E": {
+      "id": "AFRIM1NN0E",
+      "nameKey": "refx-fare-family.economySaver",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "JVJPM1NN0E": {
+      "id": "JVJPM1NN0E",
+      "nameKey": "refx-fare-family.economySaver",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "STWWM1NN0E": {
+      "id": "STWWM1NN0E",
+      "nameKey": "refx-fare-family.economySaver",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "AFRIM2NC0E": {
+      "id": "AFRIM2NC0E",
+      "nameKey": "refx-fare-family.economyBasic",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "AFRIM3RC0E": {
+      "id": "AFRIM3RC0E",
+      "nameKey": "refx-fare-family.economyBasicPlus",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "AFRIP2NC0E": {
+      "id": "AFRIP2NC0E",
+      "nameKey": "refx-fare-family.premiumEconomyLowFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "AFRIP3RC0E": {
+      "id": "AFRIP3RC0E",
+      "nameKey": "refx-fare-family.premiumEconomyMediumFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "AFRIP4FF0E": {
+      "id": "AFRIP4FF0E",
+      "nameKey": "refx-fare-family.premiumEconomyMaxFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "JVJPM1RN0E": {
+      "id": "JVJPM1RN0E",
+      "nameKey": "refx-fare-family.economySaverPlus",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "JVJPP1RN0E": {
+      "id": "JVJPP1RN0E",
+      "nameKey": "refx-fare-family.premiumEconomySaverplus",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "SNILM2NCSN": {
+      "id": "SNILM2NCSN",
+      "nameKey": "refx-fare-family.economyClassic",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "STWWM1FFPR": {
+      "id": "STWWM1FFPR",
+      "nameKey": "refx-fare-family.economyFlexSpecial",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "PARTYOFMWW": {
+      "id": "PARTYOFMWW",
+      "nameKey": "refx-fare-family.economyFlywithMe",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "PARTYOFMLG": {
+      "id": "PARTYOFMLG",
+      "nameKey": "refx-fare-family.economyFlywithMeLight",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "COMPCCNC": {
+      "id": "COMPCCNC",
+      "nameKey": "refx-fare-family.FlywithmeBusinessClass",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "COMPCCNN": {
+      "id": "COMPCCNN",
+      "nameKey": "refx-fare-family.FlywithmeBusinessClass",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "PARTYOFPWW": {
+      "id": "PARTYOFPWW",
+      "nameKey": "refx-fare-family.FlywithmePremiumEconomy",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "PARTYOFCWW": {
+      "id": "PARTYOFCWW",
+      "nameKey": "refx-fare-family.FlywithmeBusinessClass",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "POWWP1NN1E": {
+      "id": "POWWP1NN1E",
+      "nameKey": "refx-fare-family.FlywithmePremiumEconomy",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "POWWC1NN1E": {
+      "id": "POWWC1NN1E",
+      "nameKey": "refx-fare-family.FlywithmeBusinessClass",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "POWWF1NF1E": {
+      "id": "POWWF1NF1E",
+      "nameKey": "refx-fare-family.FlywithmeFirstClass",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "POWWF1NN1E": {
+      "id": "POWWF1NN1E",
+      "nameKey": "refx-fare-family.FlywithmeFirstClass",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "POWWC1NF1E": {
+      "id": "POWWC1NF1E",
+      "nameKey": "refx-fare-family.FlywithmeBusinessClass",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "POWWP1NF1E": {
+      "id": "POWWP1NF1E",
+      "nameKey": "refx-fare-family.FlywithmePremiumEconomy",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "POWWP1NC1E": {
+      "id": "POWWP1NC1E",
+      "nameKey": "refx-fare-family.FlywithmePremiumEconomy",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "BFEUM4NFGR": {
+      "id": "BFEUM4NFGR",
+      "nameKey": "refx-fare-family.EconomyGreen",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "BFEUC3NFGR": {
+      "id": "BFEUC3NFGR",
+      "nameKey": "refx-fare-family.BusinessGreen",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "KONTM1NNLG": {
+      "id": "KONTM1NNLG",
+      "nameKey": "refx-fare-family.economyLight",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "KONTM2NCCL": {
+      "id": "KONTM2NCCL",
+      "nameKey": "refx-fare-family.economyClassic",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "KONTM3RFFL": {
+      "id": "KONTM3RFFL",
+      "nameKey": "refx-fare-family.economyFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "KONTC1NNBX": {
+      "id": "KONTC1NNBX",
+      "nameKey": "refx-fare-family.businessSaver",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "KONTC4FFBU": {
+      "id": "KONTC4FFBU",
+      "nameKey": "refx-fare-family.businessFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "POWWC1NC1E": {
+      "id": "POWWC1NC1E",
+      "nameKey": "refx-fare-family.FlywithmeBusinessClass",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "POWWC1RN1E": {
+      "id": "POWWC1RN1E",
+      "nameKey": "refx-fare-family.FlywithmeBusinessClass",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "POWWP1RN1E": {
+      "id": "POWWP1RN1E",
+      "nameKey": "refx-fare-family.FlywithmePremiumEconomy",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "POWWF1RN1E": {
+      "id": "POWWF1RN1E",
+      "nameKey": "refx-fare-family.FlywithmeFirstClass",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "HIGHDENNLG": {
+      "id": "HIGHDENNLG",
+      "nameKey": "refx-fare-family.economyLight",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "HIGHM1NNLG": {
+      "id": "HIGHM1NNLG",
+      "nameKey": "refx-fare-family.economyLight",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "HIGHDENCCL": {
+      "id": "HIGHDENCCL",
+      "nameKey": "refx-fare-family.economyClassic",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "HIGHM2NCCL": {
+      "id": "HIGHM2NCCL",
+      "nameKey": "refx-fare-family.economyClassic",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "HIGHM2NCNEW": {
+      "id": "HIGHM2NCNEW",
+      "nameKey": "refx-fare-family.eurowingsSmart",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "HIGHDERFFL": {
+      "id": "HIGHDERFFL",
+      "nameKey": "refx-fare-family.economyFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "HIGHM3RFFL": {
+      "id": "HIGHM3RFFL",
+      "nameKey": "refx-fare-family.economyFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "HIGHDENFGR": {
+      "id": "HIGHDENFGR",
+      "nameKey": "refx-fare-family.EconomyGreen",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "HIGHM4NFGR": {
+      "id": "HIGHM4NFGR",
+      "nameKey": "refx-fare-family.EconomyGreen",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "HIGHC3NFGR": {
+      "id": "HIGHC3NFGR",
+      "nameKey": "refx-fare-family.BusinessGreen",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "HIGHC1NNBX": {
+      "id": "HIGHC1NNBX",
+      "nameKey": "refx-fare-family.businessSaver",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "HIGHC4NCEW": {
+      "id": "HIGHC4NCEW",
+      "nameKey": "refx-fare-family.eurowingsBizclass",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "HIGHC4FFEW": {
+      "id": "HIGHC4FFEW",
+      "nameKey": "refx-fare-family.eurowingsBizclassFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "HIGHC4FFBU": {
+      "id": "HIGHC4FFBU",
+      "nameKey": "refx-fare-family.businessFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "HIGHM1LGIC": {
+      "id": "HIGHM1LGIC",
+      "nameKey": "refx-fare-family.economyLight",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "HIGHM1NNIC": {
+      "id": "HIGHM1NNIC",
+      "nameKey": "refx-fare-family.economyBasic",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "HIGHM2NCIC": {
+      "id": "HIGHM2NCIC",
+      "nameKey": "refx-fare-family.economyBasic",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "HIGHM3RCIC": {
+      "id": "HIGHM3RCIC",
+      "nameKey": "refx-fare-family.economyBasicPlus",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "HIGHM4FFIC": {
+      "id": "HIGHM4FFIC",
+      "nameKey": "refx-fare-family.economyFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "HIGHP1NNIC": {
+      "id": "HIGHP1NNIC",
+      "nameKey": "refx-fare-family.premiumEconomy",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "HIGHP2NCIC": {
+      "id": "HIGHP2NCIC",
+      "nameKey": "refx-fare-family.premiumEconomyBasic",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "HIGHP3RCIC": {
+      "id": "HIGHP3RCIC",
+      "nameKey": "refx-fare-family.premiumEconomyBasicPlus",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "HIGHP4FFIC": {
+      "id": "HIGHP4FFIC",
+      "nameKey": "refx-fare-family.premiumEconomyFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "HIGHC1NNIC": {
+      "id": "HIGHC1NNIC",
+      "nameKey": "refx-fare-family.businessSaver",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "HIGHC2NCIC": {
+      "id": "HIGHC2NCIC",
+      "nameKey": "refx-fare-family.businessBasic",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "HIGHC3RCIC": {
+      "id": "HIGHC3RCIC",
+      "nameKey": "refx-fare-family.businessBasicPlus",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "HIGHC4FFIC": {
+      "id": "HIGHC4FFIC",
+      "nameKey": "refx-fare-family.businessFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "TOPMM4FFLH": {
+      "id": "TOPMM4FFLH",
+      "nameKey": "refx-fare-family.LHTopEconomy",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "TOPMP4FFLH": {
+      "id": "TOPMP4FFLH",
+      "nameKey": "refx-fare-family.LHTopPremiumEconomy",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "TOPMC4FFLH": {
+      "id": "TOPMC4FFLH",
+      "nameKey": "refx-fare-family.LHTopBusiness",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "TOPIC4FFLH": {
+      "id": "TOPIC4FFLH",
+      "nameKey": "refx-fare-family.LHTopBusiness",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "TOPMF4FFLH": {
+      "id": "TOPMF4FFLH",
+      "nameKey": "refx-fare-family.LHTopFirst",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "CVFKMCCLGT": {
+      "id": "CVFKMCCLGT",
+      "nameKey": "refx-fare-family.CorporateLight",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "CORPM1FFIK": {
+      "id": "CORPM1FFIK",
+      "nameKey": "refx-fare-family.CorporateEcoFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "CORPC4CRIK": {
+      "id": "CORPC4CRIK",
+      "nameKey": "refx-fare-family.CorporateNetRateBusiness",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "CORPP4CRIK": {
+      "id": "CORPP4CRIK",
+      "nameKey": "refx-fare-family.CorporateNetRatePremiumEconomy",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "CORPF1FFIK": {
+      "id": "CORPF1FFIK",
+      "nameKey": "refx-fare-family.CorporateFirstFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "CVFKMFLJBF": {
+      "id": "CVFKMFLJBF",
+      "nameKey": "refx-fare-family.CorporateFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "CORPF4CRIK": {
+      "id": "CORPF4CRIK",
+      "nameKey": "refx-fare-family.CorporateNetRateFirst",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "BFEUC4CR0E": {
+      "id": "BFEUC4CR0E",
+      "nameKey": "refx-fare-family.CorporateNetRateBusiness",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "CVFKMCLJBF": {
+      "id": "CVFKMCLJBF",
+      "nameKey": "refx-fare-family.CorporateClassic",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "BFEUM4CR0E": {
+      "id": "BFEUM4CR0E",
+      "nameKey": "refx-fare-family.CorporateNetRateEconomy",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "CORPC1FFIK": {
+      "id": "CORPC1FFIK",
+      "nameKey": "refx-fare-family.CorporateBusinessFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "BFCHM4NFGR": {
+      "id": "BFCHM4NFGR",
+      "nameKey": "refx-fare-family.EconomyGreen",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "BFCHC3NFGR": {
+      "id": "BFCHC3NFGR",
+      "nameKey": "refx-fare-family.BusinessGreen",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "CORPM4CRIK": {
+      "id": "CORPM4CRIK",
+      "nameKey": "refx-fare-family.CorporateNetRateEconomy",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "CORPP1FFIK": {
+      "id": "CORPP1FFIK",
+      "nameKey": "refx-fare-family.CorporatePremiumEcoFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "CORPP5NCIK": {
+      "id": "CORPP5NCIK",
+      "nameKey": "refx-fare-family.CorporatePremiumEcoBasicPlus",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "BFCHM2NC0E": {
+      "id": "BFCHM2NC0E",
+      "nameKey": "refx-fare-family.economyClassic",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "BFCHC1NN0E": {
+      "id": "BFCHC1NN0E",
+      "nameKey": "refx-fare-family.businessSaver",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "CORPM3RCIK": {
+      "id": "CORPM3RCIK",
+      "nameKey": "refx-fare-family.CorporateEcoBasicPlus",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "BFCHC4FF0E": {
+      "id": "BFCHC4FF0E",
+      "nameKey": "refx-fare-family.businessFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "CORPC3RCIK": {
+      "id": "CORPC3RCIK",
+      "nameKey": "refx-fare-family.CorporateBusinessBasicPlus",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "CVFKCBXJBF": {
+      "id": "CVFKCBXJBF",
+      "nameKey": "refx-fare-family.CorporateBusinessSaver",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "BFCHM3RF0E": {
+      "id": "BFCHM3RF0E",
+      "nameKey": "refx-fare-family.economyFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "BCCHM1NN0E": {
+      "id": "BCCHM1NN0E",
+      "nameKey": "refx-fare-family.economyLight",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "CORPM5NCIK": {
+      "id": "CORPM5NCIK",
+      "nameKey": "refx-fare-family.CorporateEcoBasic",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "CORPF5NCIK": {
+      "id": "CORPF5NCIK",
+      "nameKey": "refx-fare-family.CorporateFirstBasic",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "CORPF3RCIK": {
+      "id": "CORPF3RCIK",
+      "nameKey": "refx-fare-family.CorporateFirstBasicPlus",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "CVFKCBUJBF": {
+      "id": "CVFKCBUJBF",
+      "nameKey": "refx-fare-family.CorporateBusiness",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "CORPC5NCIK": {
+      "id": "CORPC5NCIK",
+      "nameKey": "refx-fare-family.CorporateBusinessBasic",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "CORPP3RCIK": {
+      "id": "CORPP3RCIK",
+      "nameKey": "refx-fare-family.CorporatePremiumEcoBasic",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "BFCHM1NN0E": {
+      "id": "BFCHM1NN0E",
+      "nameKey": "refx-fare-family.economyLight",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWWWP3RCZZ": {
+      "id": "WWWWP3RCZZ",
+      "nameKey": "refx-fare-family.StudentPremiumEconomy",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "USWWM3RCZZ": {
+      "id": "USWWM3RCZZ",
+      "nameKey": "refx-fare-family.StudentEconomy",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "USWWP3RCZZ": {
+      "id": "USWWP3RCZZ",
+      "nameKey": "refx-fare-family.StudentPremiumEconomy",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "BFMEM3RCSE": {
+      "id": "BFMEM3RCSE",
+      "nameKey": "refx-fare-family.MICEEconomyClassic",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "BFMEM3RF0E": {
+      "id": "BFMEM3RF0E",
+      "nameKey": "refx-fare-family.MICEEconomyFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWWWM3RCZZ": {
+      "id": "WWWWM3RCZZ",
+      "nameKey": "refx-fare-family.StudentEconomy",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "PEWWC3RF1E": {
+      "id": "PEWWC3RF1E",
+      "nameKey": "refx-fare-family.PEPBusiness",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "BFMEM3RFME": {
+      "id": "BFMEM3RFME",
+      "nameKey": "refx-fare-family.MEDICALEconomyFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "PEWWP1FF1E": {
+      "id": "PEWWP1FF1E",
+      "nameKey": "refx-fare-family.PEPPremiumEconomy",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "PEWWM1NN1E": {
+      "id": "PEWWM1NN1E",
+      "nameKey": "refx-fare-family.PEPEconomyLight",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "BFMEM3NCME": {
+      "id": "BFMEM3NCME",
+      "nameKey": "refx-fare-family.MEDICALEconomyClassic",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "PEWWM3RF1E": {
+      "id": "PEWWM3RF1E",
+      "nameKey": "refx-fare-family.PEPEconomy",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "BFMEC3RFME": {
+      "id": "BFMEC3RFME",
+      "nameKey": "refx-fare-family.MEDICALBusinessFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWFRFICGR": {
+      "id": "WWFRFICGR",
+      "nameKey": "refx-fare-family.FirstGreen",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "STWWM4FFGR": {
+      "id": "STWWM4FFGR",
+      "nameKey": "refx-fare-family.economyFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWPRFICGR": {
+      "id": "WWPRFICGR",
+      "nameKey": "refx-fare-family.PremiumEconomyGreen",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "STWWP4FFGR": {
+      "id": "STWWP4FFGR",
+      "nameKey": "refx-fare-family.premiumEconomyFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWMRFICGR": {
+      "id": "WWMRFICGR",
+      "nameKey": "refx-fare-family.EconomyGreen",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWCRFICGR": {
+      "id": "WWCRFICGR",
+      "nameKey": "refx-fare-family.BusinessGreen",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWWWM0SFL1": {
+      "id": "WWWWM0SFL1",
+      "nameKey": "refx-fare-family.EconomySuperFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWWWC0SFL1": {
+      "id": "WWWWC0SFL1",
+      "nameKey": "refx-fare-family.BusinessSuperFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWWWP0SFL1": {
+      "id": "WWWWP0SFL1",
+      "nameKey": "refx-fare-family.PremiumEconomySuperFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWWWF0SFL1": {
+      "id": "WWWWF0SFL1",
+      "nameKey": "refx-fare-family.FirstSuperFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "BFEUC4FFHM": {
+      "id": "BFEUC4FFHM",
+      "nameKey": "refx-fare-family.businessFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "PEPOSPICRF": {
+      "id": "PEPOSPICRF",
+      "nameKey": "refx-fare-family.PEPPremiumEconomy",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "PEWWP1FFIK": {
+      "id": "PEWWP1FFIK",
+      "nameKey": "refx-fare-family.PEPPremiumEconomyFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "BFEUM3RFMP": {
+      "id": "BFEUM3RFMP",
+      "nameKey": "refx-fare-family.EconomyFlexMediumPlus",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "PEWWM1RCIK": {
+      "id": "PEWWM1RCIK",
+      "nameKey": "refx-fare-family.PEPEconomyBasicPlus",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "PEWWP1NCIK": {
+      "id": "PEWWP1NCIK",
+      "nameKey": "refx-fare-family.PEPPremiumEconomyBasic",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "PEPOSCICRF": {
+      "id": "PEPOSCICRF",
+      "nameKey": "refx-fare-family.PEPBusiness",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "BFDEM3RFMP": {
+      "id": "BFDEM3RFMP",
+      "nameKey": "refx-fare-family.EconomyFlexMediumPlus",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWWWM4FFLM": {
+      "id": "WWWWM4FFLM",
+      "nameKey": "refx-fare-family.EconomyFlexLow",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "BFEUC4FFLM": {
+      "id": "BFEUC4FFLM",
+      "nameKey": "refx-fare-family.BusinessFlexLow",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "BFEUC4FFMM": {
+      "id": "BFEUC4FFMM",
+      "nameKey": "refx-fare-family.BusinessFlexMedium",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "BFDEM3RFMM": {
+      "id": "BFDEM3RFMM",
+      "nameKey": "refx-fare-family.EconomyFlexMedium",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWWWM4FFHM": {
+      "id": "WWWWM4FFHM",
+      "nameKey": "refx-fare-family.EconomyFlexMedium",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWWWF4FFHH": {
+      "id": "WWWWF4FFHH",
+      "nameKey": "refx-fare-family.firstFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "BFDEC4FFHM": {
+      "id": "BFDEC4FFHM",
+      "nameKey": "refx-fare-family.businessFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "PEWWM1LGIK": {
+      "id": "PEWWM1LGIK",
+      "nameKey": "refx-fare-family.PEPEconomyLight",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "PEWWM1FFIK": {
+      "id": "PEWWM1FFIK",
+      "nameKey": "refx-fare-family.PEPEconomyFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWWWC4FFMM": {
+      "id": "WWWWC4FFMM",
+      "nameKey": "refx-fare-family.BusinessFlexMedium",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "PEPOSCEURF": {
+      "id": "PEPOSCEURF",
+      "nameKey": "refx-fare-family.PEPBusiness",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWWWP4FFHH": {
+      "id": "WWWWP4FFHH",
+      "nameKey": "refx-fare-family.premiumEconomyFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWWWC4FFLM": {
+      "id": "WWWWC4FFLM",
+      "nameKey": "refx-fare-family.BusinessFlexLow",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "PEWWM1NCIK": {
+      "id": "PEWWM1NCIK",
+      "nameKey": "refx-fare-family.PEPEconomyBasic",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "PEWWP1RCIK": {
+      "id": "PEWWP1RCIK",
+      "nameKey": "refx-fare-family.PEPPremiumEconomyBasicPlus",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "PEPOSMICRF": {
+      "id": "PEPOSMICRF",
+      "nameKey": "refx-fare-family.PEPEconomy",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "BFEUM3RFMM": {
+      "id": "BFEUM3RFMM",
+      "nameKey": "refx-fare-family.EconomyFlexMedium",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "PEPOSMEURF": {
+      "id": "PEPOSMEURF",
+      "nameKey": "refx-fare-family.PEPEconomy",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "BFDEM3RFHM": {
+      "id": "BFDEM3RFHM",
+      "nameKey": "refx-fare-family.EconomyFlexHigh",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "BLUPLANETFFM": {
+      "id": "BLUPLANETFFM",
+      "nameKey": "refx-fare-family.PlanetBluFullflex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "PLANETBLUM": {
+      "id": "PLANETBLUM",
+      "nameKey": "refx-fare-family.PlanetBluFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "PLANETBLUC": {
+      "id": "PLANETBLUC",
+      "nameKey": "refx-fare-family.PlanetBluFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "BFEUM3RFHM": {
+      "id": "BFEUM3RFHM",
+      "nameKey": "refx-fare-family.EconomyFlexHigh",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "BLUPLANETFFC": {
+      "id": "BLUPLANETFFC",
+      "nameKey": "refx-fare-family.PlanetBluFullflex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWWWC4FFHM": {
+      "id": "WWWWC4FFHM",
+      "nameKey": "refx-fare-family.BusinessFlexHigh",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWWWM4FFHH": {
+      "id": "WWWWM4FFHH",
+      "nameKey": "refx-fare-family.EconomyFlexHigh",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "PLANETFFM": {
+      "id": "PLANETFFM",
+      "nameKey": "refx-fare-family.PlanetBluFullflex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "PLANETFFC": {
+      "id": "PLANETFFC",
+      "nameKey": "refx-fare-family.PlanetBluFullflex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "PLANETBFFM": {
+      "id": "PLANETBFFM",
+      "nameKey": "refx-fare-family.PlanetBluFullflex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "PLANETBFFC": {
+      "id": "PLANETBFFC",
+      "nameKey": "refx-fare-family.PlanetBluFullflex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWWWP2RFME": {
+      "id": "WWWWP2RFME",
+      "nameKey": "refx-fare-family.MEDICALPremiumEconomyBasicPlus",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWWWM2NCMI": {
+      "id": "WWWWM2NCMI",
+      "nameKey": "refx-fare-family.MICEEconomyBasic",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWWWF4FFMI": {
+      "id": "WWWWF4FFMI",
+      "nameKey": "refx-fare-family.MICEFirstFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWWWC3RCMI": {
+      "id": "WWWWC3RCMI",
+      "nameKey": "refx-fare-family.MICEBusinessClassBasicPlus",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWWWM1RNMI": {
+      "id": "WWWWM1RNMI",
+      "nameKey": "refx-fare-family.MICEEconomySaverPlus",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "BFEUC1NNMI": {
+      "id": "BFEUC1NNMI",
+      "nameKey": "refx-fare-family.MICEBusinessSaver",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWWWF2RFME": {
+      "id": "WWWWF2RFME",
+      "nameKey": "refx-fare-family.MEDICALFirstBasicPlus",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWWWP2NCMI": {
+      "id": "WWWWP2NCMI",
+      "nameKey": "refx-fare-family.MICEPremiumEconomyBasic",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWWWM1NNMI": {
+      "id": "WWWWM1NNMI",
+      "nameKey": "refx-fare-family.MICEEconomyLight",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWWWP3RFMI": {
+      "id": "WWWWP3RFMI",
+      "nameKey": "refx-fare-family.MICEPremiumEconomyBasicPlusI",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWWWC3RFMI": {
+      "id": "WWWWC3RFMI",
+      "nameKey": "refx-fare-family.MICEBusinessClassBasicPlusI",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWWWM3RFGR": {
+      "id": "WWWWM3RFGR",
+      "nameKey": "refx-fare-family.MICEEconomyGreen",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "BFEUM3FFMI": {
+      "id": "BFEUM3FFMI",
+      "nameKey": "refx-fare-family.MICEEconomyFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWWWF3RFMI": {
+      "id": "WWWWF3RFMI",
+      "nameKey": "refx-fare-family.MICEFirstBasicPlusI",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWWWP3RFGR": {
+      "id": "WWWWP3RFGR",
+      "nameKey": "refx-fare-family.MICEPremiumEconomyGreen",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "BFEUM2NCMI": {
+      "id": "BFEUM2NCMI",
+      "nameKey": "refx-fare-family.MICEEconomyClassic",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWWWC1NNMI": {
+      "id": "WWWWC1NNMI",
+      "nameKey": "refx-fare-family.MICEBusinessClassLight",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWWWP3RCMI": {
+      "id": "WWWWP3RCMI",
+      "nameKey": "refx-fare-family.MICEPremiumEconomyBasicPlus",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWWWC3RFGR": {
+      "id": "WWWWC3RFGR",
+      "nameKey": "refx-fare-family.MICEBusinessClassGreen",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "BFEUC4FFMI": {
+      "id": "BFEUC4FFMI",
+      "nameKey": "refx-fare-family.MICEBusinessFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWWWP4FFMI": {
+      "id": "WWWWP4FFMI",
+      "nameKey": "refx-fare-family.MICEPremiumEconomyFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWWWM2RCMI": {
+      "id": "WWWWM2RCMI",
+      "nameKey": "refx-fare-family.MICEEconomyBasicPlus",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWWWM4FFMI": {
+      "id": "WWWWM4FFMI",
+      "nameKey": "refx-fare-family.MICEEconomyFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWWWC4FFMI": {
+      "id": "WWWWC4FFMI",
+      "nameKey": "refx-fare-family.MICEBusinessClassFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWWWM3RFMI": {
+      "id": "WWWWM3RFMI",
+      "nameKey": "refx-fare-family.MICEEconomyBasicPlusI",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWWWP1NNMI": {
+      "id": "WWWWP1NNMI",
+      "nameKey": "refx-fare-family.MICEPremiumEconomyLight",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWWWC1RNMI": {
+      "id": "WWWWC1RNMI",
+      "nameKey": "refx-fare-family.MICEBusinessClassSaverPlus",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWWWC2NCMI": {
+      "id": "WWWWC2NCMI",
+      "nameKey": "refx-fare-family.MICEBusinessClassBasic",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWWWP1RNMI": {
+      "id": "WWWWP1RNMI",
+      "nameKey": "refx-fare-family.MICEPremiumEconomySaverPlus",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWWWC2RFME": {
+      "id": "WWWWC2RFME",
+      "nameKey": "refx-fare-family.MEDICALBusinessBasicPlus",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWWWF3RFGR": {
+      "id": "WWWWF3RFGR",
+      "nameKey": "refx-fare-family.MICEFirstGreen",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "GENFLYRCNA": {
+      "id": "GENFLYRCNA",
+      "nameKey": "refx-fare-family.StudentEconomyBasicPlus",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "GENFLYRFNA": {
+      "id": "GENFLYRFNA",
+      "nameKey": "refx-fare-family.StudentEconomyBasicPlusI",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "PEWWM1CL1E": {
+      "id": "PEWWM1CL1E",
+      "nameKey": "refx-fare-family.PEPEconomyClassic",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "GENFLYNCNA": {
+      "id": "GENFLYNCNA",
+      "nameKey": "refx-fare-family.StudentEconomyBasic",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "GENFLYFFNA": {
+      "id": "GENFLYFFNA",
+      "nameKey": "refx-fare-family.StudentEconomyFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "PEWWM1FL1E": {
+      "id": "PEWWM1FL1E",
+      "nameKey": "refx-fare-family.PEPEconomyFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "PEWWM1LG1E": {
+      "id": "PEWWM1LG1E",
+      "nameKey": "refx-fare-family.PEPEconomyLight",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "OSHOLMCLS": {
+      "id": "OSHOLMCLS",
+      "nameKey": "refx-fare-family.economyClassic",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "CFKCOM3MRC": {
+      "id": "CFKCOM3MRC",
+      "nameKey": "refx-fare-family.CorporateEcoBasicPlus",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "CFKCOM4MFF": {
+      "id": "CFKCOM4MFF",
+      "nameKey": "refx-fare-family.CorporateEcoFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "FKCOM1MLG": {
+      "id": "FKCOM1MLG",
+      "nameKey": "refx-fare-family.economyLight",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "FKCOM3MRC": {
+      "id": "FKCOM3MRC",
+      "nameKey": "refx-fare-family.economyBasicPlus",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "FKCOM2MNC": {
+      "id": "FKCOM2MNC",
+      "nameKey": "refx-fare-family.economyBasic",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "CFKCOM2MNC": {
+      "id": "CFKCOM2MNC",
+      "nameKey": "refx-fare-family.CorporateEcoBasic",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "FKCOM4MFF": {
+      "id": "FKCOM4MFF",
+      "nameKey": "refx-fare-family.economyFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "FKCOM1MCR": {
+      "id": "FKCOM1MCR",
+      "nameKey": "refx-fare-family.CorporateNetRateEconomy",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "TOPICMFFLH": {
+      "id": "TOPICMFFLH",
+      "nameKey": "refx-fare-family.LHTopEconomy",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "CORPJPPRFI": {
+      "id": "CORPJPPRFI",
+      "nameKey": "refx-fare-family.CorporatePremiumEconomyBasicPlusI",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "CORPJPMRCI": {
+      "id": "CORPJPMRCI",
+      "nameKey": "refx-fare-family.CorporateEconomyBasicPlus",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "CORPJPMRFI": {
+      "id": "CORPJPMRFI",
+      "nameKey": "refx-fare-family.CorporateEconomyBasicPlusI",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "CORPJPPRCI": {
+      "id": "CORPJPPRCI",
+      "nameKey": "refx-fare-family.CorporatePremiumEconomyBasicPlus",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "CORPJPCRCI": {
+      "id": "CORPJPCRCI",
+      "nameKey": "refx-fare-family.CorporateBusinessBasicPlus",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "CORPJPCRFI": {
+      "id": "CORPJPCRFI",
+      "nameKey": "refx-fare-family.CorporateBusinessBasicPlusI",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "CORPJPMRNI": {
+      "id": "CORPJPMRNI",
+      "nameKey": "refx-fare-family.CorporateEconomySaverPlus",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "CORPJPMFFI": {
+      "id": "CORPJPMFFI",
+      "nameKey": "refx-fare-family.corporateEconomyFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWWWM2RFME": {
+      "id": "WWWWM2RFME",
+      "nameKey": "refx-fare-family.MEDICALEconomyBasicPlus",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "FKCOMCGR": {
+      "id": "FKCOMCGR",
+      "nameKey": "refx-fare-family.BusinessGreen",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "FKCOMMGR": {
+      "id": "FKCOMMGR",
+      "nameKey": "refx-fare-family.economyGreen",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWWWM3RC0J": {
+      "id": "WWWWM3RC0J",
+      "nameKey": "refx-fare-family.economy",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWWWF3RC0J": {
+      "id": "WWWWF3RC0J",
+      "nameKey": "refx-fare-family.first",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWWWP3RC0J": {
+      "id": "WWWWP3RC0J",
+      "nameKey": "refx-fare-family.premiumEconomy",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWWWC3RC0J": {
+      "id": "WWWWC3RC0J",
+      "nameKey": "refx-fare-family.business",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "SCVFCBXQBF": {
+      "id": "SCVFCBXQBF",
+      "nameKey": "refx-fare-family.SustainableCoporateBusinessSaver",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "SCVFMCQLGT": {
+      "id": "SCVFMCQLGT",
+      "nameKey": "refx-fare-family.SustainableCorporateLight",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWCOMPLMRC": {
+      "id": "WWCOMPLMRC",
+      "nameKey": "refx-fare-family.economyBasicPlus",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWCOMPLPNC": {
+      "id": "WWCOMPLPNC",
+      "nameKey": "refx-fare-family.premiumEconomyBasic",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWCOMPLFNC": {
+      "id": "WWCOMPLFNC",
+      "nameKey": "refx-fare-family.firstBasic",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWCOMPLMNC": {
+      "id": "WWCOMPLMNC",
+      "nameKey": "refx-fare-family.economyBasic",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "SCVFMCLQBF": {
+      "id": "SCVFMCLQBF",
+      "nameKey": "refx-fare-family.SustainableCorporateClassic",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWCOMPLPRC": {
+      "id": "WWCOMPLPRC",
+      "nameKey": "refx-fare-family.premiumEconomyBasicPlus",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "SCVFMFLQBF": {
+      "id": "SCVFMFLQBF",
+      "nameKey": "refx-fare-family.SustainableCorporateFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWCOMPLFRC": {
+      "id": "WWCOMPLFRC",
+      "nameKey": "refx-fare-family.firstBasicPlus",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWCOMPLCRC": {
+      "id": "WWCOMPLCRC",
+      "nameKey": "refx-fare-family.businessBasicPlus",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "SCVFCBUQBF": {
+      "id": "SCVFCBUQBF",
+      "nameKey": "refx-fare-family.SustainableCorporateBusinessFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWCOMPLCFF": {
+      "id": "WWCOMPLCFF",
+      "nameKey": "refx-fare-family.businessFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWCOMPLPFF": {
+      "id": "WWCOMPLPFF",
+      "nameKey": "refx-fare-family.premiumEconomyFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWCOMPLFFF": {
+      "id": "WWCOMPLFFF",
+      "nameKey": "refx-fare-family.firstFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWCOMPLMFF": {
+      "id": "WWCOMPLMFF",
+      "nameKey": "refx-fare-family.economyFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWCOMPLCNC": {
+      "id": "WWCOMPLCNC",
+      "nameKey": "refx-fare-family.businessBasic",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "AFRIMNCTES": {
+      "id": "AFRIMNCTES",
+      "nameKey": "refx-fare-family.economyBasic",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "AFRIMNCQ": {
+      "id": "AFRIMNCQ",
+      "nameKey": "refx-fare-family.economyBasicPlus",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "PEUSP3RF1E": {
+      "id": "PEUSP3RF1E",
+      "nameKey": "refx-fare-family-flight-card-name.ecoPremium",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "STWWM2NCAZ": {
+      "id": "STWWM2NCAZ",
+      "nameKey": "refx-fare-family.economyBasic",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "SPLMRFFLEX": {
+      "id": "SPLMRFFLEX",
+      "nameKey": "refx-fare-family.EconomyBasicFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "BFEUM2NCAZ": {
+      "id": "BFEUM2NCAZ",
+      "nameKey": "refx-fare-family.economyClassic",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "STWWM3RCAZ": {
+      "id": "STWWM3RCAZ",
+      "nameKey": "refx-fare-family.economyBasicPlus",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "SPLPRFFLEX": {
+      "id": "SPLPRFFLEX",
+      "nameKey": "refx-fare-family.PremiumEconomyBasicFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWMRFGRAZ": {
+      "id": "WWMRFGRAZ",
+      "nameKey": "refx-fare-family.EconomyGreen",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "BFEUMNNAZ": {
+      "id": "BFEUMNNAZ",
+      "nameKey": "refx-fare-family.economyLight",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "BFEUM3RFAZ": {
+      "id": "BFEUM3RFAZ",
+      "nameKey": "refx-fare-family.economyFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "STWWC2NCAZ": {
+      "id": "STWWC2NCAZ",
+      "nameKey": "refx-fare-family.businessBasic",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "BFEUC1NNAZ": {
+      "id": "BFEUC1NNAZ",
+      "nameKey": "refx-fare-family.businessSaver",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "BFEUC4FFAZ": {
+      "id": "BFEUC4FFAZ",
+      "nameKey": "refx-fare-family.businessFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "STWWC3RCAZ": {
+      "id": "STWWC3RCAZ",
+      "nameKey": "refx-fare-family.businessBasicPlus",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "SPLCRFLEX": {
+      "id": "SPLCRFLEX",
+      "nameKey": "refx-fare-family.BusinessBasicFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "BUSLEISNC": {
+      "id": "BUSLEISNC",
+      "nameKey": "refx-fare-family.businessLeisure",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "PELIGHTNC": {
+      "id": "PELIGHTNC",
+      "nameKey": "refx-fare-family.premiumEconomyLeisure",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWFRGICGR": {
+      "id": "WWFRGICGR",
+      "nameKey": "refx-fare-family.FirstGreen",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWMRGICGR": {
+      "id": "WWMRGICGR",
+      "nameKey": "refx-fare-family.EconomyGreen",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "BFITCAFFAZ": {
+      "id": "BFITCAFFAZ",
+      "nameKey": "refx-fare-family.businessFlex",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWCRGICGR": {
+      "id": "WWCRGICGR",
+      "nameKey": "refx-fare-family.BusinessGreen",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "BFZZM1NNAZ": {
+      "id": "BFZZM1NNAZ",
+      "nameKey": "refx-fare-family.YouthFare",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "WWPRGICGR": {
+      "id": "WWPRGICGR",
+      "nameKey": "refx-fare-family.PremiumEconomyGreen",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    },
+    "BFITC1NNAZ": {
+      "id": "BFITC1NNAZ",
+      "nameKey": "refx-fare-family.businessSaver",
+      "characteristics": [],
+      "characteristicComparisons": [],
+      "linkKey": "",
+      "group": ""
+    }
+  },
+  "fareCharacteristics": {
+    "fareConditionConfigs": [
+      {
+        "id": "change",
+        "icon": "change-before-departure",
+        "category": "change",
+        "isRevalidation": false,
+        "fareConditions": [
+          {
+            "situation": "beforeDeparture",
+            "descriptionCode": "BDJ"
+          },
+          {
+            "situation": "beforeDeparture",
+            "descriptionCode": "BDA"
+          }
+        ]
+      },
+      {
+        "id": "refund",
+        "icon": "refund",
+        "category": "refund",
+        "isRevalidation": false,
+        "fareConditions": [
+          {
+            "situation": "beforeDeparture",
+            "descriptionCode": "06K"
+          },
+          {
+            "situation": "afterDeparture",
+            "descriptionCode": "06L"
+          },
+          {
+            "situation": "beforeDeparture",
+            "descriptionCode": "BDJ"
+          },
+          {
+            "situation": "beforeDeparture",
+            "descriptionCode": "BDA"
+          }
+        ]
+      }
+    ],
+    "baggageAllowanceConfigs": [
+      {
+        "id": "bag",
+        "icon": "bag",
+        "bagType": "checked",
+        "bagAllowances": [
+          {
+            "rfic": "C",
+            "rfisc": "0GO",
+            "serviceType": "C"
+          },
+          {
+            "rfic": "C",
+            "rfisc": "0FM",
+            "serviceType": "C"
+          },
+          {
+            "rfic": "C",
+            "rfisc": "0I0",
+            "serviceType": "C"
+          }
+        ]
+      }
+    ],
+    "ancillaryServiceConfigs": [
+      {
+        "id": "seat",
+        "icon": "standard-seat",
+        "fromPrice": false,
+        "ancillaryServices": [
+          {
+            "rfic": "",
+            "rfisc": "PZS",
+            "serviceType": "F",
+            "seatCharacteristicCodes": []
+          }
+        ]
+      },
+      {
+        "id": "STANDARDSEAT",
+        "icon": "standard-seat",
+        "fromPrice": false,
+        "ancillaryServices": [
+          {
+            "rfic": "",
+            "rfisc": "050",
+            "serviceType": "",
+            "seatCharacteristicCodes": []
+          }
+        ]
+      },
+      {
+        "id": "cabinBag1",
+        "icon": "cabin-bag-one",
+        "fromPrice": false,
+        "ancillaryServices": [
+          {
+            "rfic": "",
+            "rfisc": "09Q",
+            "serviceType": "",
+            "seatCharacteristicCodes": []
+          }
+        ]
+      },
+      {
+        "id": "cabinBag2",
+        "icon": "cabin-bag-two",
+        "fromPrice": false,
+        "ancillaryServices": [
+          {
+            "rfic": "",
+            "rfisc": "09P",
+            "serviceType": "",
+            "seatCharacteristicCodes": []
+          }
+        ]
+      },
+      {
+        "id": "prioBoarding",
+        "icon": "prio-boarding",
+        "fromPrice": false,
+        "ancillaryServices": [
+          {
+            "rfic": "",
+            "rfisc": "0G6",
+            "serviceType": "",
+            "seatCharacteristicCodes": []
+          }
+        ]
+      },
+      {
+        "id": "prioLane",
+        "icon": "prio-lane",
+        "fromPrice": false,
+        "ancillaryServices": [
+          {
+            "rfic": "",
+            "rfisc": "0LW",
+            "serviceType": "",
+            "seatCharacteristicCodes": []
+          }
+        ]
+      },
+      {
+        "id": "SECURITY_LANE",
+        "icon": "prio-lane",
+        "fromPrice": false,
+        "ancillaryServices": [
+          {
+            "rfic": "",
+            "rfisc": "03P",
+            "serviceType": "",
+            "seatCharacteristicCodes": []
+          }
+        ]
+      },
+      {
+        "id": "loungeAccess",
+        "icon": "lounge-access",
+        "fromPrice": false,
+        "ancillaryServices": [
+          {
+            "rfic": "E",
+            "rfisc": "0BX",
+            "serviceType": "",
+            "seatCharacteristicCodes": []
+          }
+        ]
+      },
+      {
+        "id": "fBag",
+        "icon": "bag",
+        "fromPrice": false,
+        "ancillaryServices": []
+      },
+      {
+        "id": "middleSeat",
+        "icon": "middle-seat",
+        "fromPrice": false,
+        "ancillaryServices": [
+          {
+            "rfic": "",
+            "rfisc": "SEA",
+            "serviceType": "",
+            "seatCharacteristicCodes": []
+          }
+        ]
+      },
+      {
+        "id": "EARLYBIRD",
+        "icon": "early-bird",
+        "fromPrice": false,
+        "ancillaryServices": [
+          {
+            "rfic": "",
+            "rfisc": "07H",
+            "serviceType": "",
+            "seatCharacteristicCodes": []
+          }
+        ]
+      },
+      {
+        "id": "co2-compensation-carbon-offset",
+        "icon": "carbon-offset",
+        "fromPrice": false,
+        "ancillaryServices": [
+          {
+            "rfic": "",
+            "rfisc": "0EO",
+            "serviceType": "",
+            "seatCharacteristicCodes": []
+          }
+        ]
+      },
+      {
+        "id": "co2-compensation-bonus-miles",
+        "icon": "co2-compensation-bonus-miles",
+        "fromPrice": false,
+        "ancillaryServices": [
+          {
+            "rfic": "",
+            "rfisc": "06Q",
+            "serviceType": "",
+            "seatCharacteristicCodes": []
+          }
+        ]
+      },
+      {
+        "id": "business-continental-meal",
+        "icon": "business-continental-meal",
+        "fromPrice": false,
+        "ancillaryServices": [
+          {
+            "rfic": "",
+            "rfisc": "0LO",
+            "serviceType": "",
+            "seatCharacteristicCodes": []
+          }
+        ]
+      },
+      {
+        "id": "economy-intercont-meal",
+        "icon": "economy-intercont-meal",
+        "fromPrice": false,
+        "ancillaryServices": [
+          {
+            "rfic": "",
+            "rfisc": "019",
+            "serviceType": "",
+            "seatCharacteristicCodes": []
+          }
+        ]
+      },
+      {
+        "id": "business-and-first-intercont-meal",
+        "icon": "business-continental-meal",
+        "fromPrice": false,
+        "ancillaryServices": [
+          {
+            "rfic": "",
+            "rfisc": "0B3",
+            "serviceType": "",
+            "seatCharacteristicCodes": []
+          }
+        ]
+      },
+      {
+        "id": "CAO-carbon-offset",
+        "icon": "carbon-offset",
+        "fromPrice": false,
+        "ancillaryServices": [
+          {
+            "rfic": "",
+            "rfisc": "CAO",
+            "serviceType": "",
+            "seatCharacteristicCodes": []
+          }
+        ]
+      },
+      {
+        "id": "CA2-carbon-offset",
+        "icon": "carbon-offset",
+        "fromPrice": false,
+        "ancillaryServices": [
+          {
+            "rfic": "",
+            "rfisc": "CA2",
+            "serviceType": "",
+            "seatCharacteristicCodes": []
+          }
+        ]
+      },
+      {
+        "id": "CA1-carbon-offset",
+        "icon": "carbon-offset",
+        "fromPrice": false,
+        "ancillaryServices": [
+          {
+            "rfic": "",
+            "rfisc": "CA1",
+            "serviceType": "",
+            "seatCharacteristicCodes": []
+          }
+        ]
+      },
+      {
+        "id": "06P-co2-compensation-bonus-miles",
+        "icon": "co2-compensation-bonus-miles",
+        "fromPrice": false,
+        "ancillaryServices": [
+          {
+            "rfic": "",
+            "rfisc": "06P",
+            "serviceType": "",
+            "seatCharacteristicCodes": []
+          }
+        ]
+      },
+      {
+        "id": "benefit-ticket-name-change",
+        "icon": "benefit-ticket-name-change",
+        "fromPrice": false,
+        "ancillaryServices": [
+          {
+            "rfic": "",
+            "rfisc": "0L7",
+            "serviceType": "",
+            "seatCharacteristicCodes": []
+          }
+        ]
+      },
+      {
+        "id": "09l-carbon-offset",
+        "icon": "carbon-offset",
+        "fromPrice": false,
+        "ancillaryServices": [
+          {
+            "rfic": "",
+            "rfisc": "09L",
+            "serviceType": "",
+            "seatCharacteristicCodes": []
+          }
+        ]
+      },
+      {
+        "id": "plane-wifi",
+        "icon": "plane-wifi",
+        "fromPrice": false,
+        "ancillaryServices": [
+          {
+            "rfic": "",
+            "rfisc": "0CL",
+            "serviceType": "",
+            "seatCharacteristicCodes": []
+          }
+        ]
+      },
+      {
+        "id": "05Z-PreferredSeat",
+        "icon": "standard-seat",
+        "fromPrice": false,
+        "ancillaryServices": [
+          {
+            "rfic": "",
+            "rfisc": "05Z",
+            "serviceType": "",
+            "seatCharacteristicCodes": []
+          }
+        ]
+      },
+      {
+        "id": "06F-co2-compensation-bonus-miles",
+        "icon": "co2-compensation-bonus-miles",
+        "fromPrice": false,
+        "ancillaryServices": [
+          {
+            "rfic": "",
+            "rfisc": "06F",
+            "serviceType": "",
+            "seatCharacteristicCodes": []
+          }
+        ]
+      },
+      {
+        "id": "SCV",
+        "icon": "carbon-offset",
+        "fromPrice": false,
+        "ancillaryServices": [
+          {
+            "rfic": "",
+            "rfisc": "SCV",
+            "serviceType": "",
+            "seatCharacteristicCodes": []
+          }
+        ]
+      },
+      {
+        "id": "PSE",
+        "icon": "standard-seat",
+        "fromPrice": false,
+        "ancillaryServices": [
+          {
+            "rfic": "",
+            "rfisc": "PSE",
+            "serviceType": "",
+            "seatCharacteristicCodes": []
+          }
+        ]
+      }
+    ]
+  }
+}

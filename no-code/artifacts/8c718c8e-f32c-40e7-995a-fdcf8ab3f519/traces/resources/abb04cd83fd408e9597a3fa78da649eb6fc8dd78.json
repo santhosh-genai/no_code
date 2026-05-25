@@ -1,0 +1,54 @@
+{
+  "seatBenefits": [
+    {
+      "type": "double-bed",
+      "codes": [
+        "doppel--oder-einzelsuite"
+      ]
+    },
+    {
+      "type": "fast-exit",
+      "codes": [
+        "vorne-gelegen"
+      ]
+    },
+    {
+      "type": "high-entertainment",
+      "codes": [
+        "hohe-unterhaltung"
+      ]
+    },
+    {
+      "type": "high-privacy",
+      "codes": [
+        "hoher-sichtschutz",
+        "hohe-privatsph-re"
+      ]
+    },
+    {
+      "type": "higher-comfortability",
+      "codes": [
+        "bequemer-sitz"
+      ]
+    },
+    {
+      "type": "more-legroom",
+      "codes": [
+        "mehr-beinfreiheit",
+        "zus-tzliche-beinfreiheit"
+      ]
+    },
+    {
+      "type": "tall-passenger",
+      "codes": [
+        "extra-langes-bett"
+      ]
+    },
+    {
+      "type": "work",
+      "codes": [
+        "mehr-arbeitsfl-che"
+      ]
+    }
+  ]
+}
